@@ -101,11 +101,11 @@ describe('POST /api/notion/revalidate', () => {
     expect(response.status).toBe(200);
     expect(mocks.revalidateTag).toHaveBeenCalledWith(
       'notion-blog-posts-v3',
-      'max',
+      { expire: 0 },
     );
     expect(mocks.revalidateTag).toHaveBeenCalledWith(
       'notion-blog-post-v3:tips-sewa-kasur',
-      'max',
+      { expire: 0 },
     );
     expect(mocks.revalidatePath).toHaveBeenCalledWith('/sitemap.xml');
   });
@@ -120,11 +120,11 @@ describe('POST /api/notion/revalidate', () => {
     expect(response.status).toBe(200);
     expect(mocks.revalidateTag).toHaveBeenCalledWith(
       'notion-blog-post-v3:slug-lama',
-      'max',
+      { expire: 0 },
     );
     expect(mocks.revalidateTag).toHaveBeenCalledWith(
       'notion-blog-post-v3:slug-baru',
-      'max',
+      { expire: 0 },
     );
     expect(mocks.revalidatePath).toHaveBeenCalledWith('/sitemap.xml');
   });
@@ -139,7 +139,7 @@ describe('POST /api/notion/revalidate', () => {
     expect(response.status).toBe(200);
     expect(mocks.revalidateTag).toHaveBeenCalledWith(
       'notion-blog-post-details-v3',
-      'max',
+      { expire: 0 },
     );
     expect(mocks.revalidatePath).toHaveBeenCalledWith('/sitemap.xml');
   });

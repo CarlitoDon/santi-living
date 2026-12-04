@@ -15,7 +15,7 @@ const sewaKarpetJogja: LandingPageConfig = {
   meta: {
     title: 'Sewa Karpet Jogja Murah Siap Antar | Karpet Merah & Permadani',
     description:
-      'Sewa karpet Jogja untuk hajatan, pengajian, dan event. Karpet merah runner & permadani bersih harum berstandar laundry. Antar ke Sleman, Kota Jogja, Bantul, dan Kulon Progo. WA 0895-1911-9092.',
+      'Sewa karpet Jogja untuk hajatan, pengajian, dan event. Karpet merah runner & permadani bersih harum berstandar laundry. Antar ke Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo. WA 0895-1911-9092.',
   },
   hero: {
     title: 'Sewa Karpet Jogja Murah Siap Antar',
@@ -237,7 +237,7 @@ const sewaKarpetJogja: LandingPageConfig = {
       title: 'Area Layanan Sewa Karpet di Yogyakarta',
       content: `
         <div id="area-sewa-karpet"></div>
-        <p>Area prioritas mencakup Sleman, Kota Jogja, Bantul, Godean, Mlati, Gamping, Depok, sekitar kampus UGM, Malioboro, dan titik acara yang masih aman untuk rute pengantaran. Detail ongkir tetap mengikuti alamat lengkap, akses kendaraan, jam acara, durasi sewa, dan jadwal penjemputan.</p>
+        <p>Area layanan: Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo. Contoh titik di dalam area itu: Godean, Mlati, Gamping, Depok, sekitar kampus UGM, dan Malioboro. Gunungkidul tidak dilayani. Ongkir dikonfirmasi saat booking via WhatsApp. Jemput tidak gratis.</p>
         <p>Gunungkidul di luar area layanan dan tidak dilayani. Untuk lokasi dengan akses sulit di Sleman, Kota Yogyakarta, Bantul, atau Kulon Progo, tim perlu mengecek rute terlebih dahulu.</p>
         <p>Workshop resmi Santi Living berada di <strong>Jl. Godean KM 10, Sleman, Yogyakarta</strong>, sehingga informasi alamat kirim dan titik patokan sangat membantu estimasi rute.</p>
       `,
@@ -264,7 +264,7 @@ export const sewaKarpetMerah: LandingPageConfig = {
   meta: {
     title: 'Sewa Karpet Merah Jogja Mulai 50rb | Permadani Acara, Pengajian & Tamu',
     description:
-      'Sewa karpet merah Jogja mulai Rp50.000. Karpet merah motif permadani tebal bersih untuk acara, pengajian, tahlilan, & ruang tamu lesehan. Antar ke Sleman, Kota Jogja, Bantul, dan Kulon Progo.',
+      'Sewa karpet merah Jogja mulai Rp50.000. Karpet merah motif permadani tebal bersih untuk acara, pengajian, tahlilan, & ruang tamu lesehan. Antar ke Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo.',
   },
   hero: {
     ...sewaKarpetJogja.hero,
@@ -400,7 +400,7 @@ export const sewaKarpetPermadani: LandingPageConfig = {
   meta: {
     title: 'Sewa Karpet Permadani Jogja untuk Tahlilan & Pengajian',
     description:
-      'Sewa karpet permadani Jogja untuk tahlilan, pengajian, dan syukuran keluarga. Permadani merah & emas tebal bersih berstandar laundry, siap antar ke Sleman, Kota Jogja & Bantul.',
+      'Sewa karpet permadani Jogja untuk tahlilan, pengajian, dan syukuran keluarga. Permadani merah & emas tebal bersih berstandar laundry, siap antar ke Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo.',
   },
   hero: {
     ...sewaKarpetJogja.hero,
@@ -599,7 +599,7 @@ export const sewaKarpetPermadani: LandingPageConfig = {
       `,
     },
     {
-      title: 'Rute Lokal: Godean, Sleman, Kota Jogja, Bantul, dan Kulon Progo',
+      title: 'Rute Lokal: Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo',
       content: `
         <p>Workshop resmi Santi Living berada di <strong>Jl. Godean KM 10, Sleman, Yogyakarta</strong>. Karena permadani butuh pengiriman dan penjemputan, lokasi acara menentukan ongkir, jadwal, dan kemungkinan layanan.</p>
         <p>Rute prioritas mencakup Godean, Sleman, Kota Yogyakarta, Bantul, Depok, Mlati, Gamping, sekitar UGM/Malioboro, serta sebagian Kulon Progo. Area jauh atau akses sulit perlu dicek dulu; tidak semua tanggal bisa dilayani.</p>
@@ -816,7 +816,7 @@ en: {
       title: 'Carpet Rental Service Areas in Yogyakarta',
       content: `
         <div id="area-sewa-karpet"></div>
-        <p>Priority areas include Sleman, Yogyakarta City, Bantul, and Kulonprogo. Delivery fees are confirmed at booking depending on location and order quantity.</p>
+        <p>Priority areas are Yogyakarta City, Sleman, Bantul, and Kulon Progo. Gunungkidul is not served. Delivery fees are confirmed at booking via WhatsApp. Pickup is not free.</p>
       `,
     },
   ],

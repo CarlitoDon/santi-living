@@ -26,7 +26,7 @@ export const sewaExtraBedJogja: LandingPageConfig = {
     {
       icon: '⚡',
       title: 'Antar Cepat 2 Jam',
-      description: 'Layanan delivery kilat siap kirim ke hotel, homestay, guesthouse, maupun rumah tinggal di seluruh area Jogja.',
+      description: 'Layanan antar kilat siap kirim ke hotel, homestay, guesthouse, maupun rumah tinggal di Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo.',
     },
     {
       icon: '🧼',
@@ -154,7 +154,7 @@ export const sewaExtraBedJogja: LandingPageConfig = {
       {
         icon: '⚡',
         title: 'Fast 2-Hour Delivery',
-        description: 'Express delivery ready to send to hotels, homestays, guesthouses, and private residences across Yogyakarta.',
+        description: 'Express delivery to hotels, homestays, guesthouses, and homes in Yogyakarta City, Sleman, Bantul, and Kulon Progo.',
       },
       {
         icon: '🧼',
@@ -223,7 +223,7 @@ export const sewaExtraBedJogja: LandingPageConfig = {
       },
       {
         question: 'Can you deliver directly to our hotel or homestay?',
-        answer: 'Yes! Our delivery team frequently coordinates with receptionists and management at hotels, villas, and homestays across Yogyakarta, Sleman, Bantul, and surrounding areas.',
+        answer: 'Yes! Our delivery team coordinates with receptionists and management at hotels, villas, and homestays in Yogyakarta City, Sleman, Bantul, and Kulon Progo. Gunungkidul is not served.',
       },
       {
         question: 'How fast can the extra bed be delivered?',

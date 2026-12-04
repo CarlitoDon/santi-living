@@ -359,7 +359,7 @@ export default async function ArtikelSlugPage({ params }: PageProps) {
             >
               {locale === 'en'
                 ? 'Get clean, comfortable mattresses delivered to your door in Yogyakarta. Calculate your cost or chat directly with our team.'
-                : 'Santi Living menyediakan kasur bersih, wangi, dan steril siap antar jemput di Sleman, Kota Jogja, dan Bantul.'}
+                : 'Santi Living menyediakan kasur bersih, wangi, dan steril siap antar ke Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo.'}
             </p>
             <div
               style={{

@@ -129,7 +129,7 @@ export function HargaSewaKasurContent() {
                   <li><CheckIcon size={15} /><span>2 karpet permadani jumbo</span></li>
                   <li><CheckIcon size={15} /><span>20 kursi plastik/lipat</span></li>
                   <li><CheckIcon size={15} /><span>1 air cooler + ice pack</span></li>
-                  <li><CheckIcon size={15} /><span>{isEn ? 'Delivery across Sleman, Yogyakarta City, Bantul, and Kulon Progo' : 'Antar ke Sleman, Kota Jogja, Bantul, dan Kulon Progo'}</span></li>
+                  <li><CheckIcon size={15} /><span>{isEn ? 'Delivery across Yogyakarta City, Sleman, Bantul, and Kulon Progo' : 'Antar ke Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo'}</span></li>
                 </ul>
                 <div className="lp-price-figure-wrap">
                   <div className="lp-price-figure">Estimasi via WA</div>
@@ -288,8 +288,8 @@ export function HargaSewaKasurContent() {
             <ul className="space-y-3">
               <li>
                 {isEn
-                  ? 'There is no free-delivery radius from the workshop in Godean.'
-                  : 'Tidak ada radius gratis ongkir dari workshop di Godean.'}
+                  ? 'Delivery fees are confirmed at booking via WhatsApp. Free delivery up to Rp10,000 for a Google Maps review, and 100% free delivery for mattress rentals above 10 pieces. Pickup is not free.'
+                  : 'Ongkir dikonfirmasi saat booking via WhatsApp. Gratis ongkir hingga Rp10.000 untuk review Google Maps, dan gratis ongkir 100% untuk sewa kasur di atas 10 pcs. Jemput tidak gratis.'}
               </li>
               <li>
                 {isEn

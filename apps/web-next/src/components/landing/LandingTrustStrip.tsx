@@ -126,7 +126,7 @@ export function LandingTrustStrip({
         },
       ];
 
-  const areas = ['Sleman', 'Kota Yogyakarta', 'Bantul', 'Kulon Progo'];
+  const areas = ['Kota Yogyakarta', 'Sleman', 'Bantul', 'Kulon Progo'];
 
   return (
     <section className="lp-section lp-section-soft" aria-labelledby="lp-trust-heading">
@@ -203,8 +203,8 @@ export function LandingTrustStrip({
             </h3>
             <p>
               {isEn
-                ? 'Every unit is cleaned, checked, and loaded from our own workshop so delivery times stay predictable across Yogyakarta. Promo: free delivery up to Rp10,000 for Google Maps reviews & 100% free delivery for 10+ mattresses.'
-                : 'Semua unit dibersihkan, dicek kondisinya, dan dikirim langsung dengan armada kami sendiri. Promo gratis ongkir s/d Rp10rb untuk review Google Maps & gratis ongkir 100% untuk sewa kasur 10+ pcs.'}
+                ? 'Every unit is cleaned, checked, and loaded from our own workshop for delivery in Yogyakarta City, Sleman, Bantul, and Kulon Progo. Free delivery up to Rp10,000 for a Google Maps review, and 100% free delivery for mattress rentals above 10 pieces. Pickup is not free.'
+                : 'Semua unit dibersihkan, dicek kondisinya, dan dikirim dengan armada kami ke Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo. Gratis ongkir hingga Rp10.000 untuk review Google Maps, dan gratis ongkir 100% untuk sewa kasur di atas 10 pcs. Jemput tidak gratis.'}
             </p>
             <div className="lp-area-pills" aria-label={isEn ? 'Service areas' : 'Area layanan'}>
               {areas.map((area) => (

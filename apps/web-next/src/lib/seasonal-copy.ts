@@ -31,7 +31,7 @@ function renderPriceList(season: PricingSeason): string {
     note ? `${note}.` : 'Harga di atas adalah tarif harian.',
     `Satuan/hari (sama di promo dan high season): ${satuan}.`,
     `Kursi plastik ${formatIdrAmount(plastik.price)}/pc${chairNormal(plastik)}, kursi lipat merah ${formatIdrAmount(lipat.price)}/pc${chairNormal(lipat)}, kursi hotel ${formatIdrAmount(hotel.price)}/pc${chairNormal(hotel)}.`,
-    'Ongkir dikonfirmasi saat booking. Tidak ada tarif ongkir per wilayah. Promo: gratis ongkir s/d Rp10.000 untuk review Google Maps, dan gratis ongkir 100% untuk sewa kasur di atas 10 pcs.',
+    'Ongkir dikonfirmasi saat booking via WhatsApp. Tidak ada tarif ongkir per wilayah. Gratis ongkir hingga Rp10.000 untuk review Google Maps, dan gratis ongkir 100% untuk sewa kasur di atas 10 pcs. Jemput tidak gratis.',
   ].join('\n');
 }
 
@@ -49,6 +49,9 @@ const AREA_BANDS = /- \*\*Kota Yogyakarta:\*\* Rp15\.000 - Rp25\.000\n- \*\*Slem
 
 const ZONE_FLAT = /\* Untuk lokasi yang lebih jauh \(Sleman Timur, Kota Jogja, Bantul\), berlaku tarif flat per zona yang dibayar satu kali saja \(sudah \*cover\* antar DAN jemput\)\./g;
 
+const SERVICE_AREA = 'Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo';
+const ONGKIR_POLICY = 'Ongkir dikonfirmasi saat booking via WhatsApp. Gratis ongkir hingga Rp10.000 untuk review Google Maps, dan gratis ongkir 100% untuk sewa kasur di atas 10 pcs. Jemput tidak gratis.';
+
 export function rewriteSeasonalCopy(markdown: string, now: Date = new Date()): string {
   const season = resolvePricingSeason(now);
   const list = `${renderPriceList(season)}\n`;
@@ -63,6 +66,13 @@ export function rewriteSeasonalCopy(markdown: string, now: Date = new Date()): s
     .replaceAll('{{santi-mulai}}', mulai)
     .replace(LEGACY_BULLETS, `${list}\n`)
     .replace(LEGACY_TABLE, `${list}\n`)
-    .replace(AREA_BANDS, '- **Semua area layanan:** ongkir dikonfirmasi saat booking. Tidak ada tarif per wilayah.\n')
-    .replace(ZONE_FLAT, '* Ongkir antar dan jemput dikonfirmasi saat booking. Tidak ada tarif flat per zona.');
+    .replace(AREA_BANDS, `- **Area layanan:** ${SERVICE_AREA}. Gunungkidul tidak dilayani. ${ONGKIR_POLICY}\n`)
+    .replace(ZONE_FLAT, `* ${ONGKIR_POLICY}`)
+    .replace(/Sleman, Bantul, Kota Jogja, dan Kulonprogo/g, SERVICE_AREA)
+    .replace(/✅ Sleman \| ✅ Bantul \| ✅ Kota Yogya \| ✅ Kulonprogo/g, `✅ ${SERVICE_AREA}. Gunungkidul tidak dilayani`)
+    .replace(/bukan seluruh DIY/gi, `yaitu ${SERVICE_AREA}. Gunungkidul tidak dilayani`)
+    .replace(/di seluruh wilayah DIY/gi, `di ${SERVICE_AREA}`)
+    .replace(/Tidak ada radius gratis ongkir\.?/g, ONGKIR_POLICY)
+    .replace(/\(tidak ada radius gratis\)/g, `(${ONGKIR_POLICY})`)
+    .replace(/antar gratis/gi, 'ongkir dikonfirmasi saat booking');
 }

@@ -34,13 +34,13 @@ function chairMeta(locale: Locale, now = new Date()) {
   if (locale === 'en') {
     return {
       title: TITLE_EN,
-      description: `Event chair rental in Yogyakarta from ${plastik}/unit for celebrations, seminars, and weddings. Plastic, folding, and hotel chairs up to ${hotel}/unit/day. Delivery in Sleman, Yogyakarta City, and Bantul. WhatsApp 0895-1911-9092.`,
+      description: `Event chair rental in Yogyakarta from ${plastik}/unit for celebrations, seminars, and weddings. Plastic, folding, and hotel chairs up to ${hotel}/unit/day. Delivery in Yogyakarta City, Sleman, Bantul, and Kulon Progo. WhatsApp 0895-1911-9092.`,
       priceRange: `${plastik} - ${hotel}`,
     };
   }
   return {
-    title: `Sewa Kursi Jogja Mulai ${plastik} | Siap Antar H-1 Sleman, Jogja & Bantul`,
-    description: `Sewa kursi Jogja mulai ${plastik}/unit untuk hajatan, seminar & pengajian. Siap antar H-1 Sleman, Kota Jogja & Bantul. Pesan cepat WhatsApp 0895-1911-9092!`,
+    title: `Sewa Kursi Jogja Mulai ${plastik} | Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo`,
+    description: `Sewa kursi Jogja mulai ${plastik}/unit untuk hajatan, seminar & pengajian. Siap antar ke Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo. Pesan cepat WhatsApp 0895-1911-9092!`,
     priceRange: `${plastik} - ${hotel}`,
   };
 }
@@ -183,7 +183,7 @@ const CONTENT: Record<Locale, PageCopy> = {
     eyebrow: 'Sewa kursi Jogja / Santi Living',
     heroLead: 'Mulai {{plastik}}/Unit per Hari — Bersih, Kokoh & Siap Kirim Hari Ini',
     heroIntro:
-      'Sewa kursi Jogja untuk hajatan, pengajian, seminar, dan pernikahan. Kursi plastik {{plastik}}, kursi lipat seminar {{lipat}}, dan kursi hotel VIP {{hotel}} per unit per hari. Antar ke Sleman, Kota Jogja, dan Bantul dari workshop Jl. Godean KM 10.',
+      'Sewa kursi Jogja untuk hajatan, pengajian, seminar, dan pernikahan. Kursi plastik {{plastik}}, kursi lipat seminar {{lipat}}, dan kursi hotel VIP {{hotel}} per unit per hari. Antar ke Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo dari workshop Jl. Godean KM 10.',
     heroCta: 'Cek stok via WhatsApp',
     phoneLabel: `WhatsApp ${WHATSAPP_DISPLAY}`,
     trust: ['Ketersediaan dicek berdasarkan tanggal', 'Antar jemput terjadwal', 'Harga transparan tanpa biaya tersembunyi'],
@@ -242,7 +242,7 @@ const CONTENT: Record<Locale, PageCopy> = {
       { title: 'Seminar, rapat, dan acara kantor', description: 'Kursi lipat seminar gampang dipindah dan dilipat lagi setelah sesi selesai. Kirim jumlah peserta, durasi acara, serta akses gedung termasuk lantai dan jam bongkar.' },
     ],
     coverageText:
-      'Kami mengantar dari workshop Jl. Godean KM 10, Sleman ke Sleman, Kota Jogja, Bantul, dan Kulon Progo. Kirim alamat venue lengkap plus patokan dan akses bongkarnya. Admin akan mengecek rute, waktu tempuh, dan jadwal armada hari itu sebelum konfirmasi. Kalau aksesnya gang sempit atau harus naik lantai, ceritakan di awal agar tim datang dengan persiapan yang pas.',
+      'Kami mengantar dari workshop Jl. Godean KM 10, Sleman ke Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo. Kirim alamat venue lengkap plus patokan dan akses bongkarnya. Admin akan mengecek rute, waktu tempuh, dan jadwal armada hari itu sebelum konfirmasi. Kalau aksesnya gang sempit atau harus naik lantai, ceritakan di awal agar tim datang dengan persiapan yang pas.',
     detailsTitle: 'Tiga Informasi Membantu Kami Menjawab Lebih Cepat',
     detailsIntro: 'Siapkan informasi ini sebelum mengirim pertanyaan:',
     details: ['Tanggal dan jam acara', 'Jumlah kursi yang dibutuhkan', 'Lokasi pengantaran dan akses venue'],
@@ -326,8 +326,8 @@ const CONTENT: Record<Locale, PageCopy> = {
       { name: 'Paket 200 Unit', unitCount: '200 kursi plastik', price: '{{paket-200}}', basis: '200 × {{plastik}}', tag: 'Kapasitas besar', description: 'Untuk resepsi pernikahan warga, pengajian akbar, atau event instansi dan kampus.' },
     ],
     areas: [
+      { name: 'Kota Yogyakarta', detail: 'Gondokusuman, Umbulharjo, Kraton & seluruh kota' },
       { name: 'Sleman', detail: 'Depok, Mlati, Godean, Ngaglik & sekitarnya' },
-      { name: 'Kota Jogja', detail: 'Gondokusuman, Umbulharjo, Kraton & seluruh kota' },
       { name: 'Bantul', detail: 'Kasihan, Sewon, Banguntapan, Bantul Kota' },
       { name: 'Kulon Progo', detail: 'Wates, Sentolo, Pengasih & sekitarnya' },
     ],
@@ -345,12 +345,12 @@ const CONTENT: Record<Locale, PageCopy> = {
       { question: 'Berapa tarif sewa kursi di Jogja?', answer: 'Kursi plastik {{plastik-unit}}, kursi lipat seminar {{lipat-unit}}, dan kursi hotel VIP {{hotel-unit}}. Meja acara dan karpet permadani dihitung terpisah sesuai jumlah dan ukuran — konfirmasi via WhatsApp 0895-1911-9092.' },
       { question: 'Jenis kursi apa yang bisa ditanyakan?', answer: 'Kursi plastik, kursi lipat seminar, dan kursi hotel VIP. Pilihan akhir mengikuti tanggal acara, jumlah, dan stok. Meja acara serta karpet permadani juga tersedia.' },
       { question: 'Berapa minimal order sewa kursi dan bagaimana pengirimannya?', answer: 'Tidak ada minimal order yang kaku — tergantung stok, tanggal, dan rute. Santi Living menyediakan armada pickup dengan antar jemput terjadwal langsung ke lokasi acara.' },
-      { question: 'Apakah bisa diantar ke venue saya?', answer: 'Ya, selama venue berada di Sleman, Kota Jogja, Bantul, atau Kulon Progo. Kirim alamat lengkap dan akses bongkar agar rute serta jadwal pengantaran bisa dikonfirmasi.' },
-      { question: 'Wilayah mana saja yang dicakup untuk pengiriman kursi?', answer: 'Kami mengantar ke Sleman, Kota Jogja, Bantul, dan Kulon Progo. Kirim alamat venue lengkap beserta akses bongkar via WhatsApp. Kami tidak melayani pengiriman ke Gunungkidul maupun Solo.' },
+      { question: 'Apakah bisa diantar ke venue saya?', answer: 'Ya, selama venue berada di Kota Yogyakarta, Sleman, Bantul, atau Kulon Progo. Kirim alamat lengkap dan akses bongkar agar rute serta jadwal pengantaran bisa dikonfirmasi.' },
+      { question: 'Wilayah mana saja yang dicakup untuk pengiriman kursi?', answer: 'Kami mengantar ke Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo. Kirim alamat venue lengkap beserta akses bongkar via WhatsApp. Kami tidak melayani pengiriman ke Gunungkidul maupun Solo.' },
       { question: 'Apakah kondisi kursi bersih, higienis, dan terawat?', answer: 'Setiap unit disortir dan dibersihkan sebelum dikirim. Kami memastikan kursi bersih, tidak goyang, dan kokoh untuk kenyamanan tamu.' },
       { question: 'Bagaimana alur pemesanan sewa kursi Jogja?', answer: 'Isi formulir di halaman ini atau hubungi WhatsApp admin. Cantumkan jumlah kursi, tanggal acara, dan alamat pengantaran untuk mendapatkan estimasi biaya serta konfirmasi stok.' },
       { question: 'Sebaiknya pesan berapa lama sebelumnya?', answer: 'Semakin awal semakin baik, terutama untuk jumlah besar atau tanggal acara yang sudah tetap. Permintaan mendadak tetap dicek stok dan rutenya terlebih dahulu.' },
-      { question: 'Apakah harga sudah termasuk ongkir?', answer: 'Belum. Ongkir dihitung terpisah mengikuti jumlah unit, rute, dan akses bongkar di venue. Kirim alamat lengkap agar admin bisa menghitung estimasi pengantaran.' },
+      { question: 'Apakah harga sudah termasuk ongkir?', answer: 'Belum. Ongkir dikonfirmasi saat booking via WhatsApp, mengikuti jumlah unit, rute, dan akses bongkar di venue. Jemput tidak gratis.' },
       { question: 'Di mana workshop dan titik layanan Santi Living?', answer: 'Workshop kami di Jl. Godean KM 10, Sleman, dengan pangkalan armada di Pelemgurih, Banyuraden, Gamping, Sleman, DI Yogyakarta 55293.' },
     ],
     readingLinks: [
@@ -364,7 +364,7 @@ const CONTENT: Record<Locale, PageCopy> = {
     eyebrow: 'Event chair rental / Santi Living',
     heroLead: 'From {{plastik}} per Unit per Day — Clean, Sturdy & Ready Today',
     heroIntro:
-      'Event chair rental in Yogyakarta for celebrations, gatherings, seminars, and weddings. Plastic chairs {{plastik}}, seminar folding chairs {{lipat}}, and VIP hotel chairs {{hotel}} per unit per day. Delivered to Sleman, Yogyakarta City, and Bantul from our Jl. Godean KM 10 workshop.',
+      'Event chair rental in Yogyakarta for celebrations, gatherings, seminars, and weddings. Plastic chairs {{plastik}}, seminar folding chairs {{lipat}}, and VIP hotel chairs {{hotel}} per unit per day. Delivered to Yogyakarta City, Sleman, Bantul, and Kulon Progo from our Jl. Godean KM 10 workshop.',
     heroCta: 'Check stock on WhatsApp',
     phoneLabel: `WhatsApp ${WHATSAPP_DISPLAY}`,
     trust: ['Availability checked by date', 'Scheduled pickup and delivery', 'Transparent pricing without hidden fees'],
@@ -424,7 +424,7 @@ const CONTENT: Record<Locale, PageCopy> = {
       { title: 'Seminars, meetings, and office events', description: 'Seminar folding chairs are easy to move and fold away after each session. Send the participant count, event duration, and building access including floor and unloading hours.' },
     ],
     coverageText:
-      'We deliver from our Jl. Godean KM 10 workshop in Sleman to Sleman, Yogyakarta City, Bantul, and Kulon Progo. Send the full venue address plus landmarks and unloading access. Admin will check the route, travel time, and fleet schedule for that day before confirming. If access is a narrow alley or requires stairs, tell us upfront so the team arrives prepared.',
+      'We deliver from our Jl. Godean KM 10 workshop in Sleman to Yogyakarta City, Sleman, Bantul, and Kulon Progo. Send the full venue address plus landmarks and unloading access. Admin will check the route, travel time, and fleet schedule for that day before confirming. If access is a narrow alley or requires stairs, tell us upfront so the team arrives prepared.',
     detailsTitle: 'Three Details Help Us Answer Faster',
     detailsIntro: 'Prepare these details before sending an inquiry:',
     details: ['Event date and time', 'Number of chairs needed', 'Delivery location and venue access'],
@@ -507,8 +507,8 @@ const CONTENT: Record<Locale, PageCopy> = {
       { name: '200-Unit Package', unitCount: '200 plastic chairs', price: '{{paket-200}}', basis: '200 × {{plastik}}', tag: 'Large capacity', description: 'For larger weddings, big community gatherings, or institutional events.' },
     ],
     areas: [
-      { name: 'Sleman', detail: 'Depok, Mlati, Godean, Ngaglik & surrounding areas' },
       { name: 'Yogyakarta City', detail: 'Gondokusuman, Umbulharjo, Kraton & the whole city' },
+      { name: 'Sleman', detail: 'Depok, Mlati, Godean, Ngaglik & surrounding areas' },
       { name: 'Bantul', detail: 'Kasihan, Sewon, Banguntapan, Bantul town' },
       { name: 'Kulon Progo', detail: 'Wates, Sentolo, Pengasih & surrounding areas' },
     ],
@@ -526,12 +526,12 @@ const CONTENT: Record<Locale, PageCopy> = {
       { question: 'How much does chair rental cost in Yogyakarta?', answer: 'Plastic chairs are {{plastik-unit}}, seminar folding chairs {{lipat-unit}}, and VIP hotel chairs {{hotel-unit}}. Tables and carpets are calculated separately by quantity and size — confirm via WhatsApp 0895-1911-9092.' },
       { question: 'Which chair types can I ask about?', answer: 'Plastic chairs, seminar folding chairs, and VIP hotel chairs. The final option follows the event date, quantity, and stock. Tables and carpets are also available.' },
       { question: 'Is there a minimum order and how is delivery handled?', answer: 'There is no rigid minimum order — it depends on stock, date, and route. Santi Living provides a pickup fleet with scheduled delivery directly to your event location.' },
-      { question: 'Can you deliver to my venue?', answer: 'Yes, as long as the venue is in Sleman, Yogyakarta City, Bantul, or Kulon Progo. Send the full address and unloading access so the route and schedule can be confirmed.' },
-      { question: 'Which delivery areas do you cover?', answer: 'We deliver to Sleman, Yogyakarta City, Bantul, and Kulon Progo. Send the full venue address and unloading access via WhatsApp. We do not deliver to Gunungkidul or Solo.' },
+      { question: 'Can you deliver to my venue?', answer: 'Yes, as long as the venue is in Yogyakarta City, Sleman, Bantul, or Kulon Progo. Send the full address and unloading access so the route and schedule can be confirmed.' },
+      { question: 'Which delivery areas do you cover?', answer: 'We deliver to Yogyakarta City, Sleman, Bantul, and Kulon Progo. Send the full venue address and unloading access via WhatsApp. We do not deliver to Gunungkidul or Solo.' },
       { question: 'Are the chairs clean and well maintained?', answer: 'Every unit is sorted and cleaned before delivery. We make sure the chairs are clean, stable, and sturdy for your guests.' },
       { question: 'How do I book chair rental in Yogyakarta?', answer: 'Fill in the form on this page or contact the WhatsApp admin. Include the chair quantity, event date, and delivery address to receive a cost estimate and stock confirmation.' },
       { question: 'How early should I inquire?', answer: 'Earlier is better, especially for large quantities or fixed event dates. Short-notice requests still need a stock and route check first.' },
-      { question: 'Does the price include delivery?', answer: 'No. Delivery is calculated separately based on quantity, route, and unloading access at the venue. Send the full address so admin can estimate delivery.' },
+      { question: 'Does the price include delivery?', answer: 'No. Delivery fees are confirmed at booking via WhatsApp based on quantity, route, and unloading access. Pickup is not free.' },
       { question: 'Where is the Santi Living workshop and service point?', answer: 'Our workshop is at Jl. Godean KM 10, Sleman, with a fleet base at Pelemgurih, Banyuraden, Gamping, Sleman, DI Yogyakarta 55293.' },
     ],
     readingLinks: [
@@ -807,7 +807,7 @@ export default async function SewaKursiJogjaPage({
                   <span className="text-[#c8b29b]">•</span>
                   <span className="font-semibold text-[#473227]">100+ Ulasan Maps</span>
                   <span className="text-[#c8b29b]">•</span>
-                  <span className="text-[#315a49]">{locale === 'en' ? 'Sleman, Yogyakarta City, Bantul & Kulon Progo' : 'Sleman, Kota Jogja, Bantul & Kulon Progo'}</span>
+                  <span className="text-[#315a49]">{locale === 'en' ? 'Yogyakarta City, Sleman, Bantul, and Kulon Progo' : 'Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo'}</span>
                 </div>
               </div>
 

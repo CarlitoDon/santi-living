@@ -12,7 +12,7 @@ const PAGE_PATH = '/lp-sewa-kasur-jogja';
 const PAGE_TITLE = 'Sewa Kasur Busa Jogja Siap Antar Hari Ini | Tebal 20 cm Mulai 30rb';
 
 const PAGE_DESCRIPTION =
-  'Sewa kasur busa Jogja siap antar hari ini: tebal 20 cm, bersih higienis & wangi laundry mulai Rp30.000/hari untuk tamu, keluarga, homestay, kos & acara di Sleman, Kota Jogja, Bantul, Kulon Progo. Isi form, dapat rekap via WhatsApp.';
+  'Sewa kasur busa Jogja siap antar hari ini: tebal 20 cm, bersih higienis & wangi laundry mulai Rp30.000/hari untuk tamu, keluarga, homestay, kos & acara di Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo. Isi form, dapat rekap via WhatsApp.';
 
 function buildServiceSchema(locale: string) {
   return {
@@ -34,7 +34,7 @@ function buildServiceSchema(locale: string) {
         addressCountry: 'ID',
       },
     },
-    areaServed: ['Sleman', 'Kota Yogyakarta', 'Bantul', 'Kulon Progo'],
+    areaServed: ['Kota Yogyakarta', 'Sleman', 'Bantul', 'Kulon Progo'],
   };
 }
 
@@ -98,7 +98,7 @@ const BENEFITS = [
   },
   {
     title: 'Siap Antar Hari Ini',
-    description: 'Armada pickup siap kirim langsung ke kos, rumah, homestay, atau hotel di seluruh Jogja.',
+    description: 'Armada antar siap kirim ke kos, rumah, homestay, atau hotel di Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo.',
   },
   {
     title: 'Gratis ongkir s/d Rp10rb',
@@ -244,7 +244,7 @@ export default async function LpSewaKasurJogjaPage({
               </p>
 
               <p className="mt-2 text-sm leading-relaxed text-[#5d4638] sm:text-base">
-                Lengkap dengan set sprei bersih. Antar cepat ke Sleman, Kota Jogja, Bantul &amp; Kulon Progo.
+                Lengkap dengan set sprei bersih. Antar cepat ke Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo.
               </p>
 
               <div className="mt-4 inline-flex flex-wrap items-center gap-2 rounded-full border border-[#ddcbb8] bg-[#fffaf3] px-4 py-2 text-xs shadow-sm">
@@ -496,7 +496,7 @@ export default async function LpSewaKasurJogjaPage({
             </h2>
             <p className="mt-2.5 text-sm leading-relaxed text-[#6e5848]">
               Pangkalan armada: Pelemgurih Gamping &amp; Workshop Godean KM 10 — siap antar
-              terjadwal langsung sampai ke kamar tidur Anda di Sleman, Kota Jogja, Bantul &amp;
+              terjadwal langsung sampai ke kamar tidur Anda di Kota Yogyakarta, Sleman, Bantul, dan
               Kulon Progo.
             </p>
           </div>

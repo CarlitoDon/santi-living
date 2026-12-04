@@ -47,9 +47,9 @@ describe('Sewa Kursi Jogja Page', () => {
     const metadata = await generateMetadata({ params: Promise.resolve({ locale: 'id' }) });
     const pageUrl = `${PRIMARY_SITE_URL}/id${PAGE_PATH}`;
 
-    expect(metadata.title).toBe('Sewa Kursi Jogja Mulai Rp3.900 | Siap Antar H-1 Sleman, Jogja & Bantul');
+    expect(metadata.title).toBe('Sewa Kursi Jogja Mulai Rp3.900 | Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo');
     expect(metadata.description).toBe(
-      'Sewa kursi Jogja mulai Rp3.900/unit untuk hajatan, seminar & pengajian. Siap antar H-1 Sleman, Kota Jogja & Bantul. Pesan cepat WhatsApp 0895-1911-9092!',
+      'Sewa kursi Jogja mulai Rp3.900/unit untuk hajatan, seminar & pengajian. Siap antar ke Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo. Pesan cepat WhatsApp 0895-1911-9092!',
     );
     expect(metadata.alternates?.canonical).toBe(pageUrl);
     expect(metadata.alternates?.languages).toEqual({
@@ -86,8 +86,8 @@ describe('Sewa Kursi Jogja Page', () => {
     expect(service.url).toBe(`${PRIMARY_SITE_URL}/id${PAGE_PATH}`);
     expect(service.provider.address.streetAddress).toBe('Jl. Godean KM 10');
     expect(service.areaServed.map((area) => area.name)).toEqual([
+      'Kota Yogyakarta',
       'Sleman',
-      'Kota Jogja',
       'Bantul',
       'Kulon Progo',
     ]);
@@ -142,7 +142,7 @@ describe('Sewa Kursi Jogja Page', () => {
     expect(screen.getAllByText('Rp6.000/unit/hari').length).toBeGreaterThan(0);
 
     expect(screen.getByText(/✓ Sleman/i)).toBeTruthy();
-    expect(screen.getByText(/✓ Kota Jogja/i)).toBeTruthy();
+    expect(screen.getByText(/✓ Kota Yogyakarta/i)).toBeTruthy();
     expect(screen.getByText(/✓ Bantul/i)).toBeTruthy();
     expect(screen.getAllByText(/jl\. godean km 10/i).length).toBeGreaterThan(0);
     expect(screen.getAllByText(/tidak melayani pengiriman ke gunungkidul maupun solo/i).length).toBeGreaterThan(0);

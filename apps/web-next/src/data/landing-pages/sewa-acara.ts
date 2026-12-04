@@ -3,7 +3,7 @@ import type { LandingPageConfig } from '@/types/landing';
 export const sewaAcara: LandingPageConfig = {
   meta: {
     title: 'Sewa Perlengkapan Event & Acara Jogja | Kasur, Kursi, Karpet & Cooler',
-    description: 'Sewa perlengkapan event & acara Jogja satu pintu: kasur panitia, kursi acara, karpet permadani, air cooler, & TV display. Antar ke Sleman, Kota Jogja, Bantul, dan Kulon Progo.',
+    description: 'Sewa perlengkapan event & acara Jogja satu pintu: kasur panitia, kursi acara, karpet permadani, air cooler, & TV display. Antar ke Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo.',
   },
   hero: {
     title: 'Sewa Perlengkapan Event & Acara Jogja',
@@ -52,7 +52,7 @@ export const sewaAcara: LandingPageConfig = {
       icon: '🚚',
       title: 'Rute & Setup Sesuai Rundown',
       description:
-        'Prioritas Sleman, Kota Yogyakarta, Bantul, dan Kulon Progo; area jauh perlu cek rute, jam bongkar, dan akses kendaraan dulu.',
+        'Prioritas Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo; area jauh perlu cek rute, jam bongkar, dan akses kendaraan dulu.',
     },
   ],
   priceCards: [
@@ -160,7 +160,7 @@ export const sewaAcara: LandingPageConfig = {
     {
       question: 'Bagaimana dengan pengantaran dan biaya jemput?',
       answer:
-        'Workshop resmi kami berada di Jl. Godean KM 10, Sleman, Yogyakarta. Area prioritas mencakup Sleman, Kota Yogyakarta, Bantul, dan Kulon Progo; biaya dan jadwal pengiriman mengikuti jarak, durasi sewa, jumlah barang, serta akses venue.',
+        'Workshop resmi kami berada di Jl. Godean KM 10, Sleman, Yogyakarta. Area prioritas mencakup Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo; biaya dan jadwal pengiriman mengikuti jarak, durasi sewa, jumlah barang, serta akses venue.',
     },
     {
       question: 'Apakah Santi Living melayani pengiriman ke Gunungkidul?',
@@ -221,7 +221,7 @@ export const sewaAcara: LandingPageConfig = {
         <ul>
           <li><strong>SOP higienitas kasur:</strong> perlengkapan tidur disiapkan bersih, rapi, dan dikirim sesuai standar operasional Santi Living.</li>
           <li><strong>Pemesanan fleksibel:</strong> cocok untuk kebutuhan harian, beberapa hari, atau bulk; estimasi menyesuaikan jumlah unit, durasi, dan rute.</li>
-          <li><strong>Armada pengiriman sesuai rute:</strong> tim logistik memprioritaskan Sleman, Kota Yogyakarta, Bantul, dan Kulon Progo. Area jauh tetap perlu konfirmasi dulu.</li>
+          <li><strong>Armada pengiriman sesuai rute:</strong> tim logistik memprioritaskan Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo. Area jauh tetap perlu konfirmasi dulu.</li>
           <li><strong>Boundary jelas:</strong> halaman ini membedakan item inti dan by-request supaya panitia tidak mengira semua item atau semua wilayah tersedia otomatis.</li>
         </ul>
       `,
@@ -268,7 +268,7 @@ en: {
       icon: '🚚',
       title: 'Route & Setup According to Rundown',
       description:
-        'Priority areas: Sleman, Yogyakarta City, Bantul, and Kulon Progo; distant areas require route, unloading time, and vehicle access confirmation first.',
+        'Priority areas: Yogyakarta City, Sleman, Bantul, and Kulon Progo; distant areas require route, unloading time, and vehicle access confirmation first.',
     },
   ],
   priceCards: [
@@ -371,7 +371,7 @@ en: {
     {
       question: 'What about delivery and pickup fees?',
       answer:
-        'Our official workshop is located at Jl. Godean KM 10, Sleman, Yogyakarta. Priority areas include Sleman, Yogyakarta City, Bantul, and Kulon Progo; delivery fees and schedules follow distance, rental duration, quantity of items, and venue access.',
+        'Our official workshop is located at Jl. Godean KM 10, Sleman, Yogyakarta. Priority areas include Yogyakarta City, Sleman, Bantul, and Kulon Progo; delivery fees and schedules follow distance, rental duration, quantity of items, and venue access.',
     },
     {
       question: 'Does Santi Living deliver to Gunungkidul?',
@@ -431,7 +431,7 @@ en: {
         <ul>
           <li><strong>Mattress hygiene SOP:</strong> bedding is prepared clean, neat, and delivered according to Santi Living's operational standards.</li>
           <li><strong>Flexible ordering:</strong> suitable for daily, multi-day, or bulk needs; estimates adjust to number of units, duration, and route.</li>
-          <li><strong>Route-appropriate delivery fleet:</strong> the logistics team prioritizes Sleman, Yogyakarta City, Bantul, and Kulon Progo. Distant areas still require confirmation first.</li>
+          <li><strong>Route-appropriate delivery fleet:</strong> the logistics team prioritizes Yogyakarta City, Sleman, Bantul, and Kulon Progo. Distant areas still require confirmation first.</li>
           <li><strong>Clear boundaries:</strong> this page distinguishes core items from by-request items so committees do not assume all items or all areas are automatically available.</li>
         </ul>
       `,
