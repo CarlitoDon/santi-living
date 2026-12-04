@@ -156,7 +156,7 @@
     "title": "Lokasi Kami",
     "desc": "Kunjungi workshop kami di Godean untuk melihat langsung unit kasur kami. Kami siap melayani pengantaran ke area layanan aktif Yogyakarta.",
     "workshop_name": "Workshop Santi Living",
-    "maps_link": "📍 Lihat di Google Maps",
+    "maps_link": "Lihat di Google Maps",
     "service_areas_label": "Area Layanan (Delivery)",
     "service_areas": ["Kota Yogyakarta", "Sleman", "Bantul", "Kulon Progo"]
   },
@@ -216,7 +216,7 @@
     "ongkir_desc": "Ongkir dikonfirmasi saat booking via WhatsApp. Gratis ongkir hingga Rp10.000 untuk review Google Maps, dan gratis ongkir 100% untuk sewa kasur di atas 10 pcs. Jemput tidak gratis.",
     "table_distance": "Jarak dari Toko",
     "table_fee": "Biaya Ongkir",
-    "location_label": "📍 Lokasi toko:",
+    "location_label": "Lokasi toko:",
     "faq_title": "❓ Pertanyaan Umum Tentang Harga",
     "faq_items": [
       {"q": "Berapa harga sewa kasur di Jogja?", "a": "Kasur busa saja Single Standard 90x200 Rp30.000/hari. Paket lengkap (kasur + sprei + bantal) promo: Single 90 Rp35.000, Single 100 Rp40.000, Double 120 Rp45.000, Queen 160 Rp55.000, King 180 Rp65.000 per hari (harga normal Rp40.000/Rp45.000/Rp50.000/Rp60.000/Rp70.000). Harga promo berlaku s/d 17 Des 2026. High Season Nataru 18 Des–5 Jan memakai harga normal."},
