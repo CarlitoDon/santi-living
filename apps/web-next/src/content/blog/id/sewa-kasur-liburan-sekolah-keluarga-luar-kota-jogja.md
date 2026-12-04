@@ -79,7 +79,7 @@ Santi Living melayani antar jemput gratis ke seluruh area Yogyakarta dan sekitar
 - **Sleman**: Depok, Mlati, Gamping, Berbah, Kalasan, Ngaglik, Tempel, dan seluruh kecamatan
 - **Bantul**: Bantul kota, Pleret, Imogiri, Kasihan, Sewon, Banguntapan, dan sekitarnya
 
-Untuk area Kulonprogo dan Gunungkidul, silakan hubungi kami terlebih dahulu untuk konfirmasi ketersediaan layanan antar jemput.
+Kulonprogo masuk area layanan, dengan ongkir dikonfirmasi saat booking. Gunungkidul tidak dilayani.
 
 ## Tips Memesan Sewa Kasur Saat Musim Liburan
 

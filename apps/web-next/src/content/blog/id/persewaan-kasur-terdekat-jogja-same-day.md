@@ -30,7 +30,7 @@ Kami melayani pengiriman ke seluruh Daerah Istimewa Yogyakarta:
 | Sleman (Godean, Gamping, Depok) | 30-45 menit |
 | Bantul (Kasihan, Sewon, Banguntapan) | 45-75 menit |
 | Kulonprogo | 60-90 menit |
-| Gunung Kidul | 90-120 menit |
+| Gunungkidul | tidak dilayani |
 
 ## Apa yang Membedakan Santi Living dari Persewaan Lain?
 

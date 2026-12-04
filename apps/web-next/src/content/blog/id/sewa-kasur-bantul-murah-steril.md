@@ -62,7 +62,7 @@ Untuk kebutuhan sementara — tamu semalam, kos sebulan, atau acara tiga hari �
 ✅ **Banguntapan** — Jl. Imogiri Timur, Karangbendo, Jambidan, Tuntang
 ✅ **Bantul Kota** — Jl. Jenderal Sudirman, Jl. KH. Wahid Hasyim, sekitar Alun-Alun & Pasar Bantul
 ✅ **Ringroad Selatan & Ringroad Barat** — jalur antar cepat dari workshop
-✅ Sleman | ✅ Kota Yogya | ✅ Kulonprogo | ✅ Gunung Kidul
+✅ Sleman | ✅ Kota Yogya | ✅ Kulonprogo
 
 ## Sewa Kasur untuk Mahasiswa UMY & ISI
 

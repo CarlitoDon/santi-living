@@ -29,7 +29,7 @@ export const sewaKasurTerdekat: LandingPageConfig = {
     { question: 'Berapa jarak maksimal pengiriman?', answer: 'Kami melayani area aktif Sleman, Bantul, Kota Jogja, dan Kulonprogo. Biaya ongkir dikonfirmasi saat booking tergantung lokasi dan jumlah pesanan.' },
     { question: 'Berapa lama pengiriman dari pemesanan?', answer: 'Untuk pemesanan sebelum jam 15:00 WIB, kasur bisa diantar dalam 2-4 jam di hari yang sama (tergantung jarak dan ketersediaan).' },
     { question: 'Apakah bisa ambil sendiri ke toko?', answer: 'Bisa! Self-pickup di toko kami di Jl. Godean KM 10 tanpa ongkir. Cocok kalau kamu punya kendaraan sendiri.' },
-    { question: 'Apakah area luar Jogja bisa dilayani?', answer: 'Untuk area di luar layanan aktif, termasuk Klaten, Magelang, Solo, dan Gunung Kidul, konfirmasi dulu via WhatsApp sebelum booking.' },
+    { question: 'Apakah area luar Jogja bisa dilayani?', answer: 'Gunungkidul tidak dilayani. Untuk area di luar layanan aktif lain, termasuk Klaten, Magelang, dan Solo, konfirmasi dulu via WhatsApp sebelum booking.' },
   ],
   cta: {
     title: 'Cari kasur terdekat?',
@@ -93,7 +93,7 @@ export const sewaKasurTerdekat: LandingPageConfig = {
       { question: 'What is the maximum delivery distance?', answer: 'We serve the active areas of Sleman, Bantul, Jogja City, and Kulonprogo. Delivery fee is confirmed at booking depending on location and order quantity.' },
       { question: 'How long does delivery take after ordering?', answer: 'For orders placed before 3:00 PM WIB, the mattress can be delivered within 2–4 hours on the same day (depending on distance and availability).' },
       { question: 'Can I pick it up directly from the store?', answer: 'Yes! Self-pickup is available at our store on Jl. Godean KM 10 with no delivery fee. Great if you have your own vehicle.' },
-      { question: 'Can areas outside Jogja be served?', answer: 'For areas outside the active service zone, including Klaten, Magelang, Solo, and Gunung Kidul, please confirm via WhatsApp before booking.' },
+      { question: 'Can areas outside Jogja be served?', answer: 'Gunungkidul is outside the service area and is not served. For other areas outside the active zone, including Klaten, Magelang, and Solo, please confirm via WhatsApp before booking.' },
     ],
     cta: {
       title: 'Looking for the nearest mattress?',

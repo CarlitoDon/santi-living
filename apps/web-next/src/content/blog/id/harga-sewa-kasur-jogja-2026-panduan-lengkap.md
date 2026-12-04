@@ -106,7 +106,7 @@ Setiap rupiah yang Anda bayar sudah mencakup:
 - **Sleman (luar Godean):** Rp20.000 - Rp30.000
 - **Bantul:** Rp25.000 - Rp35.000
 - **Kulonprogo:** Rp35.000 - Rp50.000
-- **Gunung Kidul:** Rp50.000 - Rp70.000
+- **Gunungkidul:** di luar area layanan (tidak dilayani)
 
 *Catatan: Promo yang berlaku hanya gratis ongkir s/d Rp10.000 untuk review Google Maps, dan gratis ongkir 100% untuk sewa kasur lebih dari 10 pcs. Selain itu ongkir dikonfirmasi saat booking.*
 

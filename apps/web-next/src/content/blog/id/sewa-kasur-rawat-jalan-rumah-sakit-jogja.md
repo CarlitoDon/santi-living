@@ -34,7 +34,7 @@ Berikut alasan kenapa **sewa kasur** menjadi solusi terbaik:
 1. **Sterilisasi 7 Tahap** — Setiap kasur melalui proses pembersihan menyeluruh termasuk vacuum, disinfektan, dan sanitasi higienis
 2. **Kasur Busa High Density** — Tidak mudah kempes, nyaman untuk punggung
 3. **Pengiriman Same Day** — Pesan sekarang, antar 2-4 jam
-4. **Gratis Jemput** — Selesai pakai, kami jemput tanpa biaya tambahan
+4. **Jemput di akhir sewa** — kami jemput setelah selesai pakai. Biaya jemput dikonfirmasi saat booking.
 
 ## Cara Pesan
 

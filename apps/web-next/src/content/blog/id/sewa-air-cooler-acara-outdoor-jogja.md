@@ -64,7 +64,7 @@ Saat menghubungi Santi Living, ceritakan jenis acara, lokasi, perkiraan jumlah t
 Sebelum booking, siapkan beberapa informasi berikut agar prosesnya lebih cepat:
 
 - **Tanggal dan jam acara**: termasuk kapan unit perlu siap digunakan.
-- **Lokasi acara di Jogja/DIY**: sebutkan area seperti Sleman, Bantul, Kota Yogya, Kulonprogo, atau Gunung Kidul.
+- **Lokasi acara**: sebutkan area seperti Sleman, Bantul, Kota Yogya, atau Kulonprogo. Gunungkidul tidak dilayani.
 - **Jenis tempat**: rumah, tenda, pendopo, aula kecil, kos, kontrakan, homestay, atau booth bazar.
 - **Perkiraan jumlah tamu**: tidak harus sangat detail, cukup estimasi.
 - **Titik listrik**: pastikan ada colokan yang aman dan tidak mengganggu lalu lintas tamu.

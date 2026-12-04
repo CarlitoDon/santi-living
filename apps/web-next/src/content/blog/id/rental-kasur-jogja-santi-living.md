@@ -53,7 +53,7 @@ Setiap kasur melewati proses sterilisasi ketat: inspeksi, vacuum, anti-bakteri, 
 Kami menggunakan kasur busa High Density (HD Foam) yang tidak mudah kempes dan nyaman untuk punggung. Bukan kasur tipis atau bekas.
 
 **3. Same Day Delivery**
-Pesan sekarang, kasur tiba dalam 2-4 jam. Melayani area Sleman, Bantul, Kota Yogyakarta, Kulonprogo, dan Gunung Kidul.
+Pesan sekarang, kasur tiba dalam 2-4 jam. Melayani area Sleman, Bantul, Kota Yogyakarta, dan Kulonprogo. Gunungkidul tidak dilayani.
 
 **4. Harga Transparan**
 Tidak ada biaya tersembunyi. Harga yang tertera adalah harga final. Promo ongkir tersedia (gratis s/d Rp10rb untuk review, gratis 100% untuk sewa 10+ pcs).
@@ -95,7 +95,7 @@ Tidak perlu KTP atau deposit besar. Cukup bayar sewa, kasur langsung dikirim.
 Bisa! Kami punya stok 50+ unit dan harga grosir khusus untuk order dalam jumlah besar.
 
 **Area mana saja yang dilayani?**
-Seluruh DIY: Sleman, Bantul, Kota Yogyakarta, Kulonprogo, dan Gunung Kidul.
+Area layanan: Sleman, Bantul, Kota Yogyakarta, dan Kulonprogo. Gunungkidul tidak dilayani.
 
 **Apakah bisa perpanjang masa sewa?**
 Tentu! Cukup chat WhatsApp sebelum masa sewa habis, kami perpanjang otomatis.

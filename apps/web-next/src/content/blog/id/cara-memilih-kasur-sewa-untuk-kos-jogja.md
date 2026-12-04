@@ -88,7 +88,7 @@ Santi Living melayani pengiriman ke seluruh area DIY:
 - **Bantul** — Sewon, Kasihan, Banguntapan, Piyungan
 - **Kota Yogyakarta** — Umbulharjo, Kotagede, Tegalrejo, Danurejan
 - **Kulonprogo** — Wates, Sentolo, Pengasih
-- **Gunung Kidul** — Wonosari, Playen, Patuk
+- **Gunungkidul** — di luar area layanan
 
 ## Cara Pesan Kasur Sewa untuk Kos
 

@@ -69,7 +69,7 @@ Cocok untuk acara keluarga, reuni, seminar, dan gathering.
 ## Area Layanan
 
 📍 **Workshop**: Jl. Godean KM 10, Sleman, Yogyakarta
-✅ Sleman | ✅ Bantul | ✅ Kota Yogya | ✅ Kulonprogo | ✅ Gunung Kidul
+✅ Sleman | ✅ Bantul | ✅ Kota Yogya | ✅ Kulonprogo
 
 ## FAQ
 

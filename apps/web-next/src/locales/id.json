@@ -34,7 +34,7 @@
     "title_part2": "Terbaik & Terpercaya",
     "price_tag": "Mulai Rp25.000/hari",
     "feature_sameday": "✅ Antar hari ini",
-    "feature_free_pickup": "✅ Gratis jemput",
+    "feature_free_pickup": "✅ Jemput sesuai booking",
     "feature_clean": "✅ Kasur bersih & wangi",
     "cta_sewa": "Sewa Sekarang",
     "cta_chat": "Chat WhatsApp",
@@ -72,8 +72,8 @@
       },
       {
         "icon": "📍",
-        "title": "Gratis Jemput",
-        "desc": "Bebas biaya pengambilan unit kasur saat masa sewa Anda berakhir."
+        "title": "Jemput di akhir sewa",
+        "desc": "Biaya penjemputan dikonfirmasi saat booking, sama seperti ongkir antar."
       }
     ]
   },

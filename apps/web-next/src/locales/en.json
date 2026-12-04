@@ -34,7 +34,7 @@
     "title_part2": "Best & Most Trusted",
     "price_tag": "Starting at Rp25,000/day",
     "feature_sameday": "✅ Same day delivery",
-    "feature_free_pickup": "✅ Free pickup",
+    "feature_free_pickup": "✅ Pickup confirmed at booking",
     "feature_clean": "✅ Clean & fresh mattress",
     "cta_sewa": "Rent Now",
     "cta_chat": "Chat WhatsApp",
@@ -72,8 +72,8 @@
       },
       {
         "icon": "📍",
-        "title": "Free Pickup",
-        "desc": "No charge for mattress retrieval when your rental period ends."
+        "title": "Pickup at end of rental",
+        "desc": "The pickup fee is confirmed at booking, the same as delivery."
       }
     ]
   },

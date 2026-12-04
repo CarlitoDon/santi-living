@@ -40,7 +40,7 @@ Harga grosir khusus untuk acara besar (pernikahan, hajatan, pengajian) dengan ju
 ## Kenapa Warga Jogja Memilih Santi Mebel?
 
 ### Lokasi Strategis
-Berada di Godean — jantung Sleman yang bisa menjangkau Kota Jogja, Bantul, Kulonprogo, dan Gunung Kidul dengan cepat.
+Berada di Godean — jantung Sleman yang bisa menjangkau Kota Jogja, Bantul, dan Kulonprogo dengan cepat. Gunungkidul tidak dilayani.
 
 ### Stok Melimpah
 Tidak perlu booking berminggu-minggu sebelumnya. Bahkan untuk pesanan 30-50 unit, stok kami selalu ready.
@@ -61,7 +61,7 @@ Kami melayani area Sleman, Bantul, Kota Yogyakarta, dan Kulonprogo. Biaya ongkir
 **Promo spesial:**
 - Gratis ongkir s/d Rp10rb untuk yang tinggalkan review Google Maps
 - Gratis ongkir 100% untuk sewa kasur 10+ pcs
-- **Gunung Kidul** — Rp50.000-70.000
+- **Gunungkidul** — di luar area layanan (tidak dilayani)
 
 ## Cara Menghubungi Santi Mebel
 

@@ -1,6 +1,6 @@
 ---
 title: "Sewa Kasur Godean Gamping — Dekat Workshop, Antar Paling Cepat"
-description: "Sewa kasur Godean & Gamping terdekat — workshop Santi Living di Jl. Godean KM 10! Antar same-day, gratis jemput, paket lengkap mulai Rp40rb/hari. WA 0895-1911-9092!"
+description: "Sewa kasur Godean & Gamping terdekat — workshop Santi Living di Jl. Godean KM 10! Antar same-day, paket lengkap mulai Rp40rb/hari. Ongkir dan biaya jemput dikonfirmasi saat booking. WA 0895-1911-9092!"
 pubDate: 2026-08-19
 author: "Tim Santi Living"
 tags: ["sewa kasur godean", "sewa kasur gamping", "sewa kasur dekat workshop", "santi living"]

@@ -30,7 +30,7 @@ The queue is refreshed additively across four pillars:
 3. Events, carpet, and permadani: family events, pengajian, office events, gatherings, room layout, and choosing carpet or rug sizes.
 4. Homestay and extra-bed: guest houses, homestays, villas, family guests, and temporary capacity planning.
 
-Generated copy must use the canonical WhatsApp number `0895-1911-9092`, workshop `Jl. Godean KM 10, Sleman, Yogyakarta`, and service focus Yogyakarta/Sleman/Bantul/Kulonprogo. Mattress rental is described as roughly Rp30.000-Rp60.000/day and complete packages roughly Rp40.000-Rp70.000/day, with current availability, final pricing, schedule, and pickup/delivery costs confirmed via WhatsApp. Copy must not claim Gunung Kidul coverage, a free-delivery radius, area-wide gratis antar/ongkir, a 70% delivery discount, guaranteed stock, or unsupported delivery times. The only delivery promos that may be stated are: gratis ongkir up to Rp10.000 for a Google Maps review, and 100% free delivery for mattress rentals above 10 pieces. Otherwise say the delivery fee is confirmed at booking. Labeled lists are used instead of Markdown pipe tables.
+Generated copy must use the canonical WhatsApp number `0895-1911-9092`, workshop `Jl. Godean KM 10, Sleman, Yogyakarta`, and service focus Yogyakarta/Sleman/Bantul/Kulonprogo. Mattress rental is described as roughly Rp30.000-Rp60.000/day and complete packages roughly Rp40.000-Rp70.000/day, with current availability, final pricing, schedule, and pickup/delivery costs confirmed via WhatsApp. Copy must not claim Gunung Kidul coverage, a free-delivery radius, area-wide gratis antar/ongkir, free pickup at the end of a rental, a 70% delivery discount, guaranteed stock, or unsupported delivery times. Pickup and delivery fees are both confirmed at booking. The only delivery promos that may be stated are: gratis ongkir up to Rp10.000 for a Google Maps review, and 100% free delivery for mattress rentals above 10 pieces. Otherwise say the delivery fee is confirmed at booking. Labeled lists are used instead of Markdown pipe tables.
 
 ## Queue states and pairing
 
@@ -54,7 +54,7 @@ Every candidate pair must pass all of these gates before it is eligible for prom
 - matching locale dates and the current-date cutoff;
 - at least 300 body words per locale;
 - the WhatsApp CTA `0895-1911-9092`;
-- no placeholder text, pipe-table syntax, unsupported Gunung Kidul coverage, free-delivery radius or area-wide gratis ongkir/antar claim (the only allowed delivery promos are gratis ongkir up to Rp10.000 for a Google Maps review, and 100% free delivery for mattress rentals above 10 pieces), or unsupported delivery-time claim;
+- no placeholder text, pipe-table syntax, unsupported Gunung Kidul coverage, free pickup, free-delivery radius, or area-wide gratis ongkir/antar claim (the only allowed delivery promos are gratis ongkir up to Rp10.000 for a Google Maps review, and 100% free delivery for mattress rentals above 10 pieces), or unsupported delivery-time claim;
 - no secrets in source, fixtures, output, or generated content.
 
 The publisher summarizes counts for the full backlog instead of printing hundreds of article records. Historical and future/mixed-date pairs remain non-eligible. Invalid current-date pairs fail closed and require repair.

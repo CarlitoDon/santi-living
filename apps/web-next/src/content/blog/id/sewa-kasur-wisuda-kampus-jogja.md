@@ -44,11 +44,11 @@ Dengan menyewa kasur tambahan, Anda bisa mengakomodasi keluarga langsung di kos,
 - ✅ **Stok 50+ unit** — Siap untuk rombongan besar
 - ✅ **Antar ke lokasi** — Kos, kontrakan, rumah, atau penginapan
 - ✅ **Bersih & wangi** — Sterilisasi 7 tahap, wangi laundry profesional
-- ✅ **Gratis jemput** — Selesai acara, kami ambil kembali
+- ✅ **Jemput setelah acara** — kami ambil kembali. Biaya jemput dikonfirmasi saat booking.
 
 ## Area Layanan
 
-Sleman, Bantul, Kota Yogyakarta, Kulonprogo, dan Gunung Kidul.
+Sleman, Bantul, Kota Yogyakarta, dan Kulonprogo. Gunungkidul tidak dilayani.
 
 ## Cara Pesan
 

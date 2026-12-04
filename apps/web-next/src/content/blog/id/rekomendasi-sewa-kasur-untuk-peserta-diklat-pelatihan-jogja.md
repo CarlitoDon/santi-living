@@ -38,7 +38,7 @@ Memilih akomodasi tepat bisa menghemat biaya hingga 30%. Dengan memahami opsi ya
 
 **Q: Termasuk bantal sprei?** A: Ya, paket lengkap sudah termasuk.
 
-**Q: Area layanan?** A: Sleman, Bantul, Kota Yogya, Kulonprogo, Gunung Kidul.
+**Q: Area layanan?** A: Sleman, Bantul, Kota Yogya, dan Kulonprogo. Gunungkidul tidak dilayani.
 
 **Q: Cara pesan?** A: Hubungi WhatsApp 0895-1911-9092.
 

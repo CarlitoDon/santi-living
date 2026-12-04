@@ -159,7 +159,7 @@ const sewaKarpetJogja: LandingPageConfig = {
     {
       question: 'Area mana saja yang dilayani?',
       answer:
-        'Area prioritas adalah Sleman, Kota Yogyakarta, Bantul, Godean, Mlati, Gamping, Depok, sekitar UGM, Malioboro, dan sebagian Kulon Progo. Untuk Gunungkidul atau area jauh, mohon konfirmasi dulu karena tidak selalu dapat dilayani.',
+        'Area prioritas adalah Sleman, Kota Yogyakarta, Bantul, Godean, Mlati, Gamping, Depok, sekitar UGM, Malioboro, dan sebagian Kulon Progo. Gunungkidul tidak dilayani. Area jauh lain mohon konfirmasi dulu.',
     },
     {
       question: 'Apakah bisa sekalian pesan kasur, kipas, air cooler, atau TV?',
@@ -231,7 +231,7 @@ const sewaKarpetJogja: LandingPageConfig = {
       content: `
         <div id="area-sewa-karpet"></div>
         <p>Area prioritas mencakup Sleman, Kota Jogja, Bantul, Godean, Mlati, Gamping, Depok, sekitar kampus UGM, Malioboro, dan titik acara yang masih aman untuk rute pengantaran. Detail ongkir tetap mengikuti alamat lengkap, akses kendaraan, jam acara, durasi sewa, dan jadwal penjemputan.</p>
-        <p>Untuk area jauh seperti Gunungkidul atau lokasi dengan akses sulit, tim perlu melakukan pengecekan terlebih dahulu. Jika tidak memungkinkan, admin akan memberi tahu sejak awal agar panitia bisa mencari opsi lokal yang lebih aman.</p>
+        <p>Gunungkidul di luar area layanan dan tidak dilayani. Untuk lokasi dengan akses sulit di Sleman, Kota Yogyakarta, Bantul, atau Kulon Progo, tim perlu mengecek rute terlebih dahulu.</p>
         <p>Workshop resmi Santi Living berada di <strong>Jl. Godean KM 10, Sleman, Yogyakarta</strong>, sehingga informasi alamat kirim dan titik patokan sangat membantu estimasi rute.</p>
       `,
     },
@@ -526,7 +526,7 @@ export const sewaKarpetPermadani: LandingPageConfig = {
     {
       question: 'Area pengiriman permadani Santi Living ke mana saja?',
       answer:
-        'Prioritas rute adalah Godean, Sleman, Kota Yogyakarta, Bantul, Depok, Mlati, Gamping, sekitar UGM/Malioboro, dan sebagian Kulon Progo. Untuk Gunungkidul atau area jauh/akses sulit, konfirmasi dulu karena belum tentu bisa dilayani pada tanggal tertentu.',
+        'Prioritas rute adalah Godean, Sleman, Kota Yogyakarta, Bantul, Depok, Mlati, Gamping, sekitar UGM/Malioboro, dan sebagian Kulon Progo. Gunungkidul tidak dilayani. Area jauh atau akses sulit di dalam area layanan perlu dikonfirmasi karena belum tentu bisa pada tanggal tertentu.',
     },
     {
       question: 'Data apa yang perlu dikirim supaya estimasi cepat?',
@@ -728,7 +728,7 @@ en: {
     {
       question: 'Which areas are served?',
       answer:
-        'Priority areas are Sleman, Yogyakarta City, Bantul, Godean, Mlati, Gamping, Depok, around UGM, Malioboro, and parts of Kulon Progo. For Gunungkidul or distant areas, please confirm first as service is not always available.',
+        'Priority areas are Sleman, Yogyakarta City, Bantul, Godean, Mlati, Gamping, Depok, around UGM, Malioboro, and parts of Kulon Progo. Gunungkidul is outside the service area and is not served. Other distant areas need confirmation because service is not always available.',
     },
     {
       question: 'Can I also order mattresses, fans, air coolers, or TVs?',

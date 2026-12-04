@@ -1,6 +1,12 @@
 import type { NextRequest } from 'next/server';
 import { haversineDistance } from '@/lib/calculator-logic';
 import { STORE_LOCATION } from '@/lib/store-location';
+import kecamatanByKabupaten from '@/data/locations/kecamatan.json';
+
+type KecamatanPoint = { lat: number; lng: number };
+
+const KECAMATAN_BY_KABUPATEN = kecamatanByKabupaten as Record<string, KecamatanPoint[]>;
+const GUNUNGKIDUL_CODE = '34.03';
 
 const SERVICE_RADIUS_KM = 60;
 const RATE_LIMIT_WINDOW_MS = 60_000;
@@ -17,6 +23,32 @@ const rateBuckets = new Map<string, RateBucket>();
 export type DeliveryQuoteGuardResult =
   | { allowed: true }
   | { allowed: false; code: 'OUTSIDE_SERVICE_AREA' | 'RATE_LIMITED' };
+
+function nearestKecamatanDistanceKm(
+  latitude: number,
+  longitude: number,
+  points: KecamatanPoint[],
+): number {
+  let nearest = Number.POSITIVE_INFINITY;
+  for (const point of points) {
+    const distance = haversineDistance(latitude, longitude, point.lat, point.lng);
+    if (distance < nearest) nearest = distance;
+  }
+  return nearest;
+}
+
+/** Gunungkidul is outside the service area even when it falls inside the 60 km radius. */
+export function isGunungkidulDestination(latitude: number, longitude: number): boolean {
+  const gunungkidul = KECAMATAN_BY_KABUPATEN[GUNUNGKIDUL_CODE] ?? [];
+  const nearestGunungkidul = nearestKecamatanDistanceKm(latitude, longitude, gunungkidul);
+  let nearestServed = Number.POSITIVE_INFINITY;
+  for (const [code, points] of Object.entries(KECAMATAN_BY_KABUPATEN)) {
+    if (code === GUNUNGKIDUL_CODE) continue;
+    const distance = nearestKecamatanDistanceKm(latitude, longitude, points);
+    if (distance < nearestServed) nearestServed = distance;
+  }
+  return nearestGunungkidul < nearestServed && nearestGunungkidul <= 25;
+}
 
 function getClientKey(request: NextRequest): string {
   const forwardedFor = request.headers.get('x-forwarded-for')?.split(',')[0]?.trim();
@@ -49,7 +81,7 @@ export function guardDeliveryQuoteRequest(
     destinationLatitude,
     destinationLongitude,
   );
-  if (straightLineDistanceKm > SERVICE_RADIUS_KM) {
+  if (straightLineDistanceKm > SERVICE_RADIUS_KM || isGunungkidulDestination(destinationLatitude, destinationLongitude)) {
     return { allowed: false, code: 'OUTSIDE_SERVICE_AREA' };
   }
 
