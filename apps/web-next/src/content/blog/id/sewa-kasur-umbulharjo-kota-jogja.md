@@ -54,7 +54,7 @@ Harga standar Santi Living — sama untuk seluruh Kota Yogyakarta:
 ## Keunggulan Santi Living
 
 1. **Antar kilat 2 jam** — Dekat workshop, pengiriman super cepat ke Umbulharjo.
-2. **Gratis antar jemput** — Tidak ada biaya ongkir.
+2. **Layanan antar jemput praktis** — Biaya ongkir dikonfirmasi saat booking. Promo tersedia: gratis ongkir s/d Rp10rb untuk review Google Maps, gratis 100% untuk sewa 10+ pcs.
 3. **Stok 50+ unit** — Bisa supply event besar.
 4. **Kasur bersih 100%** — 7 tahap sterilisasi.
 5. **Buka setiap hari** — Termasuk hari libur nasional.

@@ -85,7 +85,7 @@ A: Hubungi WhatsApp kami sebelum masa sewa berakhir. Kami akan atur perpanjangan
 > "Halo, saya mau sewa 2 kasur single + paket lengkap untuk 5 hari. Dikirim ke Jl. Kaliurang KM 5, Sleman. Tanggal 20 Mei. Terima kasih."
 
 **Balasan dari Santi Living:**
-> "Halo kak! Terima kasih sudah menghubungi Santi Living. Untuk 2 kasur single paket lengkap (kasur+sprei+bantal+selimut) x 5 hari = Rp350.000. Gratis antar jemput. Apakah sudah deal?"
+> "Halo kak! Terima kasih sudah menghubungi Santi Living. Untuk 2 kasur single paket lengkap (kasur+sprei+bantal+selimut) x 5 hari = Rp350.000. Ongkir dikonfirmasi admin. Apakah sudah deal?"
 
 ## Pesan Sekarang
 

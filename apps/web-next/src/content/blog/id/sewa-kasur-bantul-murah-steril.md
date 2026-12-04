@@ -1,6 +1,6 @@
 ---
 title: "Sewa Kasur Bantul Murah & Steril — Solusi Tamu & Mahasiswa"
-description: "Sewa kasur Bantul murah mulai Rp30.000/hari. Kasur steril, wangi, antar cepat ke Sewon, Kasihan, UMY, ISI, Banguntapan & Bantul Kota. Gratis antar jemput. Chat WA 0895-1911-9092."
+description: "Sewa kasur Bantul murah mulai Rp30.000/hari. Kasur steril, wangi, antar cepat ke Sewon, Kasihan, UMY, ISI, Banguntapan & Bantul Kota. Ongkir dikonfirmasi saat booking. Chat WA 0895-1911-9092."
 pubDate: 2026-08-19
 author: "Tim Santi Living"
 tags: ["sewa kasur bantul", "sewa kasur umy", "sewa kasur isi", "extra bed bantul"]
@@ -49,7 +49,7 @@ Untuk kebutuhan sementara — tamu semalam, kos sebulan, atau acara tiga hari �
 > **Santi Living** — divisi persewaan kasur dari Santi Mebel Yogyakarta. Berpengalaman melayani ribuan pelanggan di Sleman, Bantul, Kota Yogya, dan sekitarnya.
 
 1. **Kasur steril & wangi** — setiap kasur dicuci, dijemur, dan disemprot anti tungau sebelum dikirim. Aman untuk anak-anak dan tamu.
-2. **Gratis antar jemput** area Bantul — Sewon, Kasihan, Banguntapan, Bantul Kota, dan sekitarnya.
+2. **Antar jemput ke Bantul** — Sewon, Kasihan, Banguntapan, Bantul Kota, dan sekitarnya. Ongkir dikonfirmasi saat booking.
 3. **Antar cepat** — dari Jl. Godean KM 10, pengiriman tembus Ringroad Barat & Ringroad Selatan Bantul, pesan pagi bisa dipakai malam.
 4. **Harga mulai Rp30.000/hari** — murah, tanpa DP ribet, bayar setelah barang sampai.
 5. **51+ review bintang 5** — bukti nyata kepuasan pelanggan di Jogja Raya.
@@ -78,7 +78,7 @@ Tips untuk mahasiswa: sewa 2-3 kasur sekaligus biasanya dapat diskon khusus. Sam
 2. Sebutkan tanggal pemakaian dan durasi
 3. Pilih ukuran (single, double, queen, king) dan jumlah
 4. Konfirmasi alamat di Bantul beserta catatan akses
-5. Kasur diantar sesuai jadwal — gratis antar jemput
+5. Kasur diantar sesuai jadwal — ongkir dikonfirmasi saat booking
 
 ## FAQ Sewa Kasur Bantul
 

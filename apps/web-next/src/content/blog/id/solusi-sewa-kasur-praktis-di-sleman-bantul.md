@@ -25,7 +25,7 @@ Tentu saja, seluruh area Kodya dari Umbulharjo, Gondokusuman, Jetis, hingga Wiro
 ## Skema Pengantaran Terpadu
 Mengapa kami bisa menjaga tarif antar kami tetap murah di tengah mahalnya bensin? Karena kami menerapkan sistem logistik rute searah setiap pagi dan sore hari.
 
-- **Promo Bebas Ongkir**: Tersedia khusus untuk order dari area dengan radius sangat dekat (0-3 km dari pool kami). [Cek syaratnya di sini](/sewa-kasur-terdekat).
+- **Promo Spesial**: Gratis ongkir s/d Rp10rb untuk review Google Maps, gratis 100% untuk sewa 10+ pcs. [Info detail](/sewa-kasur-terdekat).
 - **Tarif Flat Terjangkau**: Kami memetakan ongkir berdasar kecamatan. Hanya satu kali bayar di muka, dan kasur sudah *free* biaya penjemputan saat masa sewa Anda habis. Tidak ada tagihan *hidden fee* di belakang.
 
 Jadi, jangan biarkan masalah jarak menahan Anda mendapat fasilitas tidur berkualitas. Pesan lewat HP Anda sekarang, share-lok (berbagi lokasi) yang akurat ke admin kami, dan duduk manis menunggu kasur pesanan Anda datang!

@@ -1,6 +1,6 @@
 ---
 title: "Harga Sewa Kasur 2026: Daftar Lengkap Rp25rb/Hari | Santi Living Jogja"
-description: "💰 Daftar harga sewa kasur 2026: Rp25.000/hari kasur saja, Rp35.000 paket lengkap. Simulasi sewa vs beli hemat Rp1,5 juta! Gratis antar jemput Jogja. WA 0895-1911-9092"
+description: "💰 Daftar harga sewa kasur 2026: Rp25.000/hari kasur saja, Rp35.000 paket lengkap. Simulasi sewa vs beli hemat Rp1,5 juta! Ongkir dikonfirmasi saat booking. WA 0895-1911-9092"
 pubDate: 2026-05-18
 author: "Tim Santi Mebel"
 tags: ["harga sewa kasur", "sewa kasur jogja", "biaya sewa", "tips hemat", "panduan lengkap", "2026"]
@@ -78,8 +78,8 @@ Paket lengkap (kasur + sprei + bantal) jauh lebih hemat daripada menyewa satu pe
 ### 3. Sewa Mingguan/Bulanan untuk Durasi Panjang
 Untuk kebutuhan lebih dari 7 hari, hubungi kami untuk harga khusus. Semakin lama, semakin murah per harinya.
 
-### 4. Manfaatkan Promo Diskon Ongkir
-Kasih review bintang 5 di Google Maps Santi Living dan dapatkan **diskon ongkir hingga 70%**!
+### 4. Manfaatkan Promo Review Google Maps
+Tinggalkan review di Google Maps Santi Living dan dapatkan **gratis ongkir hingga Rp10.000**.
 
 ### 5. Ajak Teman, Dapat Diskon Referral 10%
 Rekomendasikan Santi Living ke teman. Saat teman Anda sewa, Anda berdua dapat diskon 10%.
@@ -101,14 +101,14 @@ Setiap rupiah yang Anda bayar sudah mencakup:
 
 ## Area Pengiriman & Estimasi Biaya Ongkir
 
-- **Godean & sekitar (radius 5 km):** GRATIS
+- **Godean & sekitar:** ongkir dikonfirmasi saat booking (tidak ada radius gratis)
 - **Kota Yogyakarta:** Rp15.000 - Rp25.000
 - **Sleman (luar Godean):** Rp20.000 - Rp30.000
 - **Bantul:** Rp25.000 - Rp35.000
 - **Kulonprogo:** Rp35.000 - Rp50.000
 - **Gunung Kidul:** Rp50.000 - Rp70.000
 
-*Catatan: Ongkir bisa gratis atau diskon besar dengan promo tertentu.*
+*Catatan: Promo yang berlaku hanya gratis ongkir s/d Rp10.000 untuk review Google Maps, dan gratis ongkir 100% untuk sewa kasur lebih dari 10 pcs. Selain itu ongkir dikonfirmasi saat booking.*
 
 ## Siapa yang Butuh Sewa Kasur?
 

@@ -26,7 +26,7 @@ Memilih akomodasi tepat bisa menghemat biaya hingga 30%. Dengan memahami opsi ya
 
 **Santi Living adalah divisi persewaan kasur dari Santi Mebel** yang telah berpengalaman di Yogyakarta. Kami melayani Sleman, Bantul, Kota Yogya, dan sekitarnya.
 
-1. **Gratis antar jemput** — area Sleman dan Bantul
+1. **Antar jemput tersedia** — Sleman, Bantul, Kota Jogja, dan Kulonprogo; ongkir dikonfirmasi saat booking
 2. **Kasur berkualitas** — spring bed, lipat, dastina
 3. **Harga terjangkau** — mulai Rp25.000/hari
 4. **Pengiriman tepat waktu** — 2-4 jam setelah pemesanan

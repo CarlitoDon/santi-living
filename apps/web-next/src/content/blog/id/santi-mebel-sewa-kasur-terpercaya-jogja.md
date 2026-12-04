@@ -72,7 +72,7 @@ Kami melayani area Sleman, Bantul, Kota Yogyakarta, dan Kulonprogo. Biaya ongkir
 
 ## Promo Spesial dari Santi Living
 
-1. **Diskon Ongkir 70%** — Kasih review bintang 5 di Google Maps
+1. **Gratis ongkir s/d Rp10rb** — Tinggalkan review di Google Maps
 2. **Diskon Referral 10%** — Ajak teman sewa, Anda berdua dapat diskon
 3. **Harga Grosir** — Untuk pesanan 10+ unit, harga per unit lebih murah
 

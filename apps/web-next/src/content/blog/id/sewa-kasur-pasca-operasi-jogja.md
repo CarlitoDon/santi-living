@@ -35,7 +35,7 @@ Masa pemulihan pasca operasi umumnya bersifat sementara — berkisar 1 hingga 6 
 Dengan sewa dari Santi Living:
 - **Bayar hanya untuk durasi pemulihan** yang dibutuhkan
 - **Bisa diperpanjang** dengan mudah jika masa pemulihan lebih lama dari perkiraan
-- **Gratis antar jemput** — kami datang ke rumah Anda, pasien tidak perlu bergerak
+- **Antar jemput ke rumah** — kami datang ke lokasi pasien. Ongkir dikonfirmasi saat booking.
 - **Tanpa komitmen jangka panjang** — setelah sembuh, kasur tinggal dikembalikan
 
 ## Cakupan Layanan Area Rumah Sakit dan Rumah di Jogja

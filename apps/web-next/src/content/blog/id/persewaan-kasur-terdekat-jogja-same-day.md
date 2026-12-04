@@ -1,6 +1,6 @@
 ---
-title: "Persewaan Kasur Terdekat Jogja: Gratis Antar, 2 Jam Sampai!"
-description: "⭐ Persewaan kasur terdekat di Jogja — 51 review bintang 5! Gratis antar jemput Sleman, Bantul, Kota Yogya. Kasur bersih HD Foam, mulai Rp25.000/hari. WA 0895-1911-9092"
+title: "Persewaan Kasur Terdekat Jogja: Antar 2 Jam Sampai!"
+description: "⭐ Persewaan kasur terdekat di Jogja — 51 review bintang 5! Antar jemput Sleman, Bantul, Kota Yogya (ongkir dikonfirmasi saat booking). Kasur bersih HD Foam, mulai Rp25.000/hari. WA 0895-1911-9092"
 pubDate: 2026-05-18
 author: "Tim Santi Mebel"
 tags: ["persewaan kasur terdekat", "sewa kasur jogja", "same day delivery", "sleman", "bantul", "sewa kasur"]

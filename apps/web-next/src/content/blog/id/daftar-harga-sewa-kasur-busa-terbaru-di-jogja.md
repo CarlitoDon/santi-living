@@ -36,7 +36,7 @@ Tips: Tanyakan sebelum menyewa!
 - Berapa tarif antarnya per kilometer?
 
 Di Santi Mebel, kami menjaga transparansi penuh:
-* Kami punya program [Gratis Ongkir](/sewa-kasur-terdekat) untuk jarak maksimal 3km dari pusat Godean.
+* Kami punya program promo spesial: gratis ongkir s/d Rp10rb untuk review Google Maps, dan gratis 100% untuk sewa kasur 10+ pcs. Info detail di [halaman terdekat](/sewa-kasur-terdekat).
 * Untuk lokasi yang lebih jauh (Sleman Timur, Kota Jogja, Bantul), berlaku tarif flat per zona yang dibayar satu kali saja (sudah *cover* antar DAN jemput).
 
 Penasaran ingin melihat kalkulasi harga kasur idaman Anda? Cek langsung simulasi total biayanya di halaman **[Daftar Harga Sewa Kasur](/harga-sewa-kasur)** kami. Anda juga bisa langsung chat admin kami agar dibuatkan rincian pesanan. Tepat, transparan, dan pastinya hemat!

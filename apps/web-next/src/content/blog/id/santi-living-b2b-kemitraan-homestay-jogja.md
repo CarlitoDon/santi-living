@@ -31,14 +31,14 @@ Untuk mendukung produktivitas operasional pengelola properti harian, Santi Livin
 
 * **7-Stage Hygiene Process**: Seluruh kasur, sprei, dan bantal melalui proses sterilisasi 7 tahap (termasuk vakum tungau debu, pencucian deterjen antiseptik, sanitasi higienis mendalam, dan penyemprotan sanitizer food-grade) untuk menjamin kehigienisan mutlak bagi tamu Anda.
 * **Kasur High-Density Foam Premium**: Kasur busa orthopedic padat (HD Foam) yang sangat nyaman untuk mencegah nyeri punggung, dilapisi sprei katun berkualitas tinggi berstempel kebersihan resmi.
-* **Gratis Antar Jemput**: Layanan pengantaran dan penjemputan gratis mencakup seluruh wilayah Kota Yogyakarta, Sleman, Bantul, dan Kulonprogo.
+* **Antar Jemput**: Pengantaran dan penjemputan ke Kota Yogyakarta, Sleman, Bantul, dan Kulonprogo. Ongkir dikonfirmasi saat booking.
 * **Penyediaan Paket Pendukung Lengkap**: Tidak terbatas pada kasur harian, kami juga menyediakan sewa bantal, selimut tebal, sprei tambahan, kipas angin berdiri, air cooler hemat listrik, hingga LED TV 32 inci.
 
 ---
 
 ### Wilayah Layanan & Kebijakan Ketat Santi Living
 
-Kami bangga melayani sebagian besar daratan Daerah Istimewa Yogyakarta demi mendukung ekosistem pariwisata daerah. Layanan gratis antar-jemput kami menjangkau seluruh daerah di **Sleman, Bantul, Kota Yogyakarta, dan Kulonprogo (Wates)**. 
+Kami bangga melayani sebagian besar daratan Daerah Istimewa Yogyakarta demi mendukung ekosistem pariwisata daerah. Layanan antar-jemput kami menjangkau **Sleman, Bantul, Kota Yogyakarta, dan Kulonprogo (Wates)**. Biaya ongkir dikonfirmasi saat booking. 
 
 Namun, demi menjaga kualitas layanan, keselamatan armada pengiriman, dan kelayakan jarak tempuh operasional, Santi Living secara tegas memberlakukan **kebijakan pembatasan wilayah (out-of-service boundary)**. Kami **tidak melayani** pengantaran kasur ke wilayah **Gunungkidul (Semanu, Wonosari, dsb.)** karena medan perbukitan yang curam serta kondisi rute yang berisiko tinggi bagi keselamatan kurir pembawa logistik kasur.
 

@@ -1,12 +1,12 @@
 ---
-title: "Sewa Kasur Bantul Terdekat: Gratis Antar Jemput, Harga Mulai Rp25.000"
-description: "⭐ Sewa kasur terdekat di Bantul — gratis antar jemput! Kasur HD Foam bersih wangi, mulai Rp25.000/hari. Melayani Bantul kota, Pleret, Imogiri, dan sekitarnya. Chat WA 0895-1911-9092!"
+title: "Sewa Kasur Bantul Terdekat: Harga Mulai Rp25.000"
+description: "⭐ Sewa kasur terdekat di Bantul — antar jemput tersedia. Kasur HD Foam bersih wangi, mulai Rp25.000/hari. Melayani Bantul kota, Pleret, Imogiri, dan sekitarnya. Chat WA 0895-1911-9092!"
 pubDate: 2026-05-22
 author: "Tim Santi Living"
 tags: ["sewa kasur bantul", "sewa kasur terdekat", "rental kasur bantul", "sewa kasur jogja", "antar jemput kasur", "bantul"]
 ---
 
-Mencari **sewa kasur terdekat di Bantul**? Santi Living melayani pengiriman kasur ke seluruh wilayah Bantul — dari Bantul kota hingga Pleret, Imogiri, Sewon, dan sekitarnya. Gratis antar jemput, harga mulai Rp25.000/hari.
+Mencari **sewa kasur terdekat di Bantul**? Santi Living melayani pengiriman kasur ke seluruh wilayah Bantul — dari Bantul kota hingga Pleret, Imogiri, Sewon, dan sekitarnya. Harga mulai Rp25.000/hari.
 
 Bantul adalah salah satu kabupaten dengan pertumbuhan kos-kosan dan homestay terpesat di Yogyakarta. Banyak mahasiswa ISI, UIN, dan kampus swasta yang memilih kost di Bantul karena harga sewa lebih terjangkau. Kebutuhan kasur tambahan pun tinggi — baik untuk kos, acara keluarga, maupun tamu mendadak.
 

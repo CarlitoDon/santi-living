@@ -1,6 +1,6 @@
 ---
 title: "Sewa TV Jogja untuk Nobar Bola & Event Kampus: Layanan Antar Jemput"
-description: "Cari sewa TV LED di Jogja untuk nobar atau presentasi? Santi Living menyewakan TV 32 inch dengan kualitas gambar HD. Gratis antar jemput area tertentu!"
+description: "Cari sewa TV LED di Jogja untuk nobar atau presentasi? Santi Living menyewakan TV 32 inch dengan kualitas gambar HD. Antar jemput ke lokasi acara. Ongkir dikonfirmasi saat booking."
 pubDate: 2026-04-18
 author: "Admin Santi Living"
 tags: ["sewa tv jogja", "rental tv", "event kampus", "nobar"]

@@ -1,6 +1,6 @@
 ---
-title: "Rental Kasur Jogja: Sewa Kasur Harian Mulai Rp25.000 — Gratis Antar Jemput"
-description: "Rental kasur Jogja — Santi Living menyewakan kasur HD Foam bersih & wangi mulai Rp25.000/hari. Gratis antar jemput Sleman, Bantul, Kota Yogya. 50+ unit ready, same day delivery!"
+title: "Rental Kasur Jogja: Sewa Kasur Harian Mulai Rp25.000"
+description: "Rental kasur Jogja — Santi Living menyewakan kasur HD Foam bersih & wangi mulai Rp25.000/hari. Antar jemput Sleman, Bantul, Kota Yogya (ongkir dikonfirmasi saat booking). 50+ unit ready, same day delivery!"
 pubDate: 2026-05-18
 author: "Tim Santi Mebel"
 tags: ["rental kasur", "sewa kasur jogja", "kasur harian", "antar jemput", "yogyakarta", "santi living"]
@@ -61,8 +61,8 @@ Tidak ada biaya tersembunyi. Harga yang tertera adalah harga final. Promo ongkir
 **5. Stok Ready 50+ Unit**
 Butuh 10, 20, bahkan 50 unit sekaligus? Kami siap supply untuk acara besar, pesantren, atau rombongan tour.
 
-**6. Gratis Antar Jemput**
-Tidak perlu repot ambil dan kembalikan sendiri. Tim kami yang antar dan jemput ke lokasi Anda.
+**6. Antar Jemput ke Lokasi**
+Tim kami antar dan jemput ke lokasi Anda. Biaya ongkir dikonfirmasi saat booking.
 
 ## Cara Rental Kasur di Santi Living
 

@@ -134,7 +134,7 @@
       },
       {
         "q": "Apa saja area jangkauan pengiriman?",
-        "a": "Area layanan aktif kami: Sleman, Bantul, Kota Jogja, dan Kulonprogo. Area terdekat dari Godean mendapat gratis ongkir!"
+        "a": "Area layanan aktif kami: Sleman, Bantul, Kota Jogja, dan Kulonprogo. Biaya ongkir dikonfirmasi saat booking."
       },
       {
         "q": "Berapa lama minimal sewa?",
@@ -144,8 +144,8 @@
   },
   "promo": {
     "badge": "🔥 PROMO TERBATAS",
-    "title": "Diskon Ongkir up to 70%!",
-    "desc": "Cukup berikan review bintang 5 di Google Maps Santi Living dan dapatkan potongan biaya pengiriman hingga 70% untuk penyewaan hari ini.",
+    "title": "Gratis ongkir s/d Rp10rb",
+    "desc": "Tinggalkan review di Google Maps Santi Living dan dapatkan gratis ongkir hingga Rp10.000.",
     "cta": "Tulis Review Sekarang ⭐"
   },
   "location": {

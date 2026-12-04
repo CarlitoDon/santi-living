@@ -55,7 +55,7 @@ Jangan hanya lihat harga murah. Bandingkan juga:
 - Apakah ada denda tersembunyi?
 
 **Contoh perbandingan:**
-- Santi Living: Rp35.000/hari (paket lengkap) + gratis antar jemput
+- Santi Living: Rp35.000/hari (paket lengkap). Ongkir dikonfirmasi saat booking.
 - Marketplace kasur bekas: Rp200.000-400.000 (sekali beli, kualitas tidak terjamin)
 - Hotel: Rp200.000+/malam (tidak untuk jangka panjang)
 

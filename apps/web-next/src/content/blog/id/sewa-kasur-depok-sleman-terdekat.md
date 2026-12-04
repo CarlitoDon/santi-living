@@ -47,7 +47,7 @@ Harga sama dengan area lain di Jogja — tidak ada biaya tambahan untuk area Dep
 ## Keunggulan Santi Living untuk Area Depok Sleman
 
 1. **Antar same day 2-4 jam** — Order sekarang, kasur tiba sebelum malam.
-2. **Gratis antar jemput** — Tidak ada biaya ongkir untuk area Sleman.
+2. **Layanan antar jemput praktis** — Biaya ongkir dikonfirmasi saat booking. Promo tersedia.
 3. **7 tahap higienitas** — Setiap kasur melalui proses sterilisasi ketat.
 4. **HD Foam berkualitas** — Kasur busa high density yang tidak gampang Kempes.
 5. **Stok 50+ unit ready** — Ukuran single sampai king tersedia.

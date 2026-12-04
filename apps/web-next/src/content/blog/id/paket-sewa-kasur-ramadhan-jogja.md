@@ -30,7 +30,7 @@ Kami menghadirkan paket sewa khusus:
 ### Paket Keluarga Besar (2 double + 2 single)
 - Untuk rumah yang menerima banyak kerabat
 - Bisa mix ukuran sesuai kebutuhan
-- Gratis antar-jemput dalam area Jogja
+- Antar jemput di area Jogja (ongkir dikonfirmasi saat booking)
 
 ### Paket VIP (queen + kasur bayi)
 - Untuk tamu orang tua atau keluarga dengan bayi
@@ -55,7 +55,7 @@ Kami menghadirkan paket sewa khusus:
 
 ---
 
-**Butuh kasur tambahan untuk Lebaran?** Pesan sekarang via WhatsApp: [0895-1911-9092](https://wa.me/6289519119092) — Gratis antar jemput se-Jogja!
+**Butuh kasur tambahan untuk Lebaran?** Pesan sekarang via WhatsApp: [0895-1911-9092](https://wa.me/6289519119092) — Ongkir dikonfirmasi saat booking.
 
 > *Santi Living — Sewa Kasur Lebaran Jogja, Sambut Tamu dengan Kenyamanan Terbaik.*
 

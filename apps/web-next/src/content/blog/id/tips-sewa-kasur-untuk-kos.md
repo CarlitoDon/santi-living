@@ -35,7 +35,7 @@ Bagi sebagian besar mahasiswa — terutama yang hanya akan menetap selama 1-4 ta
 
 - **Sewa Paket Lengkap Lebih Murah**: Jika kamu tidak ingin repot membeli sprei, selimut, dan bantal sendiri, lebih baik cari tempat sewa yang menyediakan "Paket Lengkap". Di Santi Living, paket ini jatuhnya jauh lebih murah dibanding menyewa printilan.
 
-- **Perhatikan Ongkos Kirim**: Pastikan tempat sewa menawarkan ongkir gratis atau murah. Kasur adalah barang *bulky*, ongkos ojek pickup bisa mahal! Santi Living melayani gratis ongkir untuk area Godean dan tarif *flat* minim untuk area Jogja lainnya.
+- **Perhatikan Ongkos Kirim**: Pastikan tempat sewa transparan soal ongkir. Kasur adalah barang *bulky*, ongkos ojek pickup bisa mahal! Santi Living punya promo: gratis ongkir s/d Rp10rb untuk review Google Maps, dan gratis 100% untuk sewa 10+ pcs. Biaya lainnya dikonfirmasi saat booking.
 
 > 📖 **[5 Alasan Mahasiswa Jogja Pilih Sewa Kasur →](/artikel/5-alasan-mahasiswa-jogja-pilih-sewa-kasur)**
 

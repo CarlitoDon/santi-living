@@ -1,12 +1,12 @@
 ---
-title: "Sewa Kasur Mlati Sleman: Sepanjang Jl. Magelang, Stok Ready & Gratis Antar"
-description: "Sewa kasur terdekat di Mlati Sleman — sepanjang Jl. Magelang! Gratis antar jemput, stok 50+ unit ready. Kasur bersih HD Foam mulai Rp25.000/hari. Chat WA 0895-1911-9092!"
+title: "Sewa Kasur Mlati Sleman: Sepanjang Jl. Magelang, Stok Ready"
+description: "Sewa kasur terdekat di Mlati Sleman — sepanjang Jl. Magelang! Stok 50+ unit ready. Kasur bersih HD Foam mulai Rp25.000/hari. Ongkir dikonfirmasi saat booking. Chat WA 0895-1911-9092!"
 pubDate: 2026-05-22
 author: "Tim Santi Living"
 tags: ["sewa kasur mlati", "sewa kasur sleman", "jl magelang", "sewa kasur terdekat", "sewa kasur jogja", "mlati"]
 ---
 
-Butuh **sewa kasur di Mlati Sleman**? Santi Living melayani pengiriman kasur ke seluruh wilayah Mlati — dari Jl. Magelang hingga Sinduadi, dari Tegalrejo hingga Sendangadi. Gratis antar jemput, stok selalu ready.
+Butuh **sewa kasur di Mlati Sleman**? Santi Living melayani pengiriman kasur ke seluruh wilayah Mlati — dari Jl. Magelang hingga Sinduadi, dari Tegalrejo hingga Sendangadi. Stok selalu ready. Ongkir dikonfirmasi saat booking.
 
 Mlati adalah kecamatan strategis di Sleman yang menghubungkan Kota Yogyakarta dengan wilayah utara. Banyak perumahan, kos-kosan, dan homestay di area ini. Kebutuhan kasur sewaan tinggi — baik untuk keluarga, mahasiswa, maupun pekerja.
 

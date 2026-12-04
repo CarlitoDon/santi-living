@@ -8,7 +8,7 @@ tags: ["sewa kasur seturan", "sewa kasur babarsari", "sewa kasur sleman", "kos m
 
 Mencari **sewa kasur di Seturan dan Babarsari**? Dua area ini adalah pusat kos-kosan mahasiswa terbesar di Sleman. Dekat dengan UGM, UPN, dan puluhan kampus swasta, Seturan-Babarsari jadi destinasi utama mahasiswa rantau. Dan kebutuhan kasur sewaan? Sangat tinggi.
 
-Santi Living melayani pengiriman kasur ke seluruh area Seturan dan Babarsari — dari Jl. Seturan Raya hingga Jl. Babarsari, dari Condongcatur hingga Caturtunggal. Gratis antar, bisa tiba dalam 2 jam.
+Santi Living melayani pengiriman kasur ke seluruh area Seturan dan Babarsari — dari Jl. Seturan Raya hingga Jl. Babarsari, dari Condongcatur hingga Caturtunggal. Bisa tiba dalam 2 jam. Ongkir dikonfirmasi saat booking.
 
 ## Kenapa Seturan-Babarsari Butuh Sewa Kasur?
 

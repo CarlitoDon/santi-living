@@ -74,7 +74,7 @@ Bandingkan dengan [harga sewa kasur Jogja 2026](/artikel/harga-sewa-kasur-jogja-
 > Santi Living adalah divisi khusus persewaan kasur dari Santi Mebel — penyedia perlengkapan tidur yang sudah dipercaya warga Jogja. Fokus kami satu: kasur bersih, diantar tepat waktu, harga jujur.
 
 1. **Antar paling cepat di Godean & Gamping** — workshop di Jl. Godean KM 10 membuat rute pengantaran terpendek, di hari yang sama.
-2. **Gratis antar jemput** — termasuk penjemputan setelah masa sewa selesai. Anda tidak keluar biaya apa pun selain harga sewa.
+2. **Antar jemput ke lokasi** — termasuk penjemputan setelah masa sewa selesai. Biaya ongkir dikonfirmasi saat booking.
 3. **Kasur berkualitas** — HD Foam density 20–24 kg/m³ dan spring bed yang nyaman untuk tidur harian, bukan sekadar alas darurat.
 4. **Paket lengkap siap tidur** — sprei, bantal, guling, dan selimut sekalian, jadi tamu atau penghuni kos langsung nyaman malam pertama.
 5. **Dipercaya 51+ pelanggan** — rating 5/5 dari pelanggan sewa kasur di Jogja dan sekitarnya.

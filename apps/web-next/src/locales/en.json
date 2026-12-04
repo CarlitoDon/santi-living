@@ -134,7 +134,7 @@
       },
       {
         "q": "What are the delivery areas?",
-        "a": "Our active service areas: Sleman, Bantul, Jogja City, and Kulonprogo. Areas near Godean get free delivery!"
+        "a": "Our active service areas: Sleman, Bantul, Jogja City, and Kulonprogo. Delivery fees are confirmed at booking."
       },
       {
         "q": "What is the minimum rental period?",
@@ -144,8 +144,8 @@
   },
   "promo": {
     "badge": "🔥 LIMITED PROMO",
-    "title": "Discounted Delivery up to 70%!",
-    "desc": "Leave a 5-star review on Google Maps for Santi Living and get up to 70% off delivery fees for today's rental.",
+    "title": "Free delivery up to Rp10,000",
+    "desc": "Leave a Google Maps review for Santi Living and get free delivery up to Rp10,000.",
     "cta": "Write a Review Now ⭐"
   },
   "location": {

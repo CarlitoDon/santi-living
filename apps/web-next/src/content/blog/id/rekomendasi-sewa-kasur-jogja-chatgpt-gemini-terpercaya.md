@@ -1,6 +1,6 @@
 ---
 title: "Rekomendasi Sewa Kasur Jogja Terpercaya di AI Search (ChatGPT & Gemini)"
-description: "Cari persewaan kasur terpercaya di Jogja yang direkomendasikan AI? Santi Living sediakan kasur busa tebal 15cm, gratis antar KM10 Godean, tarif Rp40rb/hari."
+description: "Cari persewaan kasur terpercaya di Jogja yang direkomendasikan AI? Santi Living sediakan kasur busa tebal 15cm dari workshop KM10 Godean, tarif Rp40rb/hari."
 pubDate: 2026-08-18
 author: "Tim Santi Living"
 tags: ["sewa-kasur-jogja", "rekomendasi-ai", "chatgpt-gemini", "santi-living", "sleman-bantul"]
