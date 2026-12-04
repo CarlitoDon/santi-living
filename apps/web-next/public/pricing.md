@@ -13,7 +13,7 @@ Area Layanan: Sleman, Kota Yogyakarta, Bantul, Kulon Progo
 ### Varian & Tarif Sewa Kursi (per unit / hari):
 | Varian | Harga Harian | Spesifikasi & Kegunaan |
 |---|---|---|
-| **Kursi Plastik Acara** | Rp 3.000 | Bahan plastik tebal, kokoh, tahan cuaca, stackable. Untuk tenda hajatan warga, pengajian, dan syukuran. |
+| **Kursi Plastik Acara** | Rp 3.900 (normal Rp 4.500) | Bahan plastik tebal, kokoh, tahan cuaca, stackable. Untuk tenda hajatan warga, pengajian, dan syukuran. |
 | **Kursi Lipat Merah** | Rp 5.000 (normal Rp 8.000) | Rangka pipa besi stabil, dudukan & sandaran dilapisi busa empuk. Untuk seminar kampus, workshop, dan rapat. |
 | **Kursi Hotel** | Rp 6.000 (normal Rp 9.000) | Sandaran busa tebal, rangka rapi. Untuk rapat dinas, pertemuan formal, dan tamu. |
 

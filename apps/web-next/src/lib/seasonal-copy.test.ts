@@ -19,6 +19,7 @@ describe('rewriteSeasonalCopy', () => {
     expect(text).toContain('Harga promo berlaku s/d 17 Des 2026');
     expect(text).toContain('Bantal Rp7.000');
     expect(text).toContain('Air Cooler Rp45.000');
+    expect(text).toContain('Kursi plastik Rp3.900/pc (normal Rp4.500)');
     expect(text).toContain('kursi hotel Rp6.000/pc (normal Rp9.000)');
     expect(text).toContain('Tidak ada tarif per wilayah');
     expect(text).not.toContain('Rp15.000 - Rp25.000');
@@ -30,6 +31,8 @@ describe('rewriteSeasonalCopy', () => {
     expect(text).toContain('Rp40.000/hari');
     expect(text).toContain('Harga High Season Nataru 18 Des – 5 Jan');
     expect(text).not.toContain('normal Rp40.000');
+    expect(text).toContain('Kursi plastik Rp4.500/pc');
+    expect(text).not.toContain('normal Rp4.500');
     expect(text).toContain('kursi hotel Rp9.000/pc');
   });
 });

@@ -25,13 +25,25 @@ type Locale = 'id' | 'en';
 const PAGE_PATH = '/sewa-kursi-jogja';
 const WHATSAPP_DISPLAY = '0895-1911-9092';
 
-const TITLE_ID = 'Sewa Kursi Jogja Mulai Rp3.000 | Siap Antar H-1 Sleman, Jogja & Bantul';
 const TITLE_EN = 'Event Chair Rental Yogyakarta — Plastic, Folding & Hotel Chairs';
 
-const DESCRIPTION_ID =
-  'Sewa kursi Jogja mulai Rp3.000/unit untuk hajatan, seminar & pengajian. Siap antar H-1 Sleman, Kota Jogja & Bantul. Pesan cepat WhatsApp 0895-1911-9092!';
-const DESCRIPTION_EN =
-  'Affordable event chair rental in Yogyakarta for celebrations, gatherings, meetings & weddings in Sleman, Yogyakarta City, Bantul, Kulon Progo. Hundreds of units ready for delivery.';
+function chairMeta(locale: Locale, now = new Date()) {
+  const season = resolvePricingSeason(now);
+  const plastik = formatIdrAmount(resolveChairPrice('plastik', season).price, locale);
+  const hotel = formatIdrAmount(resolveChairPrice('hotel', season).price, locale);
+  if (locale === 'en') {
+    return {
+      title: TITLE_EN,
+      description: `Event chair rental in Yogyakarta from ${plastik}/unit for celebrations, seminars, and weddings. Plastic, folding, and hotel chairs up to ${hotel}/unit/day. Delivery in Sleman, Yogyakarta City, and Bantul. WhatsApp 0895-1911-9092.`,
+      priceRange: `${plastik} - ${hotel}`,
+    };
+  }
+  return {
+    title: `Sewa Kursi Jogja Mulai ${plastik} | Siap Antar H-1 Sleman, Jogja & Bantul`,
+    description: `Sewa kursi Jogja mulai ${plastik}/unit untuk hajatan, seminar & pengajian. Siap antar H-1 Sleman, Kota Jogja & Bantul. Pesan cepat WhatsApp 0895-1911-9092!`,
+    priceRange: `${plastik} - ${hotel}`,
+  };
+}
 
 const KEYWORDS_ID = [
   'sewa kursi jogja',
@@ -96,7 +108,7 @@ type CatalogItem = {
 
 type HeroPriceItem = { name: string; price: string; note: string; compareAt?: string };
 type PriceRow = { type: string; price: string; bestFor: string; compareAt?: string };
-type PackageItem = { name: string; unitCount: string; price: string; basis: string; tag: string; description: string };
+type PackageItem = { name: string; unitCount: string; price: string; basis: string; compareAt?: string; tag: string; description: string };
 type AreaItem = { name: string; detail: string };
 type StepItem = { number: string; title: string; description: string };
 type Testimonial = { name: string; text: string };
@@ -169,9 +181,9 @@ const CONTENT: Record<Locale, PageCopy> = {
   id: {
     h1: 'Sewa Kursi Jogja',
     eyebrow: 'Sewa kursi Jogja / Santi Living',
-    heroLead: 'Mulai Rp3.000/Unit per Hari — Bersih, Kokoh & Siap Kirim Hari Ini',
+    heroLead: 'Mulai {{plastik}}/Unit per Hari — Bersih, Kokoh & Siap Kirim Hari Ini',
     heroIntro:
-      'Sewa kursi Jogja untuk hajatan, pengajian, seminar, dan pernikahan. Kursi plastik Rp3.000, kursi lipat seminar {{lipat}}, dan kursi hotel VIP {{hotel}} per unit per hari. Antar ke Sleman, Kota Jogja, dan Bantul dari workshop Jl. Godean KM 10.',
+      'Sewa kursi Jogja untuk hajatan, pengajian, seminar, dan pernikahan. Kursi plastik {{plastik}}, kursi lipat seminar {{lipat}}, dan kursi hotel VIP {{hotel}} per unit per hari. Antar ke Sleman, Kota Jogja, dan Bantul dari workshop Jl. Godean KM 10.',
     heroCta: 'Cek stok via WhatsApp',
     phoneLabel: `WhatsApp ${WHATSAPP_DISPLAY}`,
     trust: ['Ketersediaan dicek berdasarkan tanggal', 'Antar jemput terjadwal', 'Harga transparan tanpa biaya tersembunyi'],
@@ -180,7 +192,7 @@ const CONTENT: Record<Locale, PageCopy> = {
     heroPrices: [
       {
         name: 'Kursi Plastik Hajatan',
-        price: 'Rp 3.000 / unit / hari',
+        price: '{{plastik-hero}}',
         note: 'Hajatan & syukuran warga',
       },
       {
@@ -209,7 +221,7 @@ const CONTENT: Record<Locale, PageCopy> = {
     packageTitle: 'Paket Hemat untuk Acara RT, RW & Keluarga',
     packageIntro:
       'Paket di bawah memakai kursi plastik sebagai dasar perhitungan. Untuk hajatan di rumah atau tenda, kursi plastik biasanya menutup barisan utama lalu beberapa kursi hotel VIP merapikan area tamu. Untuk pengajian dan arisan warga, susunan dibuat sederhana agar bongkar dan beres-beres cepat. Untuk rapat dan training kantor, kursi lipat seminar membuat ruangan lebih fleksibel. Campuran jenis kursi dihitung ulang oleh admin sesuai kebutuhan acara.',
-    packageNote: 'Estimasi memakai tarif kursi plastik Rp3.000/unit/hari. Ongkir dihitung terpisah.',
+    packageNote: 'Estimasi memakai tarif kursi plastik {{plastik-unit}}. Ongkir dihitung terpisah.',
     packageCta: 'Pesan paket ini',
     areaEyebrow: 'Cakupan wilayah',
     areaTitle: 'Area Antar Kursi Jogja',
@@ -254,8 +266,8 @@ const CONTENT: Record<Locale, PageCopy> = {
     catalog: [
       {
         name: 'Kursi Plastik',
-        price: 'Rp3.000/unit/hari',
-        numericPrice: 3000,
+        price: '{{plastik-unit}}',
+        numericPrice: 3900,
         tag: 'Paling Laris',
         image: '/images/kursi-plastik-biru.webp',
         imageAlt: 'Kursi plastik biru untuk sewa kursi Jogja',
@@ -302,16 +314,16 @@ const CONTENT: Record<Locale, PageCopy> = {
       },
     ],
     priceRows: [
-      { type: 'Kursi plastik', price: 'Rp3.000/unit/hari', bestFor: 'Hajatan, syukuran, dan pengajian dengan tamu banyak.' },
+      { type: 'Kursi plastik', price: '{{plastik-unit}}', bestFor: 'Hajatan, syukuran, dan pengajian dengan tamu banyak.' },
       { type: 'Kursi lipat seminar', price: '{{lipat-unit}}', bestFor: 'Seminar, rapat, training, dan acara kantor.' },
       { type: 'Kursi hotel VIP', price: '{{hotel-unit}}', bestFor: 'Resepsi, akad, dan area tamu yang butuh tampilan rapi.' },
       { type: 'Meja acara / prasmanan', price: 'Konfirmasi via WhatsApp', bestFor: 'Prasmanan, registrasi tamu, dan meja VIP.' },
       { type: 'Karpet permadani', price: 'Konfirmasi via WhatsApp', bestFor: 'Area tamu, pelaminan, dan pengajian.' },
     ],
     packages: [
-      { name: 'Paket 50 Unit', unitCount: '50 kursi plastik', price: 'Rp150.000', basis: '50 × Rp3.000', tag: 'Hemat RT/RW', description: 'Untuk syukuran rumah, pengajian rutin, rapat panitia, atau arisan keluarga.' },
-      { name: 'Paket 100 Unit', unitCount: '100 kursi plastik', price: 'Rp300.000', basis: '100 × Rp3.000', tag: 'Paling Populer', description: 'Untuk hajatan warga, kenduri, tasyakuran pernikahan, atau halal bihalal.' },
-      { name: 'Paket 200 Unit', unitCount: '200 kursi plastik', price: 'Rp600.000', basis: '200 × Rp3.000', tag: 'Kapasitas besar', description: 'Untuk resepsi pernikahan warga, pengajian akbar, atau event instansi dan kampus.' },
+      { name: 'Paket 50 Unit', unitCount: '50 kursi plastik', price: '{{paket-50}}', basis: '50 × {{plastik}}', tag: 'Hemat RT/RW', description: 'Untuk syukuran rumah, pengajian rutin, rapat panitia, atau arisan keluarga.' },
+      { name: 'Paket 100 Unit', unitCount: '100 kursi plastik', price: '{{paket-100}}', basis: '100 × {{plastik}}', tag: 'Paling Populer', description: 'Untuk hajatan warga, kenduri, tasyakuran pernikahan, atau halal bihalal.' },
+      { name: 'Paket 200 Unit', unitCount: '200 kursi plastik', price: '{{paket-200}}', basis: '200 × {{plastik}}', tag: 'Kapasitas besar', description: 'Untuk resepsi pernikahan warga, pengajian akbar, atau event instansi dan kampus.' },
     ],
     areas: [
       { name: 'Sleman', detail: 'Depok, Mlati, Godean, Ngaglik & sekitarnya' },
@@ -330,7 +342,7 @@ const CONTENT: Record<Locale, PageCopy> = {
       { name: 'Mbak Sari — rapat, Kota Yogyakarta', text: 'Pakai kursi lipat untuk training dua hari. Layout gampang diubah antar sesi, komunikasi WhatsApp jelas dari awal sampai pengambilan.' },
     ],
     faqs: [
-      { question: 'Berapa tarif sewa kursi di Jogja?', answer: 'Kursi plastik Rp3.000/unit/hari, kursi lipat seminar {{lipat-unit}}, dan kursi hotel VIP {{hotel-unit}}. Meja acara dan karpet permadani dihitung terpisah sesuai jumlah dan ukuran — konfirmasi via WhatsApp 0895-1911-9092.' },
+      { question: 'Berapa tarif sewa kursi di Jogja?', answer: 'Kursi plastik {{plastik-unit}}, kursi lipat seminar {{lipat-unit}}, dan kursi hotel VIP {{hotel-unit}}. Meja acara dan karpet permadani dihitung terpisah sesuai jumlah dan ukuran — konfirmasi via WhatsApp 0895-1911-9092.' },
       { question: 'Jenis kursi apa yang bisa ditanyakan?', answer: 'Kursi plastik, kursi lipat seminar, dan kursi hotel VIP. Pilihan akhir mengikuti tanggal acara, jumlah, dan stok. Meja acara serta karpet permadani juga tersedia.' },
       { question: 'Berapa minimal order sewa kursi dan bagaimana pengirimannya?', answer: 'Tidak ada minimal order yang kaku — tergantung stok, tanggal, dan rute. Santi Living menyediakan armada pickup dengan antar jemput terjadwal langsung ke lokasi acara.' },
       { question: 'Apakah bisa diantar ke venue saya?', answer: 'Ya, selama venue berada di Sleman, Kota Jogja, Bantul, atau Kulon Progo. Kirim alamat lengkap dan akses bongkar agar rute serta jadwal pengantaran bisa dikonfirmasi.' },
@@ -350,9 +362,9 @@ const CONTENT: Record<Locale, PageCopy> = {
   en: {
     h1: 'Event Chair Rental Yogyakarta',
     eyebrow: 'Event chair rental / Santi Living',
-    heroLead: 'From Rp3,000 per Unit per Day — Clean, Sturdy & Ready Today',
+    heroLead: 'From {{plastik}} per Unit per Day — Clean, Sturdy & Ready Today',
     heroIntro:
-      'Event chair rental in Yogyakarta for celebrations, gatherings, seminars, and weddings. Plastic chairs Rp3,000, seminar folding chairs {{lipat}}, and VIP hotel chairs {{hotel}} per unit per day. Delivered to Sleman, Yogyakarta City, and Bantul from our Jl. Godean KM 10 workshop.',
+      'Event chair rental in Yogyakarta for celebrations, gatherings, seminars, and weddings. Plastic chairs {{plastik}}, seminar folding chairs {{lipat}}, and VIP hotel chairs {{hotel}} per unit per day. Delivered to Sleman, Yogyakarta City, and Bantul from our Jl. Godean KM 10 workshop.',
     heroCta: 'Check stock on WhatsApp',
     phoneLabel: `WhatsApp ${WHATSAPP_DISPLAY}`,
     trust: ['Availability checked by date', 'Scheduled pickup and delivery', 'Transparent pricing without hidden fees'],
@@ -361,7 +373,7 @@ const CONTENT: Record<Locale, PageCopy> = {
     heroPrices: [
       {
         name: 'Plastic Event Chairs',
-        price: 'Rp 3,000 / unit / day',
+        price: '{{plastik-hero}}',
         note: 'Celebrations & community gatherings',
       },
       {
@@ -390,7 +402,7 @@ const CONTENT: Record<Locale, PageCopy> = {
     packageTitle: 'Value Packages for Neighborhood & Family Events',
     packageIntro:
       'These packages use plastic chairs as the base calculation. For home or tent celebrations, plastic chairs usually cover the main rows while a few VIP hotel chairs tidy up the guest area. For community prayers and gatherings, seating is kept simple so packing up is fast. For office meetings and training, seminar folding chairs keep the room flexible. Mixed chair types are recalculated by the admin based on your event.',
-    packageNote: 'Estimates use the plastic chair rate of Rp3,000/unit/day. Delivery fees are calculated separately.',
+    packageNote: 'Estimates use the plastic chair rate of {{plastik-unit}}. Delivery fees are calculated separately.',
     packageCta: 'Book this package',
     areaEyebrow: 'Service coverage',
     areaTitle: 'Chair Delivery Areas in Yogyakarta',
@@ -435,8 +447,8 @@ const CONTENT: Record<Locale, PageCopy> = {
     catalog: [
       {
         name: 'Plastic Chair',
-        price: 'Rp3,000/unit/day',
-        numericPrice: 3000,
+        price: '{{plastik-unit}}',
+        numericPrice: 3900,
         tag: 'Most popular',
         image: '/images/kursi-plastik-biru.webp',
         imageAlt: 'Blue plastic chair available for event chair rental',
@@ -483,16 +495,16 @@ const CONTENT: Record<Locale, PageCopy> = {
       },
     ],
     priceRows: [
-      { type: 'Plastic chair', price: 'Rp3,000/unit/day', bestFor: 'Celebrations and community gatherings with many guests.' },
+      { type: 'Plastic chair', price: '{{plastik-unit}}', bestFor: 'Celebrations and community gatherings with many guests.' },
       { type: 'Seminar folding chair', price: '{{lipat-unit}}', bestFor: 'Seminars, meetings, training, and office events.' },
       { type: 'VIP hotel chair', price: '{{hotel-unit}}', bestFor: 'Receptions, ceremonies, and guest areas that need a tidy look.' },
       { type: 'Event table / buffet', price: 'Confirm via WhatsApp', bestFor: 'Buffet service, guest registration, and VIP tables.' },
       { type: 'Carpet / rug', price: 'Confirm via WhatsApp', bestFor: 'Guest areas, wedding stages, and community gatherings.' },
     ],
     packages: [
-      { name: '50-Unit Package', unitCount: '50 plastic chairs', price: 'Rp150,000', basis: '50 × Rp3,000', tag: 'Neighborhood value', description: 'For home gatherings, routine prayers, committee meetings, or family events.' },
-      { name: '100-Unit Package', unitCount: '100 plastic chairs', price: 'Rp300,000', basis: '100 × Rp3,000', tag: 'Most popular', description: 'For community celebrations, weddings, and neighborhood events.' },
-      { name: '200-Unit Package', unitCount: '200 plastic chairs', price: 'Rp600,000', basis: '200 × Rp3,000', tag: 'Large capacity', description: 'For larger weddings, big community gatherings, or institutional events.' },
+      { name: '50-Unit Package', unitCount: '50 plastic chairs', price: '{{paket-50}}', basis: '50 × {{plastik}}', tag: 'Neighborhood value', description: 'For home gatherings, routine prayers, committee meetings, or family events.' },
+      { name: '100-Unit Package', unitCount: '100 plastic chairs', price: '{{paket-100}}', basis: '100 × {{plastik}}', tag: 'Most popular', description: 'For community celebrations, weddings, and neighborhood events.' },
+      { name: '200-Unit Package', unitCount: '200 plastic chairs', price: '{{paket-200}}', basis: '200 × {{plastik}}', tag: 'Large capacity', description: 'For larger weddings, big community gatherings, or institutional events.' },
     ],
     areas: [
       { name: 'Sleman', detail: 'Depok, Mlati, Godean, Ngaglik & surrounding areas' },
@@ -511,7 +523,7 @@ const CONTENT: Record<Locale, PageCopy> = {
       { name: 'Mbak Sari — meeting, Yogyakarta City', text: 'Used folding chairs for a two-day training. The layout was easy to rearrange between sessions, and WhatsApp communication was clear.' },
     ],
     faqs: [
-      { question: 'How much does chair rental cost in Yogyakarta?', answer: 'Plastic chairs are Rp3,000/unit/day, seminar folding chairs {{lipat-unit}}, and VIP hotel chairs {{hotel-unit}}. Tables and carpets are calculated separately by quantity and size — confirm via WhatsApp 0895-1911-9092.' },
+      { question: 'How much does chair rental cost in Yogyakarta?', answer: 'Plastic chairs are {{plastik-unit}}, seminar folding chairs {{lipat-unit}}, and VIP hotel chairs {{hotel-unit}}. Tables and carpets are calculated separately by quantity and size — confirm via WhatsApp 0895-1911-9092.' },
       { question: 'Which chair types can I ask about?', answer: 'Plastic chairs, seminar folding chairs, and VIP hotel chairs. The final option follows the event date, quantity, and stock. Tables and carpets are also available.' },
       { question: 'Is there a minimum order and how is delivery handled?', answer: 'There is no rigid minimum order — it depends on stock, date, and route. Santi Living provides a pickup fleet with scheduled delivery directly to your event location.' },
       { question: 'Can you deliver to my venue?', answer: 'Yes, as long as the venue is in Sleman, Yogyakarta City, Bantul, or Kulon Progo. Send the full address and unloading access so the route and schedule can be confirmed.' },
@@ -553,9 +565,17 @@ function rateKeyFromLabel(label: string): 'plastik' | 'lipat' | 'hotel' | null {
 }
 
 function fillChairTokens(text: string, locale: Locale, season: PricingSeason): string {
+  const plastik = resolveChairPrice('plastik', season).price;
   const lipat = resolveChairPrice('lipat', season).price;
   const hotel = resolveChairPrice('hotel', season).price;
+  const packageTotal = (count: number) => formatIdrAmount(count * plastik, locale);
   return text
+    .replaceAll('{{paket-200}}', packageTotal(200))
+    .replaceAll('{{paket-100}}', packageTotal(100))
+    .replaceAll('{{paket-50}}', packageTotal(50))
+    .replaceAll('{{plastik-hero}}', chairHero(plastik, locale))
+    .replaceAll('{{plastik-unit}}', chairUnit(plastik, locale))
+    .replaceAll('{{plastik}}', chairPlain(plastik, locale))
     .replaceAll('{{lipat-hero}}', chairHero(lipat, locale))
     .replaceAll('{{hotel-hero}}', chairHero(hotel, locale))
     .replaceAll('{{lipat-unit}}', chairUnit(lipat, locale))
@@ -579,11 +599,18 @@ function materializeChairCopy(locale: Locale, now = new Date()): PageCopy {
     };
   };
 
+  const plastikQuote = resolveChairPrice('plastik', season);
+  const packageCounts = [50, 100, 200];
   return {
     ...copy,
     heroPrices: copy.heroPrices.map((item) => withRate(item)),
     catalog: copy.catalog.map((item) => withRate(item)),
     priceRows: copy.priceRows.map((item) => withRate(item)),
+    packages: copy.packages.map((item, index) => {
+      const count = packageCounts[index];
+      if (!count || !plastikQuote.compareAt) return item;
+      return { ...item, compareAt: formatIdrAmount(count * plastikQuote.compareAt, locale) };
+    }),
     seasonNote: note ?? undefined,
     faqs: copy.faqs.map((faq) => (
       note && /tarif|how much does chair/i.test(faq.question)
@@ -603,7 +630,8 @@ function buildServiceSchema(locale: Locale, copy: PageCopy) {
     '@id': `${pageUrl}#sewa-kursi-jogja`,
     name: copy.h1,
     serviceType: 'Chair Rental',
-    description: locale === 'en' ? DESCRIPTION_EN : DESCRIPTION_ID,
+    description: chairMeta(locale).description,
+    priceRange: chairMeta(locale).priceRange,
     url: pageUrl,
     provider: {
       '@type': 'LocalBusiness',
@@ -679,8 +707,7 @@ export async function generateMetadata({
   const locale: Locale = rawLocale === 'en' ? 'en' : 'id';
   const copy = materializeChairCopy(locale);
   const isEn = locale === 'en';
-  const title = isEn ? TITLE_EN : TITLE_ID;
-  const description = isEn ? DESCRIPTION_EN : DESCRIPTION_ID;
+  const { title, description } = chairMeta(locale);
   const pageUrl = localizedSiteUrl(PAGE_PATH, locale);
   const heroImageUrl = primarySiteUrl('/images/kursi-acara-jogja-pickup.webp');
 
@@ -1006,6 +1033,9 @@ export default async function SewaKursiJogjaPage({
                   </div>
                   <h3 className="lp-serif mt-4 text-xl font-bold">{pkg.name}</h3>
                   <p className={`lp-serif mt-2 text-2xl font-bold tabular-nums ${index === 1 ? 'text-[#a8d7ac]' : 'text-[#315a49]'}`}>
+                    {pkg.compareAt ? (
+                      <s className={`mr-2 text-base font-medium ${index === 1 ? 'text-[#fffaf3]/55' : 'text-[#8a7262]'}`}>{pkg.compareAt}</s>
+                    ) : null}
                     {pkg.price}
                   </p>
                   <p className={`mt-1 text-xs font-semibold ${index === 1 ? 'text-[#fffaf3]/65' : 'text-[#6e5848]'}`}>

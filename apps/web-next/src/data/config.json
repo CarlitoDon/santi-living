@@ -31,7 +31,7 @@
       "highSeason": "Nataru high season prices 18 Dec – 5 Jan"
     },
     "chairs": {
-      "plastik": { "list": 3000 },
+      "plastik": { "list": 4500, "promo": 3900 },
       "lipat": { "list": 8000, "promo": 5000 },
       "hotel": { "list": 9000, "promo": 6000 }
     }

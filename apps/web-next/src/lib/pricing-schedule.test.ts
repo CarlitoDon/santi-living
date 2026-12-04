@@ -56,7 +56,9 @@ describe('pricing schedule', () => {
     expect(resolveChairPrice('hotel', 'promo')).toEqual({ price: 6000, compareAt: 9000 });
     expect(resolveChairPrice('lipat', 'high-season')).toEqual({ price: 8000 });
     expect(resolveChairPrice('hotel', 'high-season')).toEqual({ price: 9000 });
-    expect(resolveChairPrice('plastik', 'promo')).toEqual({ price: 3000 });
+    expect(resolveChairPrice('plastik', 'promo')).toEqual({ price: 3900, compareAt: 4500 });
+    expect(resolveChairPrice('plastik', 'high-season')).toEqual({ price: 4500 });
+    expect(resolveChairPrice('plastik', 'regular')).toEqual({ price: 4500 });
     expect(formatIdrAmount(35000)).toBe('Rp35.000');
     expect(mattressPriceRange('promo')).toEqual({ min: 30000, max: 65000 });
   });
