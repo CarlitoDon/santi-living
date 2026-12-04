@@ -37,7 +37,7 @@ export function Footer() {
             </Link>
             <address className="not-italic text-slate-400 leading-[1.8]">
               <p className="mb-2 flex items-start gap-2">
-                <span className="shrink-0">📍</span>
+                <svg className="shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
                 <span>
                   Jl. Godean KM 10 Geneng, RT.05/RW.04,<br />
                   Sidoagung, Kec. Godean, Kabupaten Sleman,<br />
@@ -99,10 +99,10 @@ export function Footer() {
           <div>
             <h4 className="text-base font-semibold mb-4 text-white">{t('footer.ikuti_kami')}</h4>
             <div className="flex gap-3">
-              <a href={config.socialLinks[0]} target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="flex items-center justify-center w-10 h-10 bg-slate-800 rounded-full text-white hover:bg-blue-600 no-underline motion-interactive motion-lift">
+              <a href={config.socialLinks[0]} target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="flex items-center justify-center w-10 h-10 bg-slate-800 rounded-full text-white hover:bg-emerald-600 no-underline motion-interactive motion-lift">
                 <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
               </a>
-              <a href={config.socialLinks[1]} target="_blank" rel="noopener noreferrer" aria-label="TikTok" className="flex items-center justify-center w-10 h-10 bg-slate-800 rounded-full text-white hover:bg-blue-600 no-underline motion-interactive motion-lift">
+              <a href={config.socialLinks[1]} target="_blank" rel="noopener noreferrer" aria-label="TikTok" className="flex items-center justify-center w-10 h-10 bg-slate-800 rounded-full text-white hover:bg-emerald-600 no-underline motion-interactive motion-lift">
                 <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
               </a>
               <WhatsAppLink source="footer_social" location="footer" aria-label="WhatsApp" className="flex items-center justify-center w-10 h-10 bg-slate-800 rounded-full text-white hover:bg-green-600 no-underline motion-interactive motion-lift">

@@ -79,6 +79,7 @@ export const LandingPageConfigSchema = z.object({
     phone: z.string().optional(),
     bgImage: z.string().optional(),
     bgImageAlt: z.string().optional(),
+    bgImageMobile: z.string().optional(),
   }),
   color: ThemeColorSchema,
   tracking: z.object({
@@ -127,6 +128,7 @@ export type LandingPageConfig = z.infer<typeof LandingPageConfigSchema> & {
       highlightNote?: string;
       bgImage?: string;
       bgImageAlt?: string;
+      bgImageMobile?: string;
       features?: { icon?: string; text?: string }[];
       actions?: {
         type?: 'link' | 'wa';
