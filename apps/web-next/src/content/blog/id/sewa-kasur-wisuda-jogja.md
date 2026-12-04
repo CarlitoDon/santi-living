@@ -163,7 +163,7 @@ Penyedia terpercaya seperti Santi Living menjamin penggantian jika kasur yang di
 
 ### Apakah ada layanan antar-jemput?
 
-Ya, sebagian besar penyedia **sewa kasur wisuda Jogja** menyediakan layanan antar dan jemput gratis untuk area Jogja kota.
+Ya. Santi Living mengantar dan menjemput di Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo. Biaya antar dan jemput dikonfirmasi saat booking, bukan gratis otomatis.
 
 ### Bisa pesan mendadak (hari H)?
 

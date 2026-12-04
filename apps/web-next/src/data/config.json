@@ -30,7 +30,6 @@
     "googleMapsUrl": "https://maps.app.goo.gl/DiUP3REYVqYBHtuA8"
   },
   "deliveryZones": [
-    { "maxDistance": 3, "price": 0 },
     { "maxDistance": 8, "price": 15000 },
     { "maxDistance": 15, "price": 25000 }
   ],

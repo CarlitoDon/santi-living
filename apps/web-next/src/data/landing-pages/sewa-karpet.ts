@@ -15,7 +15,7 @@ const sewaKarpetJogja: LandingPageConfig = {
   meta: {
     title: 'Sewa Karpet Jogja Murah Siap Antar | Karpet Merah & Permadani',
     description:
-      'Sewa karpet Jogja untuk hajatan, pengajian, dan event. Karpet merah runner & permadani bersih harum berstandar laundry. Siap antar se-DIY, chat WA 0895-1911-9092!',
+      'Sewa karpet Jogja untuk hajatan, pengajian, dan event. Karpet merah runner & permadani bersih harum berstandar laundry. Antar ke Sleman, Kota Jogja, Bantul, dan Kulon Progo. WA 0895-1911-9092.',
   },
   hero: {
     title: 'Sewa Karpet Jogja Murah Siap Antar',
@@ -264,7 +264,7 @@ export const sewaKarpetMerah: LandingPageConfig = {
   meta: {
     title: 'Sewa Karpet Merah Jogja Mulai 50rb | Permadani Acara, Pengajian & Tamu',
     description:
-      'Sewa karpet merah Jogja mulai Rp50.000. Karpet merah motif permadani tebal bersih untuk acara, pengajian, tahlilan, & ruang tamu lesehan. Antar jemput se-DIY!',
+      'Sewa karpet merah Jogja mulai Rp50.000. Karpet merah motif permadani tebal bersih untuk acara, pengajian, tahlilan, & ruang tamu lesehan. Antar ke Sleman, Kota Jogja, Bantul, dan Kulon Progo.',
   },
   hero: {
     ...sewaKarpetJogja.hero,

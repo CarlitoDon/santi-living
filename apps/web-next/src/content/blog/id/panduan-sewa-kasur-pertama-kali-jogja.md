@@ -59,7 +59,7 @@ Selama masa sewa, Anda bisa:
 
 Saat masa sewa berakhir:
 - **Hubungi kami** untuk jadwal penjemputan
-- **Kami jemput gratis** di lokasi yang sama
+- **Biaya jemput dikonfirmasi saat booking** di lokasi yang sama. Jemput di akhir sewa tidak gratis.
 - **Tidak perlu cuci** — Kami yang urus semuanya
 
 ## FAQ Sewa Kasur

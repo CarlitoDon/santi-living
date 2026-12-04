@@ -3,7 +3,7 @@ import { getNotionPosts } from '@/lib/notion';
 import { getAllPosts } from '@/lib/blog';
 import { localizedSiteUrl } from '@/lib/site-url';
 
-export const revalidate = false;
+export const revalidate = 3600;
 
 const LOCALES = ['id', 'en'] as const;
 const STATIC_PATHS = [

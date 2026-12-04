@@ -69,7 +69,7 @@ export interface EstimateResult {
   fee: number;
   /** Estimated distance in km */
   distanceKm: number;
-  /** Human-readable fee string e.g. "GRATIS" or "Rp 15.000" */
+  /** Human-readable fee string e.g. "Dikonfirmasi saat booking" or "Rp 15.000" */
   feeLabel: string;
 }
 
@@ -93,6 +93,6 @@ export function getEstimateByKecamatan(
   return {
     fee,
     distanceKm: zone.distanceKm,
-    feeLabel: fee === 0 ? "GRATIS" : `Rp ${fee.toLocaleString("id-ID")}`,
+    feeLabel: fee === 0 ? "Dikonfirmasi saat booking" : `Rp ${fee.toLocaleString("id-ID")}`,
   };
 }

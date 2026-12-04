@@ -17,7 +17,7 @@ Berikut alasan kenapa **sewa kasur** menjadi solusi terbaik:
 - **Hemat biaya** — Tidak perlu beli kasur baru untuk kebutuhan sementara
 - **Bersih & higienis** — Santi Living melakukan sterilisasi 7 tahap sebelum pengiriman
 - **Fleksibel durasi** — Bisa sewa harian, mingguan, atau bulanan sesuai masa pemulihan
-- **Antar jemput gratis** — Kami antar langsung ke rumah Anda di area Jogja
+- **Antar jemput** — Kami antar ke rumah Anda. Biaya antar dan jemput dikonfirmasi saat booking.
 
 ## Paket Sewa Kasur untuk Kebutuhan Medis
 

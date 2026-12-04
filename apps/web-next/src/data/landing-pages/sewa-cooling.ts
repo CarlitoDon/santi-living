@@ -3,7 +3,7 @@ import type { LandingPageConfig } from '@/types/landing';
 export const sewaCooling: LandingPageConfig = {
   meta: {
     title: 'Sewa Air Cooler Jogja Mulai 35rb | Portable Hemat Listrik Lebih Dingin',
-    description: 'Sewa air cooler Jogja mulai Rp35.000/hari. Portable hemat listrik, lebih dingin dari kipas angin, cocok untuk kamar kos & acara. Siap antar se-DIY!',
+    description: 'Sewa air cooler Jogja mulai Rp35.000/hari. Portable hemat listrik, lebih dingin dari kipas angin, cocok untuk kamar kos & acara. Antar ke Sleman, Kota Jogja, Bantul, dan Kulon Progo.',
   },
   hero: {
     title: 'Sewa Air Cooler Jogja Mulai 35rb',

@@ -1,6 +1,6 @@
 import { timingSafeEqual } from 'node:crypto';
 import { verifyWebhookSignature } from '@notionhq/client';
-import { revalidateTag } from 'next/cache';
+import { revalidatePath, revalidateTag } from 'next/cache';
 import { NextRequest, NextResponse } from 'next/server';
 import { z } from 'zod';
 import {
@@ -87,6 +87,8 @@ export async function POST(request: NextRequest) {
     // remain permanently available under an unknown route.
     revalidateTag(NOTION_POST_DETAILS_TAG, 'max');
   }
+
+  revalidatePath('/sitemap.xml');
 
   return NextResponse.json({
     received: true,

@@ -28,8 +28,8 @@ describe('sitemap cache stability', () => {
     }]);
   });
 
-  it('is cached indefinitely until an on-demand content event', () => {
-    expect(revalidate).toBe(false);
+  it('revalidates on an hourly interval so the sitemap does not stay stale', () => {
+    expect(revalidate).toBe(3600);
   });
 
   it('does not stamp static URLs with the request time', async () => {

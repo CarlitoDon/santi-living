@@ -1,6 +1,6 @@
 ---
 title: "Sewa Selimut dan Kasur untuk Musim Wisuda UGM & UNY di Jogja"
-description: "Persiapan keluarga datang wisuda ke Jogja? Hemat biaya dengan paket sewa kasur busa dan selimut terdekat dari UGM & UNY. Antar jemput gratis!"
+description: "Persiapan keluarga datang wisuda ke Jogja? Hemat biaya dengan paket sewa kasur busa dan selimut terdekat dari UGM & UNY. Biaya antar dan jemput dikonfirmasi saat booking."
 pubDate: 2026-04-18
 author: "Admin Santi Living"
 tags: ["wisuda UGM", "wisuda UNY", "paket sewa kasur selimut", "rombongan keluarga"]

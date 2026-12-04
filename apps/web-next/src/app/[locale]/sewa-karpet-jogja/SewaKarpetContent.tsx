@@ -129,7 +129,7 @@ export function SewaKarpetContent({
                 </h1>
                 <p className="lp-hero-subtitle" data-reveal="up" data-reveal-delay="90">
                   Karpet polos, permadani motif emas, merah, hingga hijau untuk tahlilan, aqiqah,
-                  pengajian, dan pernikahan. Bersih terawat, antar jemput langsung se-DIY.
+                  pengajian, dan pernikahan. Bersih terawat, antar jemput ke Sleman, Kota Jogja, Bantul, dan Kulon Progo.
                 </p>
 
                 <div className="lp-hero-actions" data-reveal="up" data-reveal-delay="140">
