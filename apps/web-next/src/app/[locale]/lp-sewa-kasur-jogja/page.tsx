@@ -187,33 +187,33 @@ export default async function LpSewaKasurJogjaPage({
   const currentLocale = locale === 'en' ? 'en' : 'id';
 
   return (
-    <main className="min-h-screen bg-[#FDFBF7] text-stone-900">
+    <main className="lp-root min-h-screen bg-[#f4ebdd] text-[#261a14]">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(buildServiceSchema(currentLocale)) }}
       />
 
       {/* Minimalist header — no outbound links */}
-      <header className="sticky top-0 z-30 border-b border-stone-200/80 bg-white/95 backdrop-blur-sm">
+      <header className="sticky top-0 z-30 border-b border-[#ddcbb8] bg-[#fffaf3]/95 backdrop-blur-sm">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6">
           <div className="flex items-center gap-3" aria-label="Santi Living">
             <span
               aria-hidden="true"
-              className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#315a72] text-base font-black text-white shadow-sm"
+              className="lp-serif flex h-9 w-9 items-center justify-center rounded-full bg-[#261a14] text-sm font-bold text-[#f4ebdd] shadow-sm"
             >
-              S
+              SL
             </span>
             <div>
-              <span className="block text-lg font-black tracking-tight text-stone-900">Santi Living</span>
-              <span className="block text-[10px] font-semibold uppercase tracking-wider text-stone-500">Persewaan DIY</span>
+              <span className="lp-serif block text-lg font-bold tracking-tight text-[#261a14]">Santi Living</span>
+              <span className="block text-[10px] font-semibold uppercase tracking-wider text-[#6e5848]">Persewaan DIY</span>
             </div>
           </div>
           <div className="flex items-center gap-2">
-            <span className="rounded-full bg-[#315a72]/10 border border-[#315a72]/20 px-3 py-1 text-xs font-bold text-[#315a72]">
+            <span className="rounded-full border border-[#315a49]/25 bg-[#e5efe9] px-3 py-1 text-xs font-bold text-[#244537]">
               Layanan Resmi Persewaan DIY
             </span>
-            <span className="hidden sm:inline-flex items-center gap-1.5 rounded-full bg-emerald-50 border border-emerald-200/60 px-3 py-1 text-xs font-semibold text-emerald-800">
-              <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+            <span className="hidden items-center gap-1.5 rounded-full border border-[#ddcbb8] bg-[#f7f0e6] px-3 py-1 text-xs font-semibold text-[#473227] sm:inline-flex">
+              <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-[#1fb855]"></span>
               Siap Antar Hari Ini (07.00 - 21.00 WIB)
             </span>
           </div>
@@ -221,61 +221,67 @@ export default async function LpSewaKasurJogjaPage({
       </header>
 
       {/* Hero: Asymmetric 2-column layout */}
-      <section className="border-b border-stone-200/70 py-10 sm:py-14 lg:py-18">
+      <section
+        className="border-b border-[#ddcbb8] py-10 sm:py-14 lg:py-16"
+        style={{
+          background:
+            'radial-gradient(circle at 88% 12%, rgb(49 90 73 / 12%), transparent 28rem), #f4ebdd',
+        }}
+      >
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
-          <div className="lg:grid lg:grid-cols-12 lg:gap-12 lg:items-start">
+          <div className="lg:grid lg:grid-cols-12 lg:items-start lg:gap-12">
             {/* Left Column (col-span-7) */}
             <div className="lg:col-span-7">
-              <div className="inline-flex items-center gap-2 rounded-full border border-[#315a72]/20 bg-[#315a72]/10 px-3.5 py-1 text-xs font-bold tracking-wide text-[#315a72]">
-                <span>⭐</span> Rental Kasur Jogja
-              </div>
+              <p className="lp-eyebrow lp-eyebrow-dark mb-3">
+                Santi Living / Rental Kasur Jogja
+              </p>
 
-              <h1 className="mt-3 text-3xl font-black tracking-tight text-stone-900 sm:text-4xl md:text-5xl">
+              <h1 className="lp-serif text-3xl font-bold tracking-[-0.045em] text-[#261a14] sm:text-4xl md:text-5xl" style={{ lineHeight: 1.03 }}>
                 Sewa Kasur Busa Jogja
               </h1>
-              <p className="mt-2 text-lg font-bold text-[#315a72]">
+              <p className="mt-3 text-lg font-bold text-[#315a49]">
                 Tebal 20 cm, bersih &amp; siap antar hari ini. Mulai Rp30.000/hari.
               </p>
 
-              <p className="mt-2 text-sm leading-relaxed text-stone-600 sm:text-base">
+              <p className="mt-2 text-sm leading-relaxed text-[#5d4638] sm:text-base">
                 Lengkap dengan set sprei bersih. Antar cepat ke Sleman, Kota Jogja, Bantul &amp; Kulon Progo.
               </p>
 
-              <div className="mt-4 inline-flex items-center gap-2 rounded-xl border border-stone-200 bg-white px-3.5 py-2 shadow-sm text-xs">
-                <span className="text-amber-500 font-bold">★★★★★ 5.0</span>
-                <span className="text-stone-300">•</span>
-                <span className="font-semibold text-stone-600">100+ Ulasan Maps</span>
-                <span className="text-stone-300">•</span>
-                <span className="rounded bg-[#D95D24]/10 px-1.5 py-0.5 font-bold text-[#D95D24]">Gratis ongkir s/d Rp10rb</span>
+              <div className="mt-4 inline-flex flex-wrap items-center gap-2 rounded-full border border-[#ddcbb8] bg-[#fffaf3] px-4 py-2 text-xs shadow-sm">
+                <span className="font-bold text-amber-600">★★★★★ 5.0</span>
+                <span className="text-[#c8b29b]">•</span>
+                <span className="font-semibold text-[#473227]">100+ Ulasan Maps</span>
+                <span className="text-[#c8b29b]">•</span>
+                <span className="rounded-full bg-[#e5efe9] px-2 py-0.5 font-bold text-[#244537]">Gratis ongkir s/d Rp10rb</span>
               </div>
 
               {/* Foto Kamar Tidur Siap Pakai */}
-              <div className="mt-5 overflow-hidden rounded-2xl border border-stone-200 shadow-md">
+              <div className="mt-5 overflow-hidden rounded-2xl border border-[#ddcbb8] shadow-[0_18px_38px_rgba(38,26,20,0.12)]">
                 <Image
                   src="/images/hero-kasur-lantai-mocha.webp"
                   alt="Kasur busa lantai steril tebal 20 cm sprei cokelat mocha tanpa dipan siap pakai Santi Living Jogja"
                   width={640}
                   height={400}
-                  className="w-full h-auto object-cover"
+                  className="h-auto w-full object-cover"
                   priority
                 />
               </div>
 
               {/* Benefit points: visible on lg */}
-              <div className="hidden lg:grid mt-6 grid gap-3 sm:grid-cols-2">
+              <div className="mt-6 hidden gap-3 sm:grid-cols-2 lg:grid">
                 {BENEFITS.map((benefit) => (
                   <div
                     key={benefit.title}
-                    className="flex items-start gap-3 rounded-xl border border-stone-200/80 bg-white p-3.5 shadow-sm"
+                    className="flex items-start gap-3 rounded-xl border border-[#ddcbb8] bg-[#fffaf3] p-4 shadow-[0_8px_20px_rgba(38,26,20,0.05)]"
                   >
-                    <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-[#315a72]/10 text-[#315a72]">
+                    <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-[#e5efe9] text-[#244537]">
                       <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M5 13l4 4L19 7" />
                       </svg>
                     </div>
                     <div>
-                      <p className="text-sm font-bold text-stone-900">{benefit.title}</p>
-                      <p className="mt-0.5 text-xs leading-relaxed text-stone-600">{benefit.description}</p>
+                      <p className="lp-serif text-sm font-bold text-[#261a14]">{benefit.title}</p>
+                      <p className="mt-0.5 text-xs leading-relaxed text-[#6e5848]">{benefit.description}</p>
                     </div>
                   </div>
                 ))}
@@ -293,16 +299,16 @@ export default async function LpSewaKasurJogjaPage({
             {BENEFITS.map((benefit) => (
               <div
                 key={benefit.title}
-                className="flex items-start gap-3 rounded-xl border border-stone-200/80 bg-white p-3.5 shadow-sm"
+                className="flex items-start gap-3 rounded-xl border border-[#ddcbb8] bg-[#fffaf3] p-4 shadow-sm"
               >
-                <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-[#315a72]/10 text-[#315a72]">
+                <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-[#e5efe9] text-[#244537]">
                   <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M5 13l4 4L19 7" />
                   </svg>
                 </div>
                 <div>
-                  <p className="text-sm font-bold text-stone-900">{benefit.title}</p>
-                  <p className="mt-0.5 text-xs leading-relaxed text-stone-600">{benefit.description}</p>
+                  <p className="lp-serif text-sm font-bold text-[#261a14]">{benefit.title}</p>
+                  <p className="mt-0.5 text-xs leading-relaxed text-[#6e5848]">{benefit.description}</p>
                 </div>
               </div>
             ))}
@@ -314,13 +320,11 @@ export default async function LpSewaKasurJogjaPage({
       <section className="py-14 md:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <div className="mx-auto max-w-2xl text-center">
-            <div className="inline-flex items-center gap-1.5 rounded-full bg-stone-100 px-3 py-1 text-xs font-bold text-stone-700">
-              Tarif Transparan &amp; Jujur
-            </div>
-            <h2 className="mt-3 text-2xl font-black text-stone-900 sm:text-3xl">
+            <p className="lp-eyebrow lp-eyebrow-dark justify-center">Tarif Transparan &amp; Jujur</p>
+            <h2 className="lp-serif text-2xl font-bold tracking-[-0.04em] text-[#261a14] sm:text-4xl">
               Pilihan Ukuran Kasur Busa
             </h2>
-            <p className="mt-2 text-sm text-stone-600">
+            <p className="mt-2.5 text-sm leading-relaxed text-[#6e5848]">
               Tarif harian jujur tanpa biaya tersembunyi. Tersedia kasur busa saja atau paket lengkap
               (kasur + sprei wangi hotel + bantal + selimut).
             </p>
@@ -330,52 +334,52 @@ export default async function LpSewaKasurJogjaPage({
             {MATTRESS_SIZES.map((item) => (
               <div
                 key={item.name}
-                className={`relative flex flex-col justify-between rounded-2xl border bg-white p-6 shadow-sm transition-all hover:shadow-md ${
+                className={`relative flex flex-col justify-between rounded-2xl border bg-[#fffaf3] p-6 shadow-[0_12px_28px_rgba(38,26,20,0.06)] transition-all hover:-translate-y-1 hover:shadow-[0_20px_40px_rgba(38,26,20,0.11)] ${
                   item.popular
-                    ? 'border-[#315a72] ring-2 ring-[#315a72]/15'
-                    : 'border-stone-200/90'
+                    ? 'border-2 border-[#315a49] ring-2 ring-[#315a49]/10'
+                    : 'border-[#ddcbb8]'
                 }`}
               >
                 {item.popular ? (
-                  <span className="absolute -top-3 right-6 rounded-full bg-[#D95D24] px-3 py-0.5 text-[11px] font-black uppercase tracking-wider text-white shadow-sm">
+                  <span className="absolute -top-3 right-6 rounded-full bg-[#315a49] px-3 py-0.5 text-[11px] font-extrabold uppercase tracking-wider text-white shadow-sm">
                     Paling Diminati
                   </span>
                 ) : null}
                 <div>
-                  <div className="relative mb-4 aspect-[4/3] w-full overflow-hidden rounded-xl bg-stone-100">
+                  <div className="relative mb-4 aspect-[4/3] w-full overflow-hidden rounded-xl bg-[#efe4d7]">
                     <Image
                       src={item.image}
                       alt={item.name}
                       fill
                       sizes="(max-width: 768px) 100vw, 50vw"
-                      className="object-cover rounded-xl"
+                      className="rounded-xl object-cover"
                     />
                   </div>
-                  <div className="inline-block rounded-md bg-stone-100 px-2.5 py-1 text-xs font-semibold text-stone-700">
+                  <div className="inline-block rounded-full bg-[#f7f0e6] px-3 py-1 text-xs font-semibold text-[#5d4638]">
                     {item.dimension}
                   </div>
-                  <h3 className="mt-3 text-xl font-bold text-stone-900">{item.name}</h3>
+                  <h3 className="lp-serif mt-3 text-xl font-bold text-[#261a14]">{item.name}</h3>
 
-                  <div className="mt-4 rounded-xl border border-stone-200/80 bg-stone-50/80 p-4">
+                  <div className="mt-4 rounded-xl border border-[#ddcbb8] bg-[#f7f0e6] p-4">
                     <div className="flex items-center justify-between py-1 text-sm">
-                      <span className="text-stone-600">Kasur Saja:</span>
-                      <span className="font-extrabold text-stone-900">{item.priceOnly}</span>
+                      <span className="text-[#5d4638]">Kasur Saja:</span>
+                      <span className="lp-serif font-bold tabular-nums text-[#261a14]">{item.priceOnly}</span>
                     </div>
-                    <div className="flex items-center justify-between border-t border-stone-200/80 pt-2 text-sm">
-                      <span className="font-bold text-[#315a72]">Paket Lengkap (Bedding):</span>
-                      <span className="text-lg font-black text-[#315a72]">{item.priceComplete}</span>
+                    <div className="flex items-center justify-between border-t border-[#ddcbb8] pt-2 text-sm">
+                      <span className="font-bold text-[#315a49]">Paket Lengkap (Bedding):</span>
+                      <span className="lp-serif text-lg font-bold tabular-nums text-[#315a49]">{item.priceComplete}</span>
                     </div>
                   </div>
 
-                  <p className="mt-4 text-sm leading-relaxed text-stone-600">{item.description}</p>
+                  <p className="mt-4 text-sm leading-relaxed text-[#6e5848]">{item.description}</p>
                 </div>
                 <div className="pt-6">
                   <a
                     href="#form-pemesanan"
                     className={`block w-full rounded-xl py-3 text-center text-sm font-bold transition ${
                       item.popular
-                        ? 'bg-[#315a72] text-white hover:bg-[#28495c] shadow-sm'
-                        : 'bg-stone-100 text-stone-800 hover:bg-stone-200'
+                        ? 'bg-[#315a49] text-white shadow-sm hover:bg-[#244537]'
+                        : 'border border-[#315a49]/30 bg-transparent text-[#244537] hover:bg-[#315a49] hover:text-white'
                     }`}
                   >
                     Pilih Ukuran Ini
@@ -386,32 +390,63 @@ export default async function LpSewaKasurJogjaPage({
           </div>
 
           {/* Paket Spesial & Sewa Durasi */}
-          <div className="mt-14">
+          <div className="mt-16">
             <div className="mx-auto max-w-2xl text-center">
-              <h3 className="text-xl font-black text-stone-900 sm:text-2xl">Paket Spesial &amp; Sewa Durasi</h3>
-              <p className="mt-1 text-sm text-stone-600">Diskon khusus untuk pemesanan rombongan &amp; masa sewa fleksibel</p>
+              <p className="lp-eyebrow lp-eyebrow-dark justify-center">Hemat Rombongan &amp; Acara</p>
+              <h3 className="lp-serif text-2xl font-bold tracking-[-0.035em] text-[#261a14] sm:text-3xl">
+                Paket Spesial &amp; Sewa Durasi
+              </h3>
+              <p className="mt-1.5 text-sm text-[#6e5848]">
+                Diskon khusus untuk pemesanan rombongan &amp; masa sewa fleksibel
+              </p>
             </div>
-            <div className="mt-8 grid gap-5 md:grid-cols-2 max-w-3xl mx-auto">
-              {SPECIAL_PACKAGES.map((pkg) => (
+            <div className="mx-auto mt-8 grid max-w-3xl gap-5 md:grid-cols-2">
+              {SPECIAL_PACKAGES.map((pkg, idx) => (
                 <div
                   key={pkg.name}
-                  className="flex flex-col justify-between rounded-2xl bg-white border border-stone-200/90 p-6 shadow-sm hover:shadow-md transition-all"
+                  className={`flex flex-col justify-between rounded-2xl border p-6 shadow-[0_12px_28px_rgba(38,26,20,0.06)] transition-all hover:-translate-y-1 ${
+                    idx === 1
+                      ? 'border-[#261a14] bg-[#261a14] text-[#fffaf3]'
+                      : 'border-[#ddcbb8] bg-[#fffaf3] text-[#261a14]'
+                  }`}
                 >
                   <div>
                     <div className="flex items-center justify-between">
-                      <span className="rounded-full bg-[#D95D24]/10 border border-[#D95D24]/20 px-2.5 py-0.5 text-[11px] font-bold text-[#D95D24]">
+                      <span
+                        className={`rounded-full px-2.5 py-0.5 text-[11px] font-bold ${
+                          idx === 1
+                            ? 'bg-[#fffaf3]/15 text-[#a8d7ac]'
+                            : 'bg-[#e5efe9] text-[#244537]'
+                        }`}
+                      >
                         {pkg.tag}
                       </span>
-                      <span className="rounded-full bg-emerald-50 border border-emerald-200/60 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-800">Siap Kirim</span>
+                      <span
+                        className={`rounded-full px-2.5 py-0.5 text-[11px] font-semibold ${
+                          idx === 1
+                            ? 'bg-[#315a49] text-[#fffaf3]'
+                            : 'bg-[#f7f0e6] text-[#5d4638]'
+                        }`}
+                      >
+                        Siap Kirim
+                      </span>
                     </div>
-                    <p className="mt-4 text-lg font-bold text-stone-900">{pkg.name}</p>
-                    <p className="mt-1 text-xl font-black text-[#315a72]">{pkg.highlight}</p>
-                    <p className="mt-2 text-sm leading-relaxed text-stone-600">{pkg.description}</p>
+                    <p className="lp-serif mt-4 text-xl font-bold">{pkg.name}</p>
+                    <p className={`lp-serif mt-1 text-lg font-bold ${idx === 1 ? 'text-[#a8d7ac]' : 'text-[#315a49]'}`}>
+                      {pkg.highlight}
+                    </p>
+                    <p className={`mt-2 text-sm leading-relaxed ${idx === 1 ? 'text-[#fffaf3]/75' : 'text-[#6e5848]'}`}>
+                      {pkg.description}
+                    </p>
                   </div>
                   <div className="pt-5">
                     <a
                       href="#form-pemesanan"
-                      className="block w-full rounded-xl bg-[#315a72] py-2.5 text-center text-xs font-bold text-white transition hover:bg-[#28495c] shadow-sm"
+                      className={`block w-full rounded-xl py-2.5 text-center text-xs font-bold transition ${
+                        idx === 1
+                          ? 'bg-[#fffaf3] text-[#261a14] hover:bg-white'
+                          : 'bg-[#315a49] text-white hover:bg-[#244537]'
+                      }`}
                     >
                       Pesan Paket Ini
                     </a>
@@ -424,45 +459,45 @@ export default async function LpSewaKasurJogjaPage({
       </section>
 
       {/* Section Jaminan Higienis & Armada */}
-      <section className="border-t border-stone-200/80 bg-white py-14 md:py-20">
+      <section className="border-t border-[#ddcbb8] bg-[#f7f0e6] py-14 md:py-20">
         <div className="mx-auto max-w-5xl px-4 sm:px-6">
           <div className="mx-auto max-w-2xl text-center">
-            <div className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-3 py-1 text-xs font-bold text-emerald-800">
+            <p className="lp-eyebrow lp-eyebrow-dark justify-center">
               Jaminan Higienis &amp; Armada Cepat
-            </div>
-            <h2 className="mt-3 text-2xl font-black text-stone-900 sm:text-3xl">
+            </p>
+            <h2 className="lp-serif text-2xl font-bold tracking-[-0.04em] text-[#261a14] sm:text-4xl">
               Bersih Higienis &amp; Siap Kirim ke Depan Kamar Anda
             </h2>
-            <p className="mt-2 text-sm text-stone-600">
-              Setiap kasur dibersihkan dengan standar higienis tinggi dan diantar armada pickup terlindung langsung dari pangkalan Pelemgurih Gamping &amp; Workshop Godean KM 10.
+            <p className="mt-2.5 text-sm leading-relaxed text-[#6e5848]">
+              Setiap kasur dibersihkan dengan standar higienis tinggi dan diantar armada pickup
+              terlindung langsung dari pangkalan Pelemgurih Gamping &amp; Workshop Godean KM 10.
             </p>
           </div>
 
-          <figure className="mt-8 overflow-hidden rounded-2xl border border-stone-200 shadow-lg">
+          <figure className="mt-8 overflow-hidden rounded-2xl border border-[#ddcbb8] shadow-[0_18px_38px_rgba(38,26,20,0.12)]">
             <Image
               src="/images/hero-pengiriman-santi-living.webp"
               alt="Pengantaran kasur busa Santi Living Jogja"
               width={1200}
               height={630}
-              className="w-full h-auto object-cover"
+              className="h-auto w-full object-cover"
             />
           </figure>
         </div>
       </section>
 
       {/* Social proof / Testimoni */}
-      <section className="border-t border-stone-200/80 bg-stone-50 py-14 md:py-20">
+      <section className="border-t border-[#ddcbb8] bg-[#f4ebdd] py-14 md:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <div className="mx-auto max-w-2xl text-center">
-            <div className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-3 py-1 text-xs font-bold text-emerald-800">
-              Ulasan Pelanggan Jogja
-            </div>
-            <h2 className="mt-3 text-2xl font-black text-stone-900 sm:text-3xl">
+            <p className="lp-eyebrow lp-eyebrow-dark justify-center">Ulasan Pelanggan Jogja</p>
+            <h2 className="lp-serif text-2xl font-bold tracking-[-0.04em] text-[#261a14] sm:text-4xl">
               Dipercaya Tamu, Keluarga &amp; Penginapan di Jogja
             </h2>
-            <p className="mt-2 text-sm text-stone-600">
-              Pangkalan armada: Pelemgurih Gamping &amp; Workshop Godean KM 10 - siap antar terjadwal
-              langsung sampai ke kamar tidur Anda di Sleman, Kota Jogja, Bantul &amp; Kulon Progo.
+            <p className="mt-2.5 text-sm leading-relaxed text-[#6e5848]">
+              Pangkalan armada: Pelemgurih Gamping &amp; Workshop Godean KM 10 — siap antar
+              terjadwal langsung sampai ke kamar tidur Anda di Sleman, Kota Jogja, Bantul &amp;
+              Kulon Progo.
             </p>
           </div>
 
@@ -470,18 +505,18 @@ export default async function LpSewaKasurJogjaPage({
             {TESTIMONIALS.map((item) => (
               <figure
                 key={item.name}
-                className="flex flex-col justify-between rounded-2xl border border-stone-200/90 bg-white p-6 shadow-sm"
+                className="flex flex-col justify-between rounded-2xl border border-[#ddcbb8] bg-[#fffaf3] p-6 shadow-[0_10px_24px_rgba(38,26,20,0.05)]"
               >
                 <div>
-                  <div aria-label="Rating bintang 5" className="flex items-center gap-1 text-amber-500">
+                  <div aria-label="Rating bintang 5" className="flex items-center gap-1 text-amber-600">
                     <span>★★★★★</span>
-                    <span className="text-[11px] font-bold text-stone-500 ml-1">Verified Customer</span>
+                    <span className="ml-1 text-[11px] font-bold text-[#6e5848]">Verified Customer</span>
                   </div>
-                  <blockquote className="mt-3 text-sm leading-relaxed text-stone-700">
+                  <blockquote className="mt-3 text-sm leading-relaxed text-[#473227]">
                     &ldquo;{item.quote}&rdquo;
                   </blockquote>
                 </div>
-                <figcaption className="mt-4 border-t border-stone-200/60 pt-3 text-xs font-bold text-stone-800">
+                <figcaption className="mt-4 border-t border-[#eaded0] pt-3 text-xs font-bold text-[#261a14]">
                   {item.name}
                 </figcaption>
               </figure>
@@ -491,20 +526,20 @@ export default async function LpSewaKasurJogjaPage({
       </section>
 
       {/* Minimalist footer — no outbound links */}
-      <footer className="border-t border-stone-300 bg-slate-950 py-10 text-center text-slate-300">
+      <footer className="border-t border-[#473227] bg-[#261a14] py-10 text-center text-[#f4ebdd]/80">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <div className="flex flex-col items-center justify-center gap-2">
-            <div className="flex items-center gap-2">
-              <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-[#315a72] text-xs font-black text-white">
-                S
+            <div className="flex items-center gap-2.5">
+              <span className="lp-serif flex h-8 w-8 items-center justify-center rounded-full border border-[#f4ebdd]/30 text-xs font-bold text-[#f4ebdd]">
+                SL
               </span>
-              <span className="text-base font-black text-white">Santi Living</span>
+              <span className="lp-serif text-base font-bold text-[#fffaf3]">Santi Living</span>
             </div>
-            <p className="max-w-xl text-xs leading-relaxed text-slate-400">
+            <p className="max-w-xl text-xs leading-relaxed text-[#f4ebdd]/70">
               Layanan Persewaan Kasur Busa, Kasur Ekstra &amp; Perlengkapan Tidur Yogyakarta.
               Workshop Jl. Godean KM 10 &amp; Pangkalan Pelemgurih Gamping.
             </p>
-            <p className="mt-2 text-[11px] text-slate-500">
+            <p className="mt-2 text-[11px] text-[#f4ebdd]/50">
               &copy; 2026 Santi Living. Hak Cipta Dilindungi.
             </p>
           </div>

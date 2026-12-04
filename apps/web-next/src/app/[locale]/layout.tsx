@@ -26,7 +26,7 @@ import '@/styles/product-picker.css';
 import '@/styles/motion.css';
 import '@/styles/home.css';
 import '@/styles/choice-home.css';
-import '@/styles/chair-page.css';
+import '@/styles/landing.css';
 
 const inter = Inter({
   subsets: ['latin'],

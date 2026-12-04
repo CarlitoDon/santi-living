@@ -9,6 +9,10 @@ export const sewaExtraBedJogja: LandingPageConfig = {
     title: 'Sewa & Rental Extra Bed Jogja Terdekat',
     subtitle: 'Solusi kasur tambahan (extra bed) steril, tebal, dan nyaman untuk tamu hotel, homestay, villa, dan acara keluarga di Yogyakarta.',
     badge: 'Mulai Rp40.000/hari',
+    priceFrom: 'Mulai Rp40.000',
+    priceUnit: '/ hari',
+    bgImage: '/images/sewa-kasur-bantul-keluarga.webp',
+    bgImageAlt: 'Sewa extra bed kasur busa tebal siap pakai untuk hotel dan homestay di Yogyakarta',
   },
   color: 'indigo',
 
@@ -43,6 +47,7 @@ export const sewaExtraBedJogja: LandingPageConfig = {
       daily: 'Per Hari / 24 Jam',
       note: 'Termasuk kasur busa steril + sprei terpasang',
       popular: false,
+      image: '/images/saja-90.webp',
     },
     {
       name: 'Paket Full Extra Bed Single',
@@ -51,6 +56,7 @@ export const sewaExtraBedJogja: LandingPageConfig = {
       daily: 'Per Hari / 24 Jam',
       note: 'Kasur + Sprei + 1 Bantal & Sarung + 1 Selimut Tebal',
       popular: true,
+      image: '/images/paket-100.webp',
     },
     {
       name: 'Paket Full Extra Bed Double',
@@ -59,6 +65,7 @@ export const sewaExtraBedJogja: LandingPageConfig = {
       daily: 'Per Hari / 24 Jam',
       note: 'Kasur luas + Sprei + 2 Bantal & Sarung + Selimut',
       popular: false,
+      image: '/images/paket-120.webp',
     },
   ],
 

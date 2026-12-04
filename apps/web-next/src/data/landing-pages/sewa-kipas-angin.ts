@@ -9,6 +9,10 @@ export const sewaKipasAngin: LandingPageConfig = {
     title: 'Sewa Kipas Angin Jogja Mulai 29rb',
     subtitle: 'Cari rental kipas angin terdekat? Sewa harian praktis, langsung adem!',
     badge: 'Mulai Rp29.000/hari',
+    priceFrom: 'Mulai Rp29.000',
+    priceUnit: '/ hari',
+    bgImage: '/images/kipas-angin-berdiri.webp',
+    bgImageAlt: 'Sewa kipas angin berdiri 16 inch bersih Santi Living Yogyakarta',
   },
   color: 'emerald',
 
@@ -19,7 +23,7 @@ export const sewaKipasAngin: LandingPageConfig = {
     { icon: '🚚', title: 'Layanan Antar Jemput', description: 'Gak perlu repot bawa sendiri. Tim kami antar langsung ke pintu kamar Anda.' },
   ],
   priceCards: [
-    { name: 'Kipas Angin (Harian)', size: '16 Inch Stand Fan', price: 'Rp 29.000', daily: 'Per Hari', note: 'Cocok untuk event / tamu', popular: true },
+    { name: 'Kipas Angin (Harian)', size: '16 Inch Stand Fan', price: 'Rp 29.000', daily: 'Per Hari', note: 'Cocok untuk event / tamu', popular: true, image: '/images/kipas-angin-berdiri.webp' },
   ],
   audience: [
     { icon: '🎓', title: 'Anak Kos', description: 'Kamar kos panas tapi budget terbatas untuk beli AC? Sewa kipas harian praktis jadi solusinya.' },

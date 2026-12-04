@@ -9,6 +9,10 @@ export const sewaSelimut: LandingPageConfig = {
     title: 'Sewa Selimut Jogja Mulai 10rb',
     subtitle: 'Butuh selimut tambahan terdekat? Sewa selimut tebal kualitas hotel yang lembut, hangat, dan dijamin 100% bersih.',
     badge: 'Mulai Rp10.000/hari',
+    priceFrom: 'Mulai Rp10.000',
+    priceUnit: '/ hari',
+    bgImage: '/images/ekstra-selimut.webp',
+    bgImageAlt: 'Sewa selimut lembut tebal kualitas hotel wangi laundry Santi Living Yogyakarta',
   },
   color: 'indigo',
 
@@ -19,7 +23,7 @@ export const sewaSelimut: LandingPageConfig = {
     { icon: '🚚', title: 'Antar Sampai Pintu', description: 'Gak perlu repot, kami antar selimut bersih langsung ke rumah atau kost Anda.' },
   ],
   priceCards: [
-    { name: 'Selimut Harian', size: 'Single / Double', price: 'Rp 10.000', daily: 'Per Hari', note: 'Bahan fleece lembut', popular: true },
+    { name: 'Selimut Harian', size: 'Single / Double', price: 'Rp 10.000', daily: 'Per Hari', note: 'Bahan fleece lembut', popular: true, image: '/images/selimut-extra.webp' },
   ],
   audience: [
     { icon: '🏔️', title: 'Acara di Kaliurang', description: 'Lengkapi kebutuhan makrab atau retreat di area pegunungan yang dingin.' },

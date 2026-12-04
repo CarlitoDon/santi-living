@@ -116,33 +116,33 @@ export function MattressLeadForm() {
   }
 
   const inputClass =
-    'w-full rounded-xl border border-stone-300 bg-white px-4 py-3 text-base text-stone-900 placeholder:text-stone-400 outline-none transition focus:border-[#315a72] focus:ring-2 focus:ring-[#315a72]/20';
-  const labelClass = 'mb-1.5 block text-xs font-bold uppercase tracking-wider text-stone-700';
+    'w-full rounded-xl border border-[#ddcbb8] bg-white px-4 py-3 text-base text-[#261a14] placeholder:text-[#9a7f69] outline-none transition focus:border-[#315a49] focus:ring-2 focus:ring-[#315a49]/20';
+  const labelClass = 'mb-1.5 block text-xs font-bold uppercase tracking-wider text-[#5d4638]';
 
   return (
     <form
       onSubmit={handleSubmit}
       noValidate
       aria-label="Form pemesanan sewa kasur"
-      className="rounded-2xl border border-stone-200/80 bg-white p-6 shadow-xl md:p-8"
+      className="overflow-hidden rounded-2xl border border-[#ddcbb8] bg-[#fffaf3] shadow-[0_22px_48px_rgba(38,26,20,0.12)]"
     >
-      <div className="mb-6 border-b border-stone-100 pb-4">
-        <div className="inline-flex items-center gap-2 rounded-full bg-emerald-50 px-3 py-1 text-xs font-bold text-emerald-800">
+      <div className="bg-[#261a14] px-6 py-5 text-[#fff9f0] md:px-7">
+        <div className="inline-flex items-center gap-2 rounded-full bg-[#fffaf3]/10 px-3 py-1 text-xs font-bold text-[#a8d7ac]">
           <span className="relative flex h-2 w-2">
-            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75"></span>
-            <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500"></span>
+            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#55d879] opacity-75"></span>
+            <span className="relative inline-flex h-2 w-2 rounded-full bg-[#55d879]"></span>
           </span>
           Admin Ready • Antar Hari Ini
         </div>
-        <h2 className="mt-2 text-xl font-black text-stone-900 md:text-2xl">
+        <h2 className="lp-serif mt-2.5 text-xl font-bold text-[#fffaf3] md:text-2xl">
           Konsultasi &amp; Pemesanan Cepat
         </h2>
-        <p className="mt-1 text-xs text-stone-500">
+        <p className="mt-1 text-xs text-[#f4ebdd]/75">
           Dapatkan konfirmasi stok kasur steril &amp; rincian ongkir langsung ke WhatsApp Anda.
         </p>
       </div>
 
-      <div className="grid gap-4">
+      <div className="grid gap-4 p-6 md:p-7">
         <div>
           <label htmlFor="mattress-nama" className={labelClass}>
             Nama Lengkap

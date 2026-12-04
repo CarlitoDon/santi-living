@@ -661,49 +661,59 @@ export default async function SewaKursiJogjaPage({
   const whatsappHref = waHref(copy.waText);
 
   return (
-    <main className="min-h-screen bg-[#FDFBF7] text-stone-900">
+    <main className="lp-root min-h-screen bg-[#f4ebdd] text-[#261a14]">
       <JsonLd data={buildServiceSchema(locale)} />
       <JsonLd data={buildFaqSchema(locale)} />
 
-      <header className="sticky top-0 z-30 border-b border-stone-200/80 bg-white/95 backdrop-blur-sm">
+      <header className="sticky top-0 z-30 border-b border-[#ddcbb8] bg-[#fffaf3]/95 backdrop-blur-sm">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6">
           <div className="flex items-center gap-3" aria-label="Santi Living">
             <span
               aria-hidden="true"
-              className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#315a72] text-base font-black text-white shadow-sm"
+              className="lp-serif flex h-9 w-9 items-center justify-center rounded-full bg-[#261a14] text-sm font-bold text-[#f4ebdd] shadow-sm"
             >
-              S
+              SL
             </span>
             <div>
-              <span className="block text-lg font-black tracking-tight text-stone-900">Santi Living</span>
-              <span className="block text-[10px] font-semibold uppercase tracking-wider text-stone-500">
+              <span className="lp-serif block text-lg font-bold tracking-tight text-[#261a14]">Santi Living</span>
+              <span className="block text-[10px] font-semibold uppercase tracking-wider text-[#6e5848]">
                 {locale === 'en' ? 'Chair rental DIY' : 'Persewaan Kursi DIY'}
               </span>
             </div>
           </div>
-          <span className="hidden items-center gap-1.5 rounded-full border border-emerald-200/60 bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-800 sm:inline-flex">
-            <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
+          <span className="hidden items-center gap-1.5 rounded-full border border-[#ddcbb8] bg-[#f7f0e6] px-3 py-1 text-xs font-semibold text-[#473227] sm:inline-flex">
+            <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-[#1fb855]" />
             {WHATSAPP_DISPLAY}
           </span>
         </div>
       </header>
 
-      <section className="border-b border-stone-200/70 py-10 sm:py-14 lg:py-16">
+      <section
+        className="border-b border-[#ddcbb8] py-10 sm:py-14 lg:py-16"
+        style={{
+          background:
+            'radial-gradient(circle at 86% 12%, rgb(49 90 73 / 12%), transparent 28rem), #f4ebdd',
+        }}
+      >
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <div className="lg:grid lg:grid-cols-12 lg:items-start lg:gap-12">
             <div className="lg:col-span-7">
-              <div className="inline-flex flex-wrap items-center gap-2 rounded-full border border-stone-200 bg-white px-3.5 py-1.5 text-xs font-bold shadow-sm">
-                <span className="text-amber-500">★★★★★ 5.0</span>
-                <span className="text-stone-300">•</span>
-                <span className="font-semibold text-stone-700">100+ Ulasan Maps</span>
-                <span className="text-stone-300">•</span>
-                <span className="text-[#315a72]">{locale === 'en' ? 'Delivered across DIY' : 'Siap Antar se-DIY'}</span>
+              <div>
+                <div className="inline-flex flex-wrap items-center gap-2 rounded-full border border-[#ddcbb8] bg-[#fffaf3] px-3.5 py-1.5 text-xs font-bold shadow-sm">
+                  <span className="text-amber-600">★★★★★ 5.0</span>
+                  <span className="text-[#c8b29b]">•</span>
+                  <span className="font-semibold text-[#473227]">100+ Ulasan Maps</span>
+                  <span className="text-[#c8b29b]">•</span>
+                  <span className="text-[#315a49]">{locale === 'en' ? 'Delivered across DIY' : 'Siap Antar se-DIY'}</span>
+                </div>
               </div>
 
-              <p className="mt-4 text-xs font-bold uppercase tracking-wider text-[#315a72]">{copy.eyebrow}</p>
-              <h1 className="mt-2 text-3xl font-black tracking-tight text-stone-900 sm:text-4xl md:text-5xl">{copy.h1}</h1>
-              <p className="mt-2 text-xl font-bold text-[#315a72]">{copy.heroLead}</p>
-              <p className="mt-3 text-sm leading-relaxed text-stone-600 sm:text-base">{copy.heroIntro}</p>
+              <p className="lp-eyebrow lp-eyebrow-dark mt-4 mb-2">{copy.eyebrow}</p>
+              <h1 className="lp-serif text-3xl font-bold tracking-[-0.045em] text-[#261a14] sm:text-4xl md:text-5xl" style={{ lineHeight: 1.03 }}>
+                {copy.h1}
+              </h1>
+              <p className="mt-3 text-lg font-bold text-[#315a49] sm:text-xl">{copy.heroLead}</p>
+              <p className="mt-3 text-sm leading-relaxed text-[#5d4638] sm:text-base">{copy.heroIntro}</p>
 
               <div className="mt-5 flex flex-wrap items-center gap-3">
                 <a
@@ -713,39 +723,39 @@ export default async function SewaKursiJogjaPage({
                   data-product-category="kursi"
                   data-page-type="landing"
                   data-wa-intent="sewa_kursi_jogja"
-                  className="inline-flex items-center gap-2 rounded-xl bg-[#315a72] px-5 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-[#28495c]"
+                  className="lp-btn-wa"
                 >
                   {copy.heroCta} <span aria-hidden="true">↗</span>
                 </a>
-                <span className="text-sm font-semibold text-stone-700">{copy.phoneLabel}</span>
+                <span className="text-sm font-semibold text-[#473227]">{copy.phoneLabel}</span>
               </div>
 
-              <div className="mt-6 rounded-2xl border border-stone-200 bg-white p-4 shadow-sm sm:p-5">
-                <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-100 pb-3">
+              <div className="mt-6 rounded-2xl border border-[#ddcbb8] bg-[#fffaf3] p-4 shadow-[0_12px_28px_rgba(38,26,20,0.06)] sm:p-5">
+                <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#eaded0] pb-3">
                   <div className="flex items-center gap-2">
-                    <span className="h-2 w-2 rounded-full bg-[#D95D24]" aria-hidden="true" />
-                    <span className="text-xs font-bold uppercase tracking-wider text-[#315a72]">
+                    <span className="h-2 w-2 rounded-full bg-[#315a49]" aria-hidden="true" />
+                    <span className="text-xs font-bold uppercase tracking-wider text-[#261a14]">
                       {copy.heroPricesTitle}
                     </span>
                   </div>
-                  <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-2.5 py-0.5 text-xs font-bold text-emerald-800">
-                    <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" aria-hidden="true" />
+                  <span className="inline-flex items-center gap-1.5 rounded-full border border-[#315a49]/25 bg-[#e5efe9] px-2.5 py-0.5 text-xs font-bold text-[#244537]">
+                    <span className="h-1.5 w-1.5 rounded-full bg-[#1fb855]" aria-hidden="true" />
                     {copy.heroPricesBadge}
                   </span>
                 </div>
-                <div className="divide-y divide-stone-100">
+                <div className="divide-y divide-[#eaded0]">
                   {copy.heroPrices.map((item) => (
                     <div
                       key={item.name}
-                      className="flex flex-col py-2.5 first:pt-3 last:pb-0 sm:flex-row sm:items-center sm:justify-between sm:gap-4"
+                      className="lp-chair-price-row first:pt-3 last:pb-0"
                     >
                       <div>
-                        <span className="text-sm font-bold text-stone-900">{item.name}</span>
-                        <span className="block text-xs text-stone-500 sm:inline sm:before:content-['—_']">
+                        <span className="lp-serif text-sm font-bold text-[#261a14]">{item.name}</span>
+                        <span className="block text-xs text-[#6e5848] sm:inline sm:before:content-['—_']">
                           ({item.note})
                         </span>
                       </div>
-                      <div className="mt-1 text-sm font-black text-[#D95D24] sm:mt-0 sm:text-right sm:text-base">
+                      <div className="lp-serif text-sm font-bold tabular-nums text-[#315a49] sm:text-right sm:text-base">
                         {item.price}
                       </div>
                     </div>
@@ -753,7 +763,7 @@ export default async function SewaKursiJogjaPage({
                 </div>
               </div>
 
-              <div className="mt-6 overflow-hidden rounded-2xl border border-stone-200 shadow-md">
+              <div className="mt-6 overflow-hidden rounded-2xl border border-[#ddcbb8] shadow-[0_18px_38px_rgba(38,26,20,0.12)]">
                 <Image
                   src="/images/kursi-acara-jogja-pickup.webp"
                   alt={locale === 'en' ? 'Santi Living pickup fleet ready to deliver event chairs' : 'Armada pickup sewa kursi Jogja Santi Living siap antar'}
@@ -764,10 +774,10 @@ export default async function SewaKursiJogjaPage({
                 />
               </div>
 
-              <ul className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-3" aria-label={locale === 'en' ? 'Service highlights' : 'Keunggulan layanan'}>
+              <ul className="mt-6 grid grid-cols-1 gap-3 md:grid-cols-3" aria-label={locale === 'en' ? 'Service highlights' : 'Keunggulan layanan'}>
                 {copy.trust.map((item) => (
-                  <li key={item} className="rounded-xl border border-stone-200/80 bg-white p-3 shadow-sm">
-                    <p className="text-xs font-bold text-stone-900">{item}</p>
+                  <li key={item} className="rounded-xl border border-[#ddcbb8] bg-[#fffaf3] p-3.5 shadow-sm">
+                    <p className="text-xs font-bold text-[#261a14]">{item}</p>
                   </li>
                 ))}
               </ul>
@@ -783,30 +793,28 @@ export default async function SewaKursiJogjaPage({
       <section className="py-14 md:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <div className="mx-auto max-w-2xl text-center">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-stone-100 px-3 py-1 text-xs font-bold text-stone-700">
-              {copy.catalogEyebrow}
-            </span>
-            <h2 className="mt-3 text-2xl font-black text-stone-900 sm:text-3xl">{copy.catalogTitle}</h2>
-            <p className="mt-2 text-sm text-stone-600">{copy.catalogIntro}</p>
+            <p className="lp-eyebrow lp-eyebrow-dark justify-center">{copy.catalogEyebrow}</p>
+            <h2 className="lp-serif text-2xl font-bold tracking-[-0.04em] text-[#261a14] sm:text-4xl">{copy.catalogTitle}</h2>
+            <p className="mt-2.5 text-sm leading-relaxed text-[#6e5848]">{copy.catalogIntro}</p>
           </div>
 
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {copy.catalog.map((item) => (
-              <article key={item.name} className="flex flex-col justify-between rounded-2xl border border-stone-200/90 bg-white p-5 shadow-sm transition hover:shadow-md">
+              <article key={item.name} className="flex flex-col justify-between rounded-2xl border border-[#ddcbb8] bg-[#fffaf3] p-5 shadow-[0_12px_28px_rgba(38,26,20,0.06)] transition hover:-translate-y-1 hover:shadow-[0_20px_38px_rgba(38,26,20,0.11)]">
                 <div>
-                  <div className="relative mb-4 aspect-square w-full overflow-hidden rounded-xl bg-stone-50">
+                  <div className="relative mb-4 aspect-square w-full overflow-hidden rounded-xl bg-[#f7f0e6]">
                     <Image
                       src={item.image}
                       alt={item.imageAlt}
                       fill
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                      className="rounded-xl object-contain p-2"
+                      className="rounded-xl object-contain p-3"
                     />
                   </div>
-                  <span className="inline-block rounded-md bg-[#315a72]/10 px-2.5 py-0.5 text-[11px] font-bold text-[#315a72]">{item.tag}</span>
-                  <h3 className="mt-2.5 text-base font-bold text-stone-900">{item.name}</h3>
-                  <p className="mt-1.5 text-lg font-black text-[#D95D24]">{item.price}</p>
-                  <p className="mt-2 text-xs leading-relaxed text-stone-600">{item.description}</p>
+                  <span className="inline-block rounded-full bg-[#e5efe9] px-2.5 py-0.5 text-[11px] font-bold text-[#244537]">{item.tag}</span>
+                  <h3 className="lp-serif mt-2.5 text-lg font-bold text-[#261a14]">{item.name}</h3>
+                  <p className="lp-serif mt-1.5 text-lg font-bold tabular-nums text-[#315a49]">{item.price}</p>
+                  <p className="mt-2 text-xs leading-relaxed text-[#6e5848]">{item.description}</p>
                 </div>
                 <div className="pt-5">
                   <a
@@ -816,7 +824,7 @@ export default async function SewaKursiJogjaPage({
                     data-product-category="kursi"
                     data-page-type="landing"
                     data-wa-intent="sewa_kursi_jogja"
-                    className="block w-full rounded-xl bg-[#315a72] py-2 text-center text-xs font-bold text-white shadow-sm transition hover:bg-[#28495c]"
+                    className="block w-full rounded-xl bg-[#315a49] py-2.5 text-center text-xs font-bold text-white shadow-sm transition hover:bg-[#244537]"
                   >
                     {locale === 'en' ? `Ask about ${item.name}` : `Tanya ${item.name}`}
                   </a>
@@ -825,34 +833,34 @@ export default async function SewaKursiJogjaPage({
             ))}
           </div>
 
-          <div className="mt-14 overflow-x-auto">
+          <div className="mt-16 overflow-x-auto">
             <div className="mx-auto max-w-2xl text-center">
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-[#D95D24]/10 px-3 py-1 text-xs font-bold text-[#D95D24]">
-                {copy.priceEyebrow}
-              </span>
-              <h2 className="mt-3 text-2xl font-black text-stone-900 sm:text-3xl">{copy.priceTitle}</h2>
-              <p className="mt-2 text-sm text-stone-600">{copy.priceIntro}</p>
+              <p className="lp-eyebrow lp-eyebrow-dark justify-center">{copy.priceEyebrow}</p>
+              <h2 className="lp-serif text-2xl font-bold tracking-[-0.04em] text-[#261a14] sm:text-4xl">{copy.priceTitle}</h2>
+              <p className="mt-2.5 text-sm leading-relaxed text-[#6e5848]">{copy.priceIntro}</p>
             </div>
-            <table className="mx-auto mt-8 w-full max-w-4xl border-collapse text-left text-sm">
-              <thead>
-                <tr className="border-b border-stone-300">
-                  {copy.priceColumns.map((column) => (
-                    <th key={column} scope="col" className="px-3 py-3 font-bold text-stone-900">{column}</th>
-                  ))}
-                </tr>
-              </thead>
-              <tbody>
-                {copy.priceRows.map((row) => (
-                  <tr key={row.type} className="border-b border-stone-200">
-                    <td className="px-3 py-3 font-bold text-stone-900">{row.type}</td>
-                    <td className="px-3 py-3 font-semibold text-[#315a72]">{row.price}</td>
-                    <td className="px-3 py-3 text-stone-600">{row.bestFor}</td>
+            <div className="mx-auto mt-8 max-w-4xl overflow-hidden rounded-2xl border border-[#ddcbb8] bg-[#fffaf3] shadow-[0_12px_28px_rgba(38,26,20,0.06)]">
+              <table className="w-full border-collapse text-left text-sm">
+                <thead className="bg-[#261a14] text-[#fff9f0]">
+                  <tr>
+                    {copy.priceColumns.map((column) => (
+                      <th key={column} scope="col" className="px-4 py-3.5 font-semibold">{column}</th>
+                    ))}
                   </tr>
-                ))}
-              </tbody>
-            </table>
-            <p className="mx-auto mt-4 max-w-4xl text-xs text-stone-500">{copy.priceDisclaimer}</p>
-            <ul className="mx-auto mt-4 max-w-4xl list-disc space-y-1 pl-5 text-xs text-stone-600">
+                </thead>
+                <tbody className="divide-y divide-[#eaded0]">
+                  {copy.priceRows.map((row) => (
+                    <tr key={row.type} className="transition-colors hover:bg-[#f7f0e6]/70">
+                      <td className="lp-serif px-4 py-3.5 font-bold text-[#261a14]">{row.type}</td>
+                      <td className="lp-serif px-4 py-3.5 font-bold tabular-nums text-[#315a49]">{row.price}</td>
+                      <td className="px-4 py-3.5 text-[#5d4638]">{row.bestFor}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mx-auto mt-4 max-w-4xl text-xs text-[#6e5848]">{copy.priceDisclaimer}</p>
+            <ul className="mx-auto mt-4 max-w-4xl list-disc space-y-1 pl-5 text-xs text-[#5d4638]">
               {copy.priceTips.map((tip) => (
                 <li key={tip}>{tip}</li>
               ))}
@@ -861,53 +869,65 @@ export default async function SewaKursiJogjaPage({
         </div>
       </section>
 
-      <section className="border-t border-stone-200/80 bg-white py-14 md:py-20">
+      <section className="border-t border-[#ddcbb8] bg-[#f7f0e6] py-14 md:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <div className="mx-auto max-w-2xl text-center">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-stone-100 px-3 py-1 text-xs font-bold text-stone-700">
-              {copy.fitEyebrow}
-            </span>
-            <h2 className="mt-3 text-2xl font-black text-stone-900 sm:text-3xl">{copy.fitTitle}</h2>
+            <p className="lp-eyebrow lp-eyebrow-dark justify-center">{copy.fitEyebrow}</p>
+            <h2 className="lp-serif text-2xl font-bold tracking-[-0.04em] text-[#261a14] sm:text-4xl">{copy.fitTitle}</h2>
           </div>
           <div className="mt-10 grid gap-6 md:grid-cols-3">
             {copy.fitItems.map((item, index) => (
-              <article key={item.title} className="rounded-2xl border border-stone-200/90 bg-[#FDFBF7] p-6 shadow-sm">
-                <span className="text-sm font-black text-[#D95D24]">{String(index + 1).padStart(2, '0')}</span>
-                <h3 className="mt-2 text-base font-bold text-stone-900">{item.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-stone-600">{item.description}</p>
+              <article key={item.title} className="rounded-2xl border border-[#ddcbb8] bg-[#fffaf3] p-6 shadow-[0_10px_24px_rgba(38,26,20,0.05)]">
+                <span className="lp-serif text-base font-bold text-[#315a49]">{String(index + 1).padStart(2, '0')}</span>
+                <h3 className="lp-serif mt-2 text-lg font-bold text-[#261a14]">{item.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-[#6e5848]">{item.description}</p>
               </article>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="border-t border-stone-200/80 bg-stone-50/60 py-14 md:py-20">
+      <section className="border-t border-[#ddcbb8] bg-[#f4ebdd] py-14 md:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <div className="mx-auto max-w-2xl text-center">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-[#D95D24]/10 px-3 py-1 text-xs font-bold text-[#D95D24]">
-              {copy.packageEyebrow}
-            </span>
-            <h2 className="mt-3 text-2xl font-black text-stone-900 sm:text-3xl">{copy.packageTitle}</h2>
-            <p className="mt-2 text-sm text-stone-600">{copy.packageIntro}</p>
+            <p className="lp-eyebrow lp-eyebrow-dark justify-center">{copy.packageEyebrow}</p>
+            <h2 className="lp-serif text-2xl font-bold tracking-[-0.04em] text-[#261a14] sm:text-4xl">{copy.packageTitle}</h2>
+            <p className="mt-2.5 text-sm leading-relaxed text-[#6e5848]">{copy.packageIntro}</p>
           </div>
 
           <div className="mt-10 grid gap-6 md:grid-cols-3">
             {copy.packages.map((pkg, index) => (
               <article
                 key={pkg.name}
-                className={`flex flex-col justify-between rounded-2xl border bg-white p-6 shadow-sm transition hover:shadow-md ${
-                  index === 1 ? 'border-[#315a72] ring-2 ring-[#315a72]/15' : 'border-stone-200/90'
+                className={`flex flex-col justify-between rounded-2xl border p-6 shadow-[0_12px_28px_rgba(38,26,20,0.06)] transition hover:-translate-y-1 ${
+                  index === 1
+                    ? 'border-[#261a14] bg-[#261a14] text-[#fffaf3] shadow-[0_20px_42px_rgba(38,26,20,0.18)]'
+                    : 'border-[#ddcbb8] bg-[#fffaf3] text-[#261a14]'
                 }`}
               >
                 <div>
                   <div className="flex items-center justify-between">
-                    <span className="rounded-full bg-[#315a72]/10 px-2.5 py-0.5 text-[11px] font-bold text-[#315a72]">{pkg.tag}</span>
-                    <span className="text-xs font-semibold text-stone-500">{pkg.unitCount}</span>
+                    <span
+                      className={`rounded-full px-2.5 py-0.5 text-[11px] font-bold ${
+                        index === 1 ? 'bg-[#fffaf3]/15 text-[#a8d7ac]' : 'bg-[#e5efe9] text-[#244537]'
+                      }`}
+                    >
+                      {pkg.tag}
+                    </span>
+                    <span className={`text-xs font-semibold ${index === 1 ? 'text-[#fffaf3]/70' : 'text-[#6e5848]'}`}>
+                      {pkg.unitCount}
+                    </span>
                   </div>
-                  <h3 className="mt-4 text-xl font-black text-stone-900">{pkg.name}</h3>
-                  <p className="mt-2 text-2xl font-black text-[#D95D24]">{pkg.price}</p>
-                  <p className="mt-1 text-xs font-semibold text-stone-500">{pkg.basis}</p>
-                  <p className="mt-3 text-sm leading-relaxed text-stone-600">{pkg.description}</p>
+                  <h3 className="lp-serif mt-4 text-xl font-bold">{pkg.name}</h3>
+                  <p className={`lp-serif mt-2 text-2xl font-bold tabular-nums ${index === 1 ? 'text-[#a8d7ac]' : 'text-[#315a49]'}`}>
+                    {pkg.price}
+                  </p>
+                  <p className={`mt-1 text-xs font-semibold ${index === 1 ? 'text-[#fffaf3]/65' : 'text-[#6e5848]'}`}>
+                    {pkg.basis}
+                  </p>
+                  <p className={`mt-3 text-sm leading-relaxed ${index === 1 ? 'text-[#fffaf3]/78' : 'text-[#5d4638]'}`}>
+                    {pkg.description}
+                  </p>
                 </div>
                 <div className="pt-6">
                   <a
@@ -917,7 +937,11 @@ export default async function SewaKursiJogjaPage({
                     data-product-category="kursi"
                     data-page-type="landing"
                     data-wa-intent="sewa_kursi_jogja"
-                    className="block w-full rounded-xl bg-[#315a72] py-2.5 text-center text-xs font-bold text-white shadow-sm transition hover:bg-[#28495c]"
+                    className={`block w-full rounded-xl py-2.5 text-center text-xs font-bold shadow-sm transition ${
+                      index === 1
+                        ? 'bg-[#fffaf3] text-[#261a14] hover:bg-white'
+                        : 'bg-[#315a49] text-white hover:bg-[#244537]'
+                    }`}
                   >
                     {copy.packageCta}
                   </a>
@@ -925,63 +949,59 @@ export default async function SewaKursiJogjaPage({
               </article>
             ))}
           </div>
-          <p className="mx-auto mt-6 max-w-3xl text-center text-xs text-stone-500">{copy.packageNote}</p>
+          <p className="mx-auto mt-6 max-w-3xl text-center text-xs text-[#6e5848]">{copy.packageNote}</p>
         </div>
       </section>
 
-      <section className="border-t border-stone-200/80 bg-white py-14 md:py-20">
+      <section className="border-t border-[#ddcbb8] bg-[#fffaf3] py-14 md:py-20">
         <div className="mx-auto max-w-5xl px-4 sm:px-6">
           <div className="mx-auto max-w-2xl text-center">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-stone-100 px-3 py-1 text-xs font-bold text-stone-700">
-              {copy.areaEyebrow}
-            </span>
-            <h2 className="mt-3 text-2xl font-black text-stone-900 sm:text-3xl">{copy.areaTitle}</h2>
-            <p className="mt-2 text-sm text-stone-600">{copy.areaIntro}</p>
+            <p className="lp-eyebrow lp-eyebrow-dark justify-center">{copy.areaEyebrow}</p>
+            <h2 className="lp-serif text-2xl font-bold tracking-[-0.04em] text-[#261a14] sm:text-4xl">{copy.areaTitle}</h2>
+            <p className="mt-2.5 text-sm leading-relaxed text-[#6e5848]">{copy.areaIntro}</p>
           </div>
 
           <div className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-4">
             {copy.areas.map((area) => (
-              <div key={area.name} className="rounded-2xl border border-emerald-200/80 bg-emerald-50/50 p-4 text-center">
-                <span className="text-lg font-black text-emerald-700">✓ {area.name}</span>
-                <p className="mt-1 text-xs text-stone-600">{area.detail}</p>
+              <div key={area.name} className="rounded-2xl border border-[#315a49]/25 bg-[#e5efe9]/60 p-4 text-center">
+                <span className="lp-serif text-lg font-bold text-[#244537]">✓ {area.name}</span>
+                <p className="mt-1 text-xs text-[#5d4638]">{area.detail}</p>
               </div>
             ))}
           </div>
 
-          <p className="mx-auto mt-6 max-w-3xl text-center text-sm leading-relaxed text-stone-600">{copy.coverageText}</p>
+          <p className="mx-auto mt-6 max-w-3xl text-center text-sm leading-relaxed text-[#5d4638]">{copy.coverageText}</p>
 
-          <div className="mt-6 rounded-2xl border border-stone-200 bg-stone-50 p-4 text-center">
-            <p className="text-xs font-bold text-stone-900">
+          <div className="mt-6 rounded-2xl border border-[#ddcbb8] bg-[#f7f0e6] p-4 text-center">
+            <p className="text-xs font-bold text-[#261a14]">
               {copy.workshopLabel}: Jl. Godean KM 10, Sleman
             </p>
-            <p className="mt-1 text-xs leading-relaxed text-stone-600">{copy.areaNote}</p>
+            <p className="mt-1 text-xs leading-relaxed text-[#5d4638]">{copy.areaNote}</p>
           </div>
         </div>
       </section>
 
-      <section className="border-t border-stone-200/80 py-14 md:py-20">
+      <section className="border-t border-[#ddcbb8] bg-[#f4ebdd] py-14 md:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <div className="mx-auto max-w-2xl text-center">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-stone-100 px-3 py-1 text-xs font-bold text-stone-700">
-              {copy.processEyebrow}
-            </span>
-            <h2 className="mt-3 text-2xl font-black text-stone-900 sm:text-3xl">{copy.processTitle}</h2>
+            <p className="lp-eyebrow lp-eyebrow-dark justify-center">{copy.processEyebrow}</p>
+            <h2 className="lp-serif text-2xl font-bold tracking-[-0.04em] text-[#261a14] sm:text-4xl">{copy.processTitle}</h2>
           </div>
           <ol className="mt-10 grid gap-6 md:grid-cols-3">
             {copy.processSteps.map((step) => (
-              <li key={step.number} className="rounded-2xl border border-stone-200/90 bg-white p-6 shadow-sm">
-                <span className="text-sm font-black text-[#D95D24]">{step.number}</span>
-                <h3 className="mt-2 text-base font-bold text-stone-900">{step.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-stone-600">{step.description}</p>
+              <li key={step.number} className="rounded-2xl border border-[#ddcbb8] bg-[#fffaf3] p-6 shadow-sm">
+                <span className="lp-serif text-base font-bold text-[#315a49]">{step.number}</span>
+                <h3 className="lp-serif mt-2 text-lg font-bold text-[#261a14]">{step.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-[#6e5848]">{step.description}</p>
               </li>
             ))}
           </ol>
-          <div className="mt-8 rounded-2xl border border-stone-200/90 bg-white p-6 shadow-sm">
-            <h3 className="text-base font-bold text-stone-900">{copy.detailsTitle}</h3>
-            <p className="mt-1 text-sm text-stone-600">{copy.detailsIntro}</p>
+          <div className="mt-8 rounded-2xl border border-[#ddcbb8] bg-[#fffaf3] p-6 shadow-sm">
+            <h3 className="lp-serif text-lg font-bold text-[#261a14]">{copy.detailsTitle}</h3>
+            <p className="mt-1 text-sm text-[#6e5848]">{copy.detailsIntro}</p>
             <ol className="mt-4 grid gap-3 sm:grid-cols-3">
               {copy.details.map((detail, index) => (
-                <li key={detail} className="rounded-xl bg-stone-50 p-3 text-sm font-semibold text-stone-800">
+                <li key={detail} className="rounded-xl border border-[#ddcbb8] bg-[#f7f0e6] p-3 text-sm font-semibold text-[#261a14]">
                   {String(index + 1).padStart(2, '0')}. {detail}
                 </li>
               ))}
@@ -990,61 +1010,58 @@ export default async function SewaKursiJogjaPage({
         </div>
       </section>
 
-      <section className="border-t border-stone-200/80 bg-white py-14 md:py-20">
+      <section className="border-t border-[#ddcbb8] bg-[#f7f0e6] py-14 md:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <div className="mx-auto max-w-2xl text-center">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-3 py-1 text-xs font-bold text-emerald-800">
-              {copy.testimonialEyebrow}
-            </span>
-            <h2 className="mt-3 text-2xl font-black text-stone-900 sm:text-3xl">{copy.testimonialTitle}</h2>
+            <p className="lp-eyebrow lp-eyebrow-dark justify-center">{copy.testimonialEyebrow}</p>
+            <h2 className="lp-serif text-2xl font-bold tracking-[-0.04em] text-[#261a14] sm:text-4xl">{copy.testimonialTitle}</h2>
           </div>
           <div className="mt-10 grid gap-6 md:grid-cols-3">
             {copy.testimonials.map((item) => (
-              <figure key={item.name} className="flex flex-col justify-between rounded-2xl border border-stone-200/90 bg-[#FDFBF7] p-6 shadow-sm">
-                <blockquote className="text-sm leading-relaxed text-stone-700">&ldquo;{item.text}&rdquo;</blockquote>
-                <figcaption className="mt-4 border-t border-stone-200/60 pt-3 text-xs font-bold text-stone-800">{item.name}</figcaption>
+              <figure key={item.name} className="flex flex-col justify-between rounded-2xl border border-[#ddcbb8] bg-[#fffaf3] p-6 shadow-sm">
+                <div>
+                  <div className="mb-2 text-amber-600" aria-hidden="true">★★★★★</div>
+                  <blockquote className="text-sm leading-relaxed text-[#473227]">&ldquo;{item.text}&rdquo;</blockquote>
+                </div>
+                <figcaption className="mt-4 border-t border-[#eaded0] pt-3 text-xs font-bold text-[#261a14]">{item.name}</figcaption>
               </figure>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="border-t border-stone-200/80 bg-[#FDFBF7] py-14 md:py-20">
+      <section className="border-t border-[#ddcbb8] bg-[#fffaf3] py-14 md:py-20">
         <div className="mx-auto max-w-4xl px-4 sm:px-6">
           <div className="text-center">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-stone-100 px-3 py-1 text-xs font-bold text-stone-700">
-              {copy.faqEyebrow}
-            </span>
-            <h2 className="mt-3 text-2xl font-black text-stone-900 sm:text-3xl">{copy.faqTitle}</h2>
+            <p className="lp-eyebrow lp-eyebrow-dark justify-center">{copy.faqEyebrow}</p>
+            <h2 className="lp-serif text-2xl font-bold tracking-[-0.04em] text-[#261a14] sm:text-4xl">{copy.faqTitle}</h2>
           </div>
           <div className="mt-10 space-y-4">
             {copy.faqs.map((faq) => (
-              <details key={faq.question} className="group rounded-2xl border border-stone-200/90 bg-white p-5 shadow-sm transition open:shadow-md">
-                <summary className="flex cursor-pointer list-none items-center justify-between text-sm font-bold text-stone-900 sm:text-base">
+              <details key={faq.question} className="group rounded-2xl border border-[#ddcbb8] bg-[#f7f0e6]/70 p-5 shadow-sm transition open:bg-[#fffaf3] open:shadow-md">
+                <summary className="flex cursor-pointer list-none items-center justify-between text-sm font-bold text-[#261a14] sm:text-base">
                   <span>{faq.question}</span>
-                  <span className="ml-4 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-stone-100 text-stone-500 transition group-open:rotate-180" aria-hidden="true">
+                  <span className="ml-4 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#e5efe9] text-[#244537] transition group-open:rotate-180" aria-hidden="true">
                     ↓
                   </span>
                 </summary>
-                <p className="mt-3 text-sm leading-relaxed text-stone-600">{faq.answer}</p>
+                <p className="mt-3 text-sm leading-relaxed text-[#5d4638]">{faq.answer}</p>
               </details>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="border-t border-stone-200/80 bg-white py-14 md:py-20">
+      <section className="border-t border-[#ddcbb8] bg-[#f4ebdd] py-14 md:py-20">
         <div className="mx-auto max-w-4xl px-4 sm:px-6">
           <div className="text-center">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-stone-100 px-3 py-1 text-xs font-bold text-stone-700">
-              {copy.readingEyebrow}
-            </span>
-            <h2 className="mt-3 text-2xl font-black text-stone-900 sm:text-3xl">{copy.readingTitle}</h2>
+            <p className="lp-eyebrow lp-eyebrow-dark justify-center">{copy.readingEyebrow}</p>
+            <h2 className="lp-serif text-2xl font-bold tracking-[-0.04em] text-[#261a14] sm:text-4xl">{copy.readingTitle}</h2>
           </div>
           <ul className="mt-8 space-y-3">
             {copy.readingLinks.map((item) => (
               <li key={item.href}>
-                <Link href={item.href} className="font-semibold text-[#315a72] underline-offset-4 hover:underline">
+                <Link href={item.href} className="font-semibold text-[#315a49] underline-offset-4 hover:underline">
                   {item.label}
                 </Link>
               </li>
@@ -1053,37 +1070,42 @@ export default async function SewaKursiJogjaPage({
         </div>
       </section>
 
-      <section className="border-t border-stone-200/80 bg-[#315a72] py-12 text-white">
-        <div className="mx-auto flex max-w-5xl flex-col items-center justify-between gap-6 px-4 text-center sm:px-6 md:flex-row md:text-left">
-          <div>
-            <h2 className="text-2xl font-black">{copy.finalCtaTitle}</h2>
-            <p className="mt-2 max-w-2xl text-sm text-white/85">{copy.finalCtaText}</p>
-            <p className="mt-2 text-sm font-semibold">{copy.phoneLabel}</p>
+      <section className="lp-final-cta">
+        <div className="container">
+          <div className="lp-final-cta-inner">
+            <div>
+              <p className="lp-eyebrow">Santi Living / Sewa Kursi Jogja</p>
+              <h2>{copy.finalCtaTitle}</h2>
+              <p>{copy.finalCtaText}</p>
+              <p className="mt-2 text-sm font-semibold text-[#a8d7ac]">{copy.phoneLabel}</p>
+            </div>
+            <div className="lp-final-cta-actions">
+              <a
+                href={whatsappHref}
+                data-wa-source="chair_lp_bottom"
+                data-wa-location="chair_bottom"
+                data-product-category="kursi"
+                data-page-type="landing"
+                data-wa-intent="sewa_kursi_jogja"
+                className="lp-btn-wa motion-interactive"
+              >
+                {copy.finalCtaLabel} <span aria-hidden="true">↗</span>
+              </a>
+            </div>
           </div>
-          <a
-            href={whatsappHref}
-            data-wa-source="chair_lp_bottom"
-            data-wa-location="chair_bottom"
-            data-product-category="kursi"
-            data-page-type="landing"
-            data-wa-intent="sewa_kursi_jogja"
-            className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-bold text-[#315a72] shadow-sm transition hover:bg-stone-100"
-          >
-            {copy.finalCtaLabel} <span aria-hidden="true">↗</span>
-          </a>
         </div>
       </section>
 
-      <footer className="border-t border-stone-300 bg-slate-950 py-10 text-center text-slate-300">
+      <footer className="border-t border-[#473227] bg-[#261a14] py-10 text-center text-[#f4ebdd]/80">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <div className="flex flex-col items-center justify-center gap-2">
-            <div className="flex items-center gap-2">
-              <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-[#315a72] text-xs font-black text-white">S</span>
-              <span className="text-base font-black text-white">Santi Living</span>
+            <div className="flex items-center gap-2.5">
+              <span className="lp-serif flex h-8 w-8 items-center justify-center rounded-full border border-[#f4ebdd]/30 text-xs font-bold text-[#f4ebdd]">SL</span>
+              <span className="lp-serif text-base font-bold text-[#fffaf3]">Santi Living</span>
             </div>
-            <p className="max-w-xl text-xs leading-relaxed text-slate-400">{copy.footerNote}</p>
-            <p className="text-xs font-semibold text-slate-300">{copy.phoneLabel}</p>
-            <p className="mt-2 text-[11px] text-slate-500">&copy; 2026 Santi Living. Hak Cipta Dilindungi.</p>
+            <p className="max-w-xl text-xs leading-relaxed text-[#f4ebdd]/70">{copy.footerNote}</p>
+            <p className="text-xs font-semibold text-[#f4ebdd]/85">{copy.phoneLabel}</p>
+            <p className="mt-2 text-[11px] text-[#f4ebdd]/50">&copy; 2026 Santi Living. Hak Cipta Dilindungi.</p>
           </div>
         </div>
       </footer>

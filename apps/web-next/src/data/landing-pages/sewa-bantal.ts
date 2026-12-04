@@ -9,6 +9,10 @@ export const sewaBantal: LandingPageConfig = {
     title: 'Sewa Bantal Jogja Mulai 10rb',
     subtitle: 'Cari tempat sewa bantal terdekat? Kami sediakan bantal guling ekstra yang dijamin bersih, wangi, dan steril untuk kenyamanan tamu Anda.',
     badge: 'Mulai Rp10.000/hari',
+    priceFrom: 'Mulai Rp10.000',
+    priceUnit: '/ hari',
+    bgImage: '/images/ekstra-bantal.webp',
+    bgImageAlt: 'Sewa bantal dacron empuk bersih wangi laundry Santi Living Yogyakarta',
   },
   color: 'cyan',
 
@@ -19,9 +23,9 @@ export const sewaBantal: LandingPageConfig = {
     { icon: '💰', title: 'Harga Termurah', description: 'Solusi paling hemat daripada beli baru. Sewa harian praktis sesuai kebutuhan.' },
   ],
   priceCards: [
-    { name: 'Bantal Tidur', size: 'Standar Dewasa', price: 'Rp 10.000', daily: 'Per Hari', note: 'Termasuk sarung bersih', popular: true },
-    { name: 'Guling', size: 'Standar Dewasa', price: 'Rp 10.000', daily: 'Per Hari', note: 'Termasuk sarung bersih', popular: false },
-    { name: 'Paket Hemat (B+G)', size: '1 Bantal + 1 Guling', price: 'Rp 18.000', daily: 'Per Hari', note: 'Lebih hemat Rp 2.000', popular: true },
+    { name: 'Bantal Tidur', size: 'Standar Dewasa', price: 'Rp 10.000', daily: 'Per Hari', note: 'Termasuk sarung bersih', popular: false, image: '/images/bantal-extra.webp' },
+    { name: 'Guling', size: 'Standar Dewasa', price: 'Rp 10.000', daily: 'Per Hari', note: 'Termasuk sarung bersih', popular: false, image: '/images/ekstra-guling.webp' },
+    { name: 'Paket Hemat (B+G)', size: '1 Bantal + 1 Guling', price: 'Rp 18.000', daily: 'Per Hari', note: 'Lebih hemat Rp 2.000', popular: true, image: '/images/paket-100.webp' },
   ],
   audience: [
     { icon: '🏠', title: 'Tamu Menginap', description: 'Sediakan bantal ekstra yang layak untuk kerabat atau keluarga yang berkunjung.' },

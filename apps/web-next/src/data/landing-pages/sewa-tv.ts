@@ -9,6 +9,10 @@ export const sewaTv: LandingPageConfig = {
     title: 'Sewa TV LED 32 Inch Jogja Mulai 50rb',
     subtitle: 'Penyewaan TV terdekat, solusi hiburan dan presentasi praktis tanpa harus beli baru',
     badge: 'Mulai Rp50.000/hari',
+    priceFrom: 'Mulai Rp50.000',
+    priceUnit: '/ hari',
+    bgImage: '/images/tv-32.webp',
+    bgImageAlt: 'Sewa TV LED 32 Inch HD untuk nobar, presentasi, dan homestay Santi Living Jogja',
   },
   color: 'blue',
 
@@ -19,7 +23,7 @@ export const sewaTv: LandingPageConfig = {
     { icon: '💸', title: 'Sewa Harian Praktis', description: 'Fleksibel! Sewa harian sesuai durasi acara atau kebutuhan Anda.' },
   ],
   priceCards: [
-    { name: 'TV LED 32 Inch (Harian)', size: '32 Inch HD', price: 'Rp 50.000', daily: 'Per Hari', note: 'Termasuk remote & kabel', popular: true },
+    { name: 'TV LED 32 Inch (Harian)', size: '32 Inch HD', price: 'Rp 50.000', daily: 'Per Hari', note: 'Termasuk remote & kabel', popular: true, image: '/images/tv-32.webp' },
   ],
   audience: [
     { icon: '⚽', title: 'Event Nobar', description: 'Nonton bareng bola atau film bareng teman kos jadi lebih seru.' },

@@ -10,6 +10,10 @@ export const sewaAcara: LandingPageConfig = {
     subtitle:
       'Konsultasi satu pintu untuk item inti Santi Living dan kebutuhan acara by-request, dengan estimasi setelah tanggal, durasi, ukuran area, dan lokasi jelas.',
     badge: 'Item inti + by-request, area jauh konfirmasi dulu',
+    priceFrom: 'Paket Satu Pintu',
+    priceUnit: 'Estimasi via WA',
+    bgImage: '/images/kursi-acara-jogja-pickup.webp',
+    bgImageAlt: 'Armada pengiriman perlengkapan event Santi Living Yogyakarta',
   },
   color: 'indigo',
 
@@ -59,6 +63,7 @@ export const sewaAcara: LandingPageConfig = {
       daily: 'Setelah tanggal, durasi, jumlah unit, dan lokasi jelas',
       note: 'Untuk VIP room, ruang transit artis, panitia, atau keluarga besar',
       popular: true,
+      image: '/images/paket-100.webp',
     },
     {
       name: 'Core Cooling & Display',
@@ -67,6 +72,7 @@ export const sewaAcara: LandingPageConfig = {
       daily: 'Validasi stok, durasi, kebutuhan listrik, dan akses venue',
       note: 'Untuk booth pameran, ruang tunggu, guide map, atau nobar kecil',
       popular: false,
+      image: '/images/air-cooler.webp',
     },
     {
       name: 'Bundle Panitia Hemat',
@@ -75,6 +81,7 @@ export const sewaAcara: LandingPageConfig = {
       daily: 'Admin hitungkan setelah rundown dan lokasi dikirim',
       note: 'Cocok untuk makrab, diklat, gathering, dan event kampus',
       popular: false,
+      image: '/images/hero-stok-premium.webp',
     },
     {
       name: 'By Request Karpet & Runner',
@@ -83,6 +90,7 @@ export const sewaAcara: LandingPageConfig = {
       daily: 'Butuh ukuran area/foto venue untuk estimasi',
       note: 'Akan diarahkan ke opsi karpet/permadani yang paling sesuai',
       popular: false,
+      image: '/images/permadani-emas-cream.webp',
     },
     {
       name: 'By Request Meja & Kursi',
@@ -91,6 +99,7 @@ export const sewaAcara: LandingPageConfig = {
       daily: 'Ketersediaan dan jumlah unit dikonfirmasi via WA',
       note: 'Untuk area registrasi, konsumsi, crew desk, atau ruang briefing',
       popular: false,
+      image: '/images/kursi-acara-jogja-katalog.webp',
     },
     {
       name: 'By Request Sound & Lighting',

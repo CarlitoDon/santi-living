@@ -41,7 +41,10 @@ const sewaKarpetJogja: LandingPageConfig = {
     badges: ['Karpet merah', 'Permadani', 'Runner & booth', 'Paket acara'],
     phone: '0895-1911-9092',
 
+    bgImage: '/images/karpet-hero.webp',
     bgImageAlt: 'Karpet acara dan permadani untuk pilar sewa karpet Jogja Santi Living',
+    priceFrom: 'Mulai Rp25.000',
+    priceUnit: '/ hari',
   },
   color: 'indigo',
 
@@ -86,6 +89,7 @@ const sewaKarpetJogja: LandingPageConfig = {
       daily: 'Estimasi setelah panjang-lebar, durasi, dan lokasi jelas',
       note: 'Berbeda dari permadani merah bermotif untuk duduk lesehan.',
       popular: true,
+      image: '/images/permadani-merah.webp',
     },
     {
       name: 'Karpet permadani merah / emas',
@@ -93,6 +97,7 @@ const sewaKarpetJogja: LandingPageConfig = {
       price: 'By request',
       daily: 'Disesuaikan jumlah lembar, motif, durasi, dan stok',
       note: 'Cocok untuk area lesehan, ruang tamu sementara, dan acara keluarga.',
+      image: '/images/permadani-emas-cream.webp',
     },
     {
       name: 'Karpet booth / pameran / seminar',
@@ -100,6 +105,7 @@ const sewaKarpetJogja: LandingPageConfig = {
       price: 'Estimasi dulu',
       daily: 'Admin bantu hitung dari denah, foto, atau ukuran area',
       note: 'Sebutkan layout, akses loading, dan jam setup agar rute pengiriman realistis.',
+      image: '/images/permadani-hijau.webp',
     },
     {
       name: 'Paket karpet + perlengkapan acara',
@@ -107,6 +113,7 @@ const sewaKarpetJogja: LandingPageConfig = {
       price: 'Konsultasi',
       daily: 'Bundle mengikuti kebutuhan dan ketersediaan',
       note: 'Untuk panitia yang ingin satu pintu logistik acara; stok dan jadwal tetap dicek dulu.',
+      image: '/images/kursi-acara-jogja-pickup.webp',
     },
   ],
   audience: [
@@ -279,7 +286,10 @@ export const sewaKarpetMerah: LandingPageConfig = {
     ],
     badges: ['Permadani merah untuk area duduk dan ruang tamu'],
 
+    bgImage: '/images/permadani-merah.webp',
     bgImageAlt: 'Permadani merah untuk ruang tamu dan acara lesehan Santi Living',
+    priceFrom: 'Mulai Rp25.000',
+    priceUnit: '/ hari',
   },
 
   tracking: {
@@ -322,6 +332,7 @@ export const sewaKarpetMerah: LandingPageConfig = {
       daily: 'Harga final setelah ukuran dan stok tervalidasi',
       note: 'Kirim ukuran ruang, jumlah tamu, lokasi, tanggal, dan foto area bila ada.',
       popular: true,
+      image: '/images/permadani-merah.webp',
     },
     {
       name: 'Permadani emas',
@@ -329,6 +340,7 @@ export const sewaKarpetMerah: LandingPageConfig = {
       price: 'By request',
       daily: 'Disesuaikan ukuran, motif, durasi, dan lokasi',
       note: 'Admin bisa sarankan opsi warna setelah cek stok aktual.',
+      image: '/images/permadani-emas-cream.webp',
     },
   ],
   audience: [
@@ -418,7 +430,10 @@ export const sewaKarpetPermadani: LandingPageConfig = {
     ],
     badges: ['Permadani pengajian, tahlilan, dan tamu keluarga'],
 
+    bgImage: '/images/permadani-emas-cream.webp',
     bgImageAlt: 'Permadani emas untuk pengajian tahlilan dan area duduk keluarga Santi Living',
+    priceFrom: 'Mulai Rp25.000',
+    priceUnit: '/ hari',
   },
 
   tracking: {
@@ -466,6 +481,7 @@ export const sewaKarpetPermadani: LandingPageConfig = {
       daily: 'Harga final setelah ukuran dan stok tervalidasi',
       note: 'Bukan runner acara; kirim ukuran ruang, jumlah tamu, lokasi, dan tanggal.',
       popular: true,
+      image: '/images/permadani-merah.webp',
     },
     {
       name: 'Permadani emas',
@@ -473,6 +489,7 @@ export const sewaKarpetPermadani: LandingPageConfig = {
       price: 'By request',
       daily: 'Disesuaikan ukuran, motif, durasi, lokasi, cleaning, dan deposit',
       note: 'Cocok untuk duduk lesehan, musala kecil, dan area tamu yang ingin terlihat rapi.',
+      image: '/images/permadani-emas-cream.webp',
     },
     {
       name: 'Permadani by request',
@@ -480,6 +497,7 @@ export const sewaKarpetPermadani: LandingPageConfig = {
       price: 'Konsultasi',
       daily: 'Admin cek opsi yang tersedia',
       note: 'Sertakan foto ruangan agar rekomendasi warna, ukuran, dan jumlah lembar lebih tepat.',
+      image: '/images/permadani-hijau.webp',
     },
   ],
   audience: [

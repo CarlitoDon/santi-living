@@ -9,6 +9,10 @@ export const sewaCooling: LandingPageConfig = {
     title: 'Sewa Air Cooler Jogja Mulai 35rb',
     subtitle: 'Rental air cooler terdekat, dingin maksimal tanpa tagihan listrik jebol. Solusi cerdas!',
     badge: 'Mulai Rp35.000/hari',
+    priceFrom: 'Mulai Rp35.000',
+    priceUnit: '/ hari',
+    bgImage: '/images/air-cooler.webp',
+    bgImageAlt: 'Sewa air cooler portable hemat listrik Santi Living Jogja',
   },
   color: 'indigo',
 
@@ -19,7 +23,7 @@ export const sewaCooling: LandingPageConfig = {
     { icon: '🔄', title: 'Praktis & Portable', description: 'Dilengkapi roda sehingga mudah dipindahkan dari ruang tamu ke kamar tidur.' },
   ],
   priceCards: [
-    { name: 'Air Cooler (Harian)', size: 'Portable Cooler', price: 'Rp 35.000', daily: 'Per Hari', note: 'Sudah termasuk Ice Pack', popular: true },
+    { name: 'Air Cooler (Harian)', size: 'Portable Cooler', price: 'Rp 35.000', daily: 'Per Hari', note: 'Sudah termasuk Ice Pack', popular: true, image: '/images/air-cooler.webp' },
   ],
   audience: [
     { icon: '🥵', title: 'Anak Kos Kepanasan', description: 'Kamar kos terasa seperti oven saat siang hari? Air Cooler adalah pendingin paling efisien.' },

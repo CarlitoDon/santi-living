@@ -9,6 +9,10 @@ export const sewaAirCoolerJogja: LandingPageConfig = {
     title: 'Sewa Air Cooler Jogja 35rb/Hari',
     subtitle: 'Pendingin 50-70 Watt — 10x lebih hemat dari AC portable 400-800W. MCB kos tidak jeglek.',
     badge: 'Antar 2-4 jam se-DIY',
+    priceFrom: 'Rp 35.000',
+    priceUnit: '/ hari',
+    bgImage: '/images/air-cooler.webp',
+    bgImageAlt: 'Unit sewa air cooler hemat listrik 50-70W Santi Living Yogyakarta',
   },
   color: 'cyan',
 
@@ -20,7 +24,7 @@ export const sewaAirCoolerJogja: LandingPageConfig = {
   ],
 
   priceCards: [
-    { name: 'Air Cooler (Harian)', size: 'Portable Cooler', price: 'Rp 35.000', daily: 'Per Hari', note: 'Sudah termasuk Ice Pack', popular: true },
+    { name: 'Air Cooler (Harian)', size: 'Portable Cooler', price: 'Rp 35.000', daily: 'Per Hari', note: 'Sudah termasuk Ice Pack', popular: true, image: '/images/air-cooler.webp' },
   ],
 
   audience: [

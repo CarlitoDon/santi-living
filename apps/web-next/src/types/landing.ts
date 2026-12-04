@@ -17,38 +17,60 @@ const PriceCardSchema = z.object({
   daily: z.string(),
   note: z.string(),
   popular: z.boolean().optional(),
+  image: z.string().optional(),
+  imageAlt: z.string().optional(),
+  specs: z.array(z.string()).optional(),
+  waText: z.string().optional(),
+  badge: z.string().optional(),
 });
+export type PriceCardItem = z.infer<typeof PriceCardSchema>;
 
 const BenefitSchema = z.object({
   icon: z.string(),
   title: z.string(),
   description: z.string(),
 });
+export type BenefitItem = z.infer<typeof BenefitSchema>;
 
 const AudienceItemSchema = z.object({
   icon: z.string(),
   title: z.string(),
   description: z.string(),
 });
+export type AudienceItem = z.infer<typeof AudienceItemSchema>;
 
-const LandingPageConfigSchema = z.object({
+const TestimonialItemSchema = z.object({
+  name: z.string(),
+  role: z.string(),
+  quote: z.string(),
+});
+export type TestimonialItem = z.infer<typeof TestimonialItemSchema>;
+
+const HeroActionSchema = z.object({
+  type: z.enum(['link', 'wa']),
+  label: z.string(),
+  href: z.string().optional(),
+  waText: z.string().optional(),
+  waSource: z.string().optional(),
+  variant: z.enum(['primary', 'ghost']).optional(),
+});
+export type HeroActionItem = z.infer<typeof HeroActionSchema>;
+
+export const LandingPageConfigSchema = z.object({
   meta: z.object({
     title: z.string(),
     description: z.string(),
   }),
   hero: z.object({
+    eyebrow: z.string().optional(),
     title: z.string(),
     subtitle: z.string(),
     badge: z.string().optional(),
+    priceFrom: z.string().optional(),
+    priceUnit: z.string().optional(),
+    highlightNote: z.string().optional(),
     features: z.array(z.object({ icon: z.string().optional(), text: z.string() })).optional(),
-    actions: z.array(z.object({
-      type: z.enum(['link', 'wa']),
-      label: z.string(),
-      href: z.string().optional(),
-      waText: z.string().optional(),
-      waSource: z.string().optional(),
-      variant: z.enum(['primary', 'ghost']).optional(),
-    })).optional(),
+    actions: z.array(HeroActionSchema).optional(),
     badges: z.array(z.string()).optional(),
     phone: z.string().optional(),
     bgImage: z.string().optional(),
@@ -63,11 +85,13 @@ const LandingPageConfigSchema = z.object({
   benefits: z.array(BenefitSchema).optional(),
   priceSection: z.object({
     title: z.string().optional(),
+    subtitle: z.string().optional(),
     linkLabel: z.string().optional(),
     linkHref: z.string().optional(),
   }).optional(),
   priceCards: z.array(PriceCardSchema).optional(),
   audience: z.array(AudienceItemSchema).optional(),
+  testimonials: z.array(TestimonialItemSchema).optional(),
   faqs: z.array(FAQItemSchema),
   cta: z.object({
     title: z.string(),
@@ -89,20 +113,44 @@ export type LandingPageConfig = z.infer<typeof LandingPageConfigSchema> & {
   en?: {
     meta?: { title?: string; description?: string };
     hero?: {
-      title?: string; subtitle?: string; badge?: string;
-      bgImage?: string; bgImageAlt?: string;
+      eyebrow?: string;
+      title?: string;
+      subtitle?: string;
+      badge?: string;
+      priceFrom?: string;
+      priceUnit?: string;
+      highlightNote?: string;
+      bgImage?: string;
+      bgImageAlt?: string;
       features?: { icon?: string; text?: string }[];
       actions?: {
-        type?: string; label?: string; href?: string;
-        waText?: string; waSource?: string; variant?: string
+        type?: 'link' | 'wa';
+        label?: string;
+        href?: string;
+        waText?: string;
+        waSource?: string;
+        variant?: 'primary' | 'ghost';
       }[];
       badges?: string[];
       phone?: string;
     };
     benefits?: { icon?: string; title?: string; description?: string }[];
-    priceCards?: { name?: string; size?: string; price?: string; daily?: string; note?: string; popular?: boolean }[];
-    priceSection?: { title?: string; linkLabel?: string };
+    priceCards?: {
+      name?: string;
+      size?: string;
+      price?: string;
+      daily?: string;
+      note?: string;
+      popular?: boolean;
+      image?: string;
+      imageAlt?: string;
+      specs?: string[];
+      waText?: string;
+      badge?: string;
+    }[];
+    priceSection?: { title?: string; subtitle?: string; linkLabel?: string };
     audience?: { icon?: string; title?: string; description?: string }[];
+    testimonials?: { name?: string; role?: string; quote?: string }[];
     faqs?: { question?: string; answer?: string }[];
     cta?: { title?: string; description?: string; secondaryLabel?: string; waText?: string; waSource?: string };
     sections?: { title?: string; content?: string }[];
