@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { Suspense } from 'react';
 import { config } from '@/data/config';
+import { formatIdrAmount, mattressPriceRange, resolvePricingSeason } from '@/lib/pricing-schedule';
 import { AutoLocationTrigger } from '@/components/home/AutoLocationTrigger';
 import { ServiceCatalog } from '@/components/home/ServiceCatalog';
 import { CartBar } from '@/components/home/CartBar';
@@ -103,6 +104,8 @@ function ArrowRightIcon() {
   );
 }
 
+export const revalidate = 3600;
+
 export default async function HomePage({
   params,
 }: {
@@ -127,7 +130,10 @@ export default async function HomePage({
     description: dict.seo.home_desc,
     url: primarySiteUrl(),
     telephone: `+${config.whatsappNumber}`,
-    priceRange: 'Rp30.000 - Rp900.000',
+    priceRange: (() => {
+      const range = mattressPriceRange(resolvePricingSeason(new Date()));
+      return `${formatIdrAmount(range.min)} - ${formatIdrAmount(range.max)}`;
+    })(),
     image: 'https://santiliving.com/og-image-santiliving.jpg',
     address: {
       '@type': 'PostalAddress' as const,

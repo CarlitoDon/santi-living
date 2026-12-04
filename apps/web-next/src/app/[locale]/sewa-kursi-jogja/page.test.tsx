@@ -98,7 +98,7 @@ describe('Sewa Kursi Jogja Page', () => {
       'Kursi Lipat Seminar',
       'Kursi Hotel VIP',
     ]);
-    expect(offers.map((offer) => offer.price)).toEqual([3000, 5000, 7000]);
+    expect(offers.map((offer) => offer.price)).toEqual([3000, 5000, 6000]);
     expect(offers.every((offer) => offer.priceSpecification.unitText === 'per unit per hari')).toBe(true);
 
     expect(faq['@type']).toBe('FAQPage');
@@ -127,13 +127,16 @@ describe('Sewa Kursi Jogja Page', () => {
     expect(screen.getByText('Siap Antar Jemput')).toBeTruthy();
     expect(screen.getByText('Rp 3.000 / unit / hari')).toBeTruthy();
     expect(screen.getByText('Rp 5.000 / unit / hari')).toBeTruthy();
-    expect(screen.getByText('Rp 7.000 / unit / hari')).toBeTruthy();
+    expect(screen.getByText('Rp 6.000 / unit / hari')).toBeTruthy();
+    expect(screen.getAllByText('Rp9.000').length).toBeGreaterThan(0);
+    expect(screen.getAllByText('Rp8.000').length).toBeGreaterThan(0);
+    expect(screen.getByText('Harga promo berlaku s/d 17 Des 2026')).toBeTruthy();
     expect(screen.getByText('Meja Acara / Prasmanan')).toBeTruthy();
     expect(screen.getByText('Karpet Permadani')).toBeTruthy();
 
     expect(screen.getAllByText('Rp3.000/unit/hari').length).toBeGreaterThan(0);
     expect(screen.getAllByText('Rp5.000/unit/hari').length).toBeGreaterThan(0);
-    expect(screen.getAllByText('Rp7.000/unit/hari').length).toBeGreaterThan(0);
+    expect(screen.getAllByText('Rp6.000/unit/hari').length).toBeGreaterThan(0);
 
     expect(screen.getByText(/✓ Sleman/i)).toBeTruthy();
     expect(screen.getByText(/✓ Kota Jogja/i)).toBeTruthy();
@@ -156,7 +159,9 @@ describe('Sewa Kursi Jogja Page', () => {
       expect(rendered).toContain('Jl. Godean KM 10');
       expect(rendered).toContain(locale === 'en' ? 'Rp3,000/unit/day' : 'Rp3.000/unit/hari');
       expect(rendered).toContain(locale === 'en' ? 'Rp5,000/unit/day' : 'Rp5.000/unit/hari');
-      expect(rendered).toContain(locale === 'en' ? 'Rp7,000/unit/day' : 'Rp7.000/unit/hari');
+      expect(rendered).toContain(locale === 'en' ? 'Rp6,000/unit/day' : 'Rp6.000/unit/hari');
+      expect(rendered).toContain(locale === 'en' ? 'Rp9,000' : 'Rp9.000');
+      expect(rendered).toContain(locale === 'en' ? 'Rp8,000' : 'Rp8.000');
     }
   });
 });

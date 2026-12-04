@@ -5,7 +5,7 @@ import Image from 'next/image';
 import { useRouter } from 'next/navigation';
 import type { Product } from '@/types/product';
 
-import { formatPrice } from '@/utils/currency';
+import { PriceAmount } from '@/components/pricing/PriceAmount';
 import { useLocale } from '@/contexts/locale';
 import { ModalShell } from '@/components/ui/ModalShell';
 
@@ -53,7 +53,9 @@ export function ProductCard({ product, onClick }: { product: Product; onClick: (
         </div>
 
         <div id={`${cardId}-price`} className="flex items-baseline gap-1 mt-auto">
-          <span className="text-lg font-extrabold text-blue-600">{formatPrice(product.pricePerDay, locale)}</span>
+          <span className="text-lg font-extrabold text-blue-600">
+            <PriceAmount price={product.pricePerDay} compareAt={product.compareAtPrice} locale={locale} />
+          </span>
           <span className="text-xs text-slate-500">{t('pricing.per_day')}</span>
         </div>
       </div>
@@ -151,7 +153,9 @@ export function ProductModal({
           <div className="mb-4">
             <h2 id="product-modal-title" className="text-xl leading-snug mb-2 text-slate-900 font-bold">{pn(activeProduct, locale)}</h2>
             <div className="inline-flex items-baseline gap-1 bg-blue-50 px-4 py-2 rounded-lg border border-blue-200">
-              <span className="text-xl font-extrabold text-blue-600">{formatPrice(activeProduct.pricePerDay, locale)}</span>
+              <span className="text-xl font-extrabold text-blue-600">
+                <PriceAmount price={activeProduct.pricePerDay} compareAt={activeProduct.compareAtPrice} locale={locale} />
+              </span>
               <span className="text-blue-500 text-sm">{t('pricing.per_day')}</span>
             </div>
           </div>

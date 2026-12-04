@@ -13,7 +13,7 @@ Minta *extra bed* dari pihak hotel? Tentu bisa, tetapi harganya seringkali sanga
 ## Kenapa Harus Menyewa Extra Bed ke Jasa Sewa Kasur?
 
 ### 1. Harga Jauh Lebih Ekonomis
-Biaya sewa extra bed dari hotel berbintang di Jogja berkisar antara Rp150.000 hingga Rp350.000 per malam. Di Santi Mebel, Anda bisa menyewa kasur *Single Standard* dengan harga mulai dari **Rp25.000 per hari**! Sangat jauh bedanya, bukan?
+Biaya sewa extra bed dari hotel berbintang di Jogja berkisar antara Rp150.000 hingga Rp350.000 per malam. Di Santi Mebel, Anda bisa menyewa kasur *Single Standard* dengan harga mulai dari **Rp30.000 per hari**! Sangat jauh bedanya, bukan?
 
 ### 2. Bisa Dipesan Mendadak (Antar Same Day)
 Tiba di *guesthouse* jam 3 sore dan baru sadar kasur tidak cukup? Tenang. Layanan sewa kasur profesional di Jogja umumnya menyediakan opsi antar cepat (*same day delivery*). Dalam 2-4 jam, kasur tambahan sudah tiba di lobi hotel Anda.

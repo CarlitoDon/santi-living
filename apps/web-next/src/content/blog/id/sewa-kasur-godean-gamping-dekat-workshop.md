@@ -64,7 +64,7 @@ Bandingkan dengan [harga sewa kasur Jogja 2026](/artikel/harga-sewa-kasur-jogja-
 ## Perbandingan: Sewa di Santi Living vs Lainnya
 
 - **Kecepatan antar** — Santi Living: same-day untuk Godean & Gamping karena workshop di Jl. Godean KM 10. Lainnya: menunggu jadwal armada dari gudang jauh, bisa 1–2 hari.
-- **Harga** — Santi Living: kasur saja mulai Rp30.000/hari, paket lengkap mulai Rp40.000/hari, antar jemput cepat (promo tersedia). Lainnya: sering ada biaya ongkir dan deposit tambahan.
+- **Harga** — Santi Living: kasur saja mulai Rp30.000/hari. Paket lengkap {{santi-mulai}}, antar jemput cepat (promo tersedia). Lainnya: sering ada biaya ongkir dan deposit tambahan.
 - **Kebersihan** — Santi Living: setiap kasur dicuci dan disterilkan sebelum diantar. Lainnya: belum tentu ada proses sterilisasi terdokumentasi.
 - **Fleksibilitas** — Santi Living: minimal sewa 1 hari, tanpa DP besar, tanpa jaminan KTP. Lainnya: minimal sewa lebih lama dan syarat berbelit.
 - **Skala** — Santi Living: dari 1 unit untuk tamu hingga ratusan unit untuk event. Lainnya: sering menolak pesanan kecil atau tidak sanggup jumlah besar.

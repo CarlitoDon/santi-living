@@ -6,6 +6,8 @@ import type { LandingPageConfig, PriceCardItem } from '@/types/landing';
 import { FAQAccordion } from '@/components/ui/FAQAccordion';
 import { WhatsAppLink } from '@/components/ui/WhatsAppLink';
 import { useLocale, useT } from '@/contexts/locale';
+import { usePricingSeason } from '@/contexts/pricing-season';
+import { formatIdrSpaced, pricingNote, quoteByPriceKey } from '@/lib/pricing-schedule';
 import { localeHref } from '@/utils/localeHref';
 import { LandingHero } from './LandingHero';
 import { LandingProofRail } from './LandingProofRail';
@@ -82,6 +84,8 @@ function mergePriceCards(
       name: enCard.name ?? base?.name ?? '',
       size: enCard.size ?? base?.size ?? '',
       price: enCard.price ?? base?.price ?? '',
+      compareAt: enCard.compareAt ?? base?.compareAt,
+      priceKey: enCard.priceKey ?? base?.priceKey,
       daily: enCard.daily ?? base?.daily ?? '',
       note: enCard.note ?? base?.note ?? '',
       popular: enCard.popular ?? base?.popular,
@@ -97,6 +101,8 @@ function mergePriceCards(
 export function LandingPage({ config: cfg, children }: LandingPageProps) {
   const { locale } = useLocale();
   const t = useT();
+  const season = usePricingSeason();
+  const priceLocale = locale === 'en' ? 'en' : 'id';
   const isEn = locale === 'en';
   const en = isEn ? cfg.en : undefined;
 
@@ -169,7 +175,16 @@ export function LandingPage({ config: cfg, children }: LandingPageProps) {
     title: a.title ?? '',
     description: a.description ?? '',
   }));
-  const priceCards = mergePriceCards(cfg.priceCards, en?.priceCards, locale);
+  const priceCards = mergePriceCards(cfg.priceCards, en?.priceCards, locale).map((card) => {
+    if (!card.priceKey) return card;
+    const quote = quoteByPriceKey(card.priceKey, season);
+    if (!quote) return card;
+    return {
+      ...card,
+      price: formatIdrSpaced(quote.price, priceLocale),
+      compareAt: quote.compareAt ? formatIdrSpaced(quote.compareAt, priceLocale) : undefined,
+    };
+  });
   const sections = en?.sections || cfg.sections;
   const faqs = (en?.faqs || cfg.faqs || []).map((f) => ({
     question: f.question ?? '',
@@ -181,13 +196,19 @@ export function LandingPage({ config: cfg, children }: LandingPageProps) {
     quote: tm.quote ?? '',
   }));
 
+  const heroPriceKey = locale === 'en' ? en?.hero?.priceKey ?? cfg.hero.priceKey : cfg.hero.priceKey;
+  const heroQuote = heroPriceKey ? quoteByPriceKey(heroPriceKey, season) : null;
+  const seasonLabel = pricingNote(season, priceLocale);
   const priceFrom =
+    (heroQuote ? `${isEn ? 'From' : 'Mulai'} ${formatIdrSpaced(heroQuote.price, priceLocale)}` : undefined) ||
     le(cfg.hero.priceFrom, en?.hero?.priceFrom, locale) ||
     (priceCards[0]?.price ? `${isEn ? 'From' : 'Mulai'} ${priceCards[0].price}` : undefined);
   const priceUnit =
     le(cfg.hero.priceUnit, en?.hero?.priceUnit, locale) ||
     (priceCards[0]?.daily ? `/ ${priceCards[0].daily.replace(/^\//, '').trim()}` : undefined);
-  const highlightNote = le(cfg.hero.highlightNote, en?.hero?.highlightNote, locale);
+  const highlightNote = [le(cfg.hero.highlightNote, en?.hero?.highlightNote, locale), seasonLabel]
+    .filter(Boolean)
+    .join(' · ') || undefined;
 
   const serviceSchema =
     cfg.priceCards && cfg.priceCards.length > 0
@@ -211,7 +232,7 @@ export function LandingPage({ config: cfg, children }: LandingPageProps) {
           hasOfferCatalog: {
             '@type': 'OfferCatalog',
             name: cfg.hero.title,
-            itemListElement: cfg.priceCards.map((item) => ({
+            itemListElement: priceCards.map((item) => ({
               '@type': 'Offer',
               name: item.name,
               price: item.price.replace(/[^0-9]/g, ''),

@@ -4,6 +4,8 @@ import { ProdukContent } from './ProdukContent';
 
 const PAGE_PATH = '/produk';
 
+export const revalidate = 3600;
+
 export async function generateMetadata({
   params,
 }: {

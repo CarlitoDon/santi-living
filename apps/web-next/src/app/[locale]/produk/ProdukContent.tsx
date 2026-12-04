@@ -1,8 +1,11 @@
 'use client';
 
 import { useState } from 'react';
-import { products } from '@/data/products';
 import { ProductModal } from '@/components/produk/ProductCard';
+import { SeasonNote } from '@/components/pricing/PriceAmount';
+import { usePricedCatalog, usePricingSeason } from '@/contexts/pricing-season';
+import { pricingNote } from '@/lib/pricing-schedule';
+import { useLocale } from '@/contexts/locale';
 import { ProductCategorySection } from '@/components/produk/ProductCategorySection';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { PageHero } from '@/components/layout/PageHero';
@@ -11,6 +14,9 @@ import type { Product } from '@/types/product';
 import { useT } from '@/contexts/locale';
 
 export function ProdukContent() {
+  const products = usePricedCatalog();
+  const season = usePricingSeason();
+  const { locale } = useLocale();
   const [selectedProduct, setSelectedProduct] = useState<Product | null>(null);
   const t = useT();
 
@@ -20,8 +26,8 @@ export function ProdukContent() {
     "name": t('produk.title'),
     "description": t('produk.subtitle'),
     "itemListElement": [
-      ...generateProductSchemaList(products.mattressPackages, 1),
-      ...generateProductSchemaList(products.mattressOnly, products.mattressPackages.length + 1)
+      ...generateProductSchemaList(products.mattressPackages, 1, season),
+      ...generateProductSchemaList(products.mattressOnly, products.mattressPackages.length + 1, season)
     ]
   };
 
@@ -38,6 +44,7 @@ export function ProdukContent() {
 
       <section className="py-8 pb-12">
         <div className="container">
+          <SeasonNote note={pricingNote(season, locale === 'en' ? 'en' : 'id')} />
           <ProductCategorySection
             title={t('produk.paket_lengkap_title')}
             description={t('produk.paket_lengkap_desc')}

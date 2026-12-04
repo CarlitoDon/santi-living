@@ -6,7 +6,7 @@ author: "Tim Santi Living"
 tags: ["sewa kasur bantul", "sewa kasur umy", "sewa kasur isi", "extra bed bantul"]
 ---
 
-**Update 2026-08-19** — Butuh sewa kasur di Bantul untuk tamu menginap, kamar kos baru, atau acara keluarga? Santi Living melayani pengiriman cepat ke Sewon, Kasihan, Banguntapan, dan Bantul Kota — mulai Rp30.000/hari untuk kasur saja, atau Rp40.000/hari paket lengkap. Kasur dijamin steril, wangi, dan siap pakai malam ini.
+**Update 2026-08-19** — Butuh sewa kasur di Bantul untuk tamu menginap, kamar kos baru, atau acara keluarga? Santi Living melayani pengiriman cepat ke Sewon, Kasihan, Banguntapan, dan Bantul Kota — kasur saja mulai Rp30.000/hari. Paket lengkap {{santi-mulai}}. Kasur dijamin steril, wangi, dan siap pakai malam ini.
 
 ## Kenapa Sewa Kasur di Bantul Menjadi Pilihan Tepat?
 

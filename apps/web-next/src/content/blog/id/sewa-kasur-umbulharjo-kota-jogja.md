@@ -1,6 +1,6 @@
 ---
 title: "Sewa Kasur Umbulharjo Yogyakarta: Pusat Kota, Antar Kilat 2 Jam"
-description: "Sewa kasur di Umbulharjo Yogyakarta — pusat kota, antar kilat 2 jam! Dekat Malioboro, Tugu, Stasiun. Kasur bersih mulai Rp25.000/hari. Chat WA 0895-1911-9092!"
+description: "Sewa kasur di Umbulharjo Yogyakarta — pusat kota, antar kilat 2 jam! Dekat Malioboro, Tugu, Stasiun. Kasur bersih {{santi-mulai}}. Chat WA 0895-1911-9092!"
 pubDate: 2026-05-22
 author: "Tim Santi Living"
 tags: ["sewa kasur umbulharjo", "sewa kasur kota jogja", "sewa kasur terdekat", "sewa kasur jogja", "umbulharjo", "pusat kota"]
@@ -30,7 +30,7 @@ Harga standar Santi Living — sama untuk seluruh Kota Yogyakarta:
 - Queen: Rp55.000/hari
 - King: Rp65.000/hari
 
-**Kasur saja:** mulai Rp25.000/hari
+**Kasur saja:** {{santi-mulai}}
 
 > 💰 **[Harga Lengkap →](/artikel/harga-sewa-kasur-jogja-2026-panduan-lengkap)**
 
@@ -80,7 +80,7 @@ A: Bisa! Sewa harian tanpa minimum durasi.
 
 ---
 
-> **Santi Living** — **sewa kasur Umbulharjo** dan seluruh Kota Yogyakarta. Kasur bersih, antar kilat, harga mulai Rp25.000/hari.
+> **Santi Living** — **sewa kasur Umbulharjo** dan seluruh Kota Yogyakarta. Kasur bersih, antar kilat, harga {{santi-mulai}}.
 >
 > 📱 **WhatsApp: [0895-1911-9092](https://wa.me/6289519119092)**
 > 📍 **Workshop: Jl. Godean KM10, Sleman**

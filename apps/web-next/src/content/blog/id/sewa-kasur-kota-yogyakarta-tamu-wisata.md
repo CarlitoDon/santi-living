@@ -6,7 +6,7 @@ author: "Tim Santi Living"
 tags: ["sewa kasur jogja", "sewa kasur malioboro", "extra bed homestay jogja", "sewa kasur liburan"]
 ---
 
-**Update 19 Agustus 2026** — Musim liburan di Kota Yogyakarta selalu ramai, dan homestay, guest house, hingga rumah keluarga di sekitar Malioboro, Gondomanan, Danurejan, Umbulharjo, dan Kraton sering kehabisan tempat tidur untuk tamu tambahan. Solusinya bukan membeli kasur baru yang mahal, melainkan **sewa kasur Kota Jogja** yang bisa diantar langsung ke lokasi Anda — cepat, fleksibel, dan hemat. Santi Living melayani pengiriman kasur ke seluruh area Kota Yogyakarta dengan harga mulai **Rp30.000/hari untuk kasur saja** dan **Rp40.000/hari untuk paket lengkap**.
+**Update 19 Agustus 2026** — Musim liburan di Kota Yogyakarta selalu ramai, dan homestay, guest house, hingga rumah keluarga di sekitar Malioboro, Gondomanan, Danurejan, Umbulharjo, dan Kraton sering kehabisan tempat tidur untuk tamu tambahan. Solusinya bukan membeli kasur baru yang mahal, melainkan **sewa kasur Kota Jogja** yang bisa diantar langsung ke lokasi Anda — cepat, fleksibel, dan hemat. Santi Living melayani pengiriman kasur ke seluruh area Kota Yogyakarta dengan harga mulai **Rp30.000/hari untuk kasur saja** dan paket lengkap **{{santi-mulai}}**.
 
 ## Kenapa Sewa Kasur Jadi Pilihan Tamu Wisata di Kota Jogja?
 

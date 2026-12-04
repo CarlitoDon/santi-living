@@ -1,6 +1,6 @@
 ---
 title: "Cara Memilih Kasur Sewa untuk Kos di Yogyakarta: Panduan Lengkap Mahasiswa"
-description: "Panduan memilih kasur sewa untuk kos di Jogja. Tips lengkap: ukuran, kebersihan, harga, dan rekomendasi paket hemat mahasiswa. Mulai Rp25.000/hari!"
+description: "Panduan memilih kasur sewa untuk kos di Jogja. Tips lengkap: ukuran, kebersihan, harga, dan rekomendasi paket hemat mahasiswa. {{santi-mulai}}!"
 pubDate: 2026-05-18
 author: "Tim Santi Mebel"
 tags: ["kasur kos", "sewa kasur jogja", "mahasiswa", "tips memilih", "kos-kosan", "panduan"]

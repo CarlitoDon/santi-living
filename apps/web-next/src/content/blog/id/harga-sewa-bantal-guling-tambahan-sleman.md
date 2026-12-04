@@ -1,6 +1,6 @@
 ---
 title: "Harga Sewa Bantal Guling Tambahan di Sleman (Sangat Murah!)"
-description: "Cari tahu harga sewa bantal dan guling tambahan di Sleman, Jogja. Santi Living menyewakan perlengkapan tidur bersih, empuk, dan wangi mulai dari Rp10.000 saja."
+description: "Cari tahu harga sewa bantal dan guling tambahan di Sleman, Jogja. Santi Living menyewakan perlengkapan tidur bersih, empuk, dan wangi Rp7.000 per hari."
 pubDate: 2026-04-18
 author: "Admin Santi Living"
 tags: ["harga sewa bantal", "sewa guling", "sleman", "murah"]
@@ -14,8 +14,8 @@ Membeli bantal baru berkualitas lumayan bisa menghabiskan biaya Rp 50.000 hingga
 
 Santi Living berkomitmen memberikan harga yang sangat masuk akal bagi kantong mahasiswa dan keluarga di Yogyakarta.
 
-*   **Sewa Bantal Tidur (Lengkap dengan Sarung):** Hanya **Rp 10.000 / hari**
-*   **Sewa Guling (Lengkap dengan Sarung):** Hanya **Rp 10.000 / hari**
+*   **Sewa Bantal Tidur (Lengkap dengan Sarung):** **Rp 7.000 / hari**
+*   **Sewa Guling (Lengkap dengan Sarung):** **Rp 7.000 / hari**
 *   **Sewa Selimut Tebal:** Hanya **Rp 10.000 / hari**
 
 Ya, Anda tidak salah baca. Hanya seharga segelas es kopi, tamu Anda sudah bisa mendapatkan kenyamanan tidur ekstra.

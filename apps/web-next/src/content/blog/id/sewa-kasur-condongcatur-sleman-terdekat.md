@@ -1,6 +1,6 @@
 ---
 title: "Sewa Kasur Condongcatur Sleman Terdekat: Akomodasi Bersih Steril Dekat Kampus UPN & Amikom"
-description: "Butuh sewa kasur terdekat di Condongcatur Sleman? Santi Living menyediakan sewa kasur busa HD Foam steril dekat UPN & Amikom mulai Rp25.000/hari. WA 0895-1911-9092."
+description: "Butuh sewa kasur terdekat di Condongcatur Sleman? Santi Living menyediakan sewa kasur busa HD Foam steril dekat UPN & Amikom {{santi-mulai}}. WA 0895-1911-9092."
 pubDate: 2026-06-01
 author: "Tim Santi Living"
 tags: ["sewa kasur condongcatur", "sewa kasur sleman", "sewa kasur terdekat", "rental kasur upn", "extra bed amikom", "santi living", "santi mebel"]
@@ -47,7 +47,7 @@ Kami berkomitmen memberikan pilihan sewa kasur yang bervariasi serta transparan 
 
 Daftar harga paket sewa kasur harian transparan Santi Living Yogyakarta:
 
-* **Paket Kasur Saja:** Tarif Rp25.000 per hari. Paket dasar kasur busa HD Foam bersih steril siap pakai bagi Anda yang sudah memiliki sprei dan bantal sendiri.
+* **Paket Kasur Saja:** Tarif Rp30.000 per hari. Paket dasar kasur busa HD Foam bersih steril siap pakai bagi Anda yang sudah memiliki sprei dan bantal sendiri.
 * **Paket Kasur + Sprei + Bantal:** Tarif Rp30.000 per hari. Anda mendapatkan kasur busa steril lengkap dengan sprei katun wangi bermotif elegan serta satu bantal empuk bersarung bersih.
 * **Paket Lengkap (Kasur + Sprei + Bantal + Guling + Selimut Tebal):** Tarif Rp35.000 per hari. Solusi tidur paling komplit dan direkomendasikan agar istirahat keluarga besar Anda di daerah Sleman terasa hangat sepanjang malam.
 

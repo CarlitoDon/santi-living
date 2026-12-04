@@ -32,7 +32,7 @@
     "badge": "🏆 #1 Rental Kasur di Yogyakarta",
     "title_part1": "Sewa Kasur Jogja",
     "title_part2": "Terbaik & Terpercaya",
-    "price_tag": "Mulai Rp25.000/hari",
+    "price_tag": "Promo paket mulai Rp35.000/hari",
     "feature_sameday": "✅ Antar hari ini",
     "feature_free_pickup": "✅ Jemput sesuai booking",
     "feature_clean": "✅ Kasur bersih & wangi",
@@ -118,7 +118,7 @@
     "items": [
       {
         "q": "Berapa harga sewa kasur di Jogja?",
-        "a": "Mulai dari Rp25.000/hari untuk kasur busa single. Paket lengkap (kasur + sprei + bantal) mulai Rp35.000/hari."
+        "a": "Kasur busa single saja Rp30.000/hari. Paket lengkap (kasur + sprei + bantal) promo mulai Rp35.000/hari (normal Rp40.000). Harga promo berlaku s/d 17 Des 2026. High Season Nataru 18 Des–5 Jan memakai harga normal."
       },
       {
         "q": "Apakah bisa antar hari ini?",
@@ -215,7 +215,7 @@
     "location_label": "📍 Lokasi toko:",
     "faq_title": "❓ Pertanyaan Umum Tentang Harga",
     "faq_items": [
-      {"q": "Berapa harga sewa kasur di Jogja?", "a": "Harga sewa kasur di Santi Living mulai dari Rp25.000/hari untuk kasur busa saja (ukuran Single Standard 90x200). Untuk paket lengkap (kasur + sprei + bantal) mulai dari Rp35.000/hari."},
+      {"q": "Berapa harga sewa kasur di Jogja?", "a": "Kasur busa saja Single Standard 90x200 Rp30.000/hari. Paket lengkap (kasur + sprei + bantal) promo: Single 90 Rp35.000, Single 100 Rp40.000, Double 120 Rp45.000, Queen 160 Rp55.000, King 180 Rp65.000 per hari (harga normal Rp40.000/Rp45.000/Rp50.000/Rp60.000/Rp70.000). Harga promo berlaku s/d 17 Des 2026. High Season Nataru 18 Des–5 Jan memakai harga normal."},
       {"q": "Apakah ada diskon untuk sewa banyak?", "a": "Ya! Sewa 3-5 unit dapat diskon 10%, dan sewa 6 unit ke atas dapat diskon 15%. Cocok untuk acara, kos-kosan, atau penginapan."},
       {"q": "Apakah ada promo ongkir?", "a": "Ya! Promo gratis ongkir s/d Rp10rb untuk yang tinggalkan review Google Maps, dan gratis ongkir 100% untuk sewa kasur 10+ pcs. Biaya ongkir lainnya dikonfirmasi saat booking."},
       {"q": "Minimal sewa berapa hari?", "a": "Minimal sewa 1 hari. Bisa sewa harian, cocok untuk tamu dadakan atau acara singkat."},

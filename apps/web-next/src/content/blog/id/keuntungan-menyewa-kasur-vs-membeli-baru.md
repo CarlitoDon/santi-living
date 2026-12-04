@@ -11,7 +11,7 @@ Kepindahan sementara ke Yogyakarta, baik untuk kuliah, bekerja, atau sekadar lib
 Untuk beberapa orang, membeli kasur baru terdengar seperti investasi. Namun, kenyataannya, menyewa kasur sering kali menjadi pilihan cerdas secara finansial dan praktikal. Berikut adalah lima keuntungan menyewa kasur dibandingkan membeli baru.
 
 ## 1. Bebas Biaya Besar di Awal (Cash Flow Aman)
-Harga kasur busa berkualitas atau springbed bisa mencapai ratusan ribu hingga jutaan rupiah. Jika kamu menyewa kasur, kamu hanya perlu mengeluarkan dana mulai dari Rp25.000 per hari, atau paket bulanan yang sangat terjangkau. Sisa dananya bisa kamu pakai untuk keperluan mendesak lainnya.
+Harga kasur busa berkualitas atau springbed bisa mencapai ratusan ribu hingga jutaan rupiah. Jika kamu menyewa kasur, kamu hanya perlu mengeluarkan dana mulai dari Rp30.000 per hari, atau paket bulanan yang sangat terjangkau. Sisa dananya bisa kamu pakai untuk keperluan mendesak lainnya.
 
 ## 2. Tidak Pusing Memikirkan Perawatan
 Kasur kotor? Ketumpahan minuman? Apabila kamu menyewa dari penyedia jasa profesional seperti Santi Mebel, kasur selalu diantar dalam kondisi steril dan dibungkus pelindung plastik. Kamu tidak perlu repot menjemur kasur basah, karena kasur diganti saat kotor.

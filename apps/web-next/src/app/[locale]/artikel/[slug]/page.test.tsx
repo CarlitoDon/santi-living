@@ -40,7 +40,7 @@ describe('article prerender budget', () => {
     const params = await generateStaticParams();
 
     expect(dynamicParams).toBe(true);
-    expect(revalidate).toBe(false);
+    expect(revalidate).toBe(3600);
     expect(params.filter(({ locale }) => locale === 'id')).toHaveLength(80);
     expect(params.filter(({ locale }) => locale === 'en')).toHaveLength(80);
     expect(params).toContainEqual({ locale: 'id', slug: 'id-local-49' });

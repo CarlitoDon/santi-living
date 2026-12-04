@@ -1,6 +1,6 @@
 ---
 title: "Sewa Kasur Jalan Kaliurang Sleman Terdekat: Dekat Kampus UII, Bersih Tersterilisasi & Langsung Diantar"
-description: "Butuh sewa kasur terdekat di Jalan Kaliurang Sleman? Santi Living menyewakan kasur HD Foam steril dekat Kampus UII mulai Rp25.000/hari. WhatsApp 0895-1911-9092."
+description: "Butuh sewa kasur terdekat di Jalan Kaliurang Sleman? Santi Living menyewakan kasur HD Foam steril dekat Kampus UII {{santi-mulai}}. WhatsApp 0895-1911-9092."
 pubDate: 2026-05-31
 author: "Tim Santi Living"
 tags: ["sewa kasur kaliurang", "sewa kasur sleman", "sewa kasur terdekat", "rental kasur uii", "extra bed uii", "santi living", "santi mebel"]
@@ -50,7 +50,7 @@ Untuk mendukung kebutuhan yang bervariasi dari mahasiswa hingga keluarga besar, 
 
 Terkait biaya rental, kami menerapkan kebijakan tarif sewa yang sangat transparan tanpa biaya tersembunyi. Dapatkan detail harga sewa kasur Sleman berikut:
 
-* **Paket Kasur Saja:** Tarif Rp25.000 per hari. Anda mendapatkan kasur busa HD Foam bersih steril untuk diletakkan langsung di lantai kos atau paviliun Anda.
+* **Paket Kasur Saja:** Tarif Rp30.000 per hari. Anda mendapatkan kasur busa HD Foam bersih steril untuk diletakkan langsung di lantai kos atau paviliun Anda.
 * **Paket Kasur + Sprei + Bantal:** Tarif Rp30.000 per hari. Dilengkapi dengan sprei katun dingin bermotif elegan serta satu bantal empuk berbalut sarung bersih.
 * **Paket Lengkap (Kasur + Sprei + Bantal + Guling + Selimut Tebal):** Tarif Rp35.000 per hari. Paket tidur paripurna yang sangat direkomendasikan untuk wilayah Jalan Kaliurang atas agar tubuh hangat sepanjang malam dari terpaan angin Sleman utara.
 

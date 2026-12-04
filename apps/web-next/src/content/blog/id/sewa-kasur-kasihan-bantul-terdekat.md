@@ -1,6 +1,6 @@
 ---
 title: "Sewa Kasur Kasihan Bantul Terdekat: Pilihan Terbaik Dekat UMY, Alma Ata & UPY"
-description: "Butuh sewa kasur terdekat di Kasihan Bantul? Santi Living menyediakan sewa kasur busa steril dekat UMY, Alma Ata & UPY mulai Rp25.000/hari. WA 0895-1911-9092."
+description: "Butuh sewa kasur terdekat di Kasihan Bantul? Santi Living menyediakan sewa kasur busa steril dekat UMY, Alma Ata & UPY {{santi-mulai}}. WA 0895-1911-9092."
 pubDate: 2026-06-03
 author: "Tim Santi Living"
 tags: ["sewa kasur kasihan", "sewa kasur bantul", "rental kasur umy", "extra bed alma ata", "sewa kasur upy", "santi living", "santi mebel"]
@@ -40,9 +40,9 @@ Demi menciptakan kemudahan penuh, Santi Living menyediakan berbagai kelengkapan 
 
 Berikut daftar tarif sewa perlengkapan tidur harian dari Santi Living untuk wilayah Kasihan Bantul dan sekitarnya:
 
-* **Sewa Kasur Busa Single Saja:** Mulai Rp25.000 per hari. Pilihan tepat untuk mahasiswa kos yang butuh kasur praktis tambahan.
+* **Sewa Kasur Busa Single Saja:** Mulai Rp30.000 per hari. Pilihan tepat untuk mahasiswa kos yang butuh kasur praktis tambahan.
 * **Paket Lengkap Single (Kasur + Sprei + Bantal + Guling):** Mulai Rp35.000 per hari. Solusi instan tanpa perlu menyiapkan sprei atau bantal guling sendiri secara terpisah.
-* **Sewa Bantal Tambahan:** Rp10.000 per hari. Bersih steril dan empuk.
+* **Sewa Bantal Tambahan:** Rp7.000 per hari. Bersih steril dan empuk.
 * **Sewa Selimut Tebal Tambahan:** Rp10.000 per hari. Menjamin kehangatan ekstra.
 * **Air Cooler Harian/Bulanan:** Hubungi admin kami via WhatsApp untuk harga penawaran termurah menyesuaikan durasi pemakain.
 * **Kipas Angin Stand:** Tarif bersahabat dengan opsi sewa harian hingga mingguan.

@@ -1,6 +1,6 @@
 ---
 title: "Daftar Harga Sewa Kasur Jogja 2026 Terbaru"
-description: "Daftar harga sewa kasur Jogja 2026 terbaru semua ukuran. Single Rp25rb, Double Rp35rb, Queen Rp50rb."
+description: "Daftar harga sewa kasur Jogja 2026 terbaru semua ukuran. Kasur saja Single 90 Rp30rb. Paket lengkap {{santi-mulai}}."
 pubDate: 2026-06-26
 author: "Tim Santi Living"
 tags: ["sewa-kasur", "jogja", "panduan", "harga"]
@@ -14,11 +14,7 @@ Memilih akomodasi tepat bisa menghemat biaya hingga 30%. Dengan memahami opsi ya
 
 ## Harga Sewa Kasur Jogja 2026
 
-- **Kasur Single (90x200 cm)**: Rp25.000 - Rp35.000 per hari
-- **Kasur Double (120x200 cm)**: Rp35.000 - Rp50.000 per hari
-- **Kasur Queen (160x200 cm)**: Rp50.000 - Rp70.000 per hari
-- **Kasur King (180x200 cm)**: Rp60.000 - Rp80.000 per hari
-- **Paket Lengkap (kasur + bantal + sprei)**: Mulai Rp40.000 per hari
+{{santi-price-list}}
 
 *Harga dapat berubah. Hubungi kami untuk update terbaru.*
 
@@ -28,7 +24,7 @@ Memilih akomodasi tepat bisa menghemat biaya hingga 30%. Dengan memahami opsi ya
 
 1. **Antar jemput tersedia** — Sleman, Bantul, Kota Jogja, dan Kulonprogo; ongkir dikonfirmasi saat booking
 2. **Kasur berkualitas** — spring bed, lipat, dastina
-3. **Harga terjangkau** — mulai Rp25.000/hari
+3. **Harga terjangkau** — {{santi-mulai}}
 4. **Pengiriman tepat waktu** — 2-4 jam setelah pemesanan
 5. **51 review bintang 5** — bukti kepuasan pelanggan
 

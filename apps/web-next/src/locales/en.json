@@ -32,7 +32,7 @@
     "badge": "🏆 #1 Mattress Rental in Yogyakarta",
     "title_part1": "Yogyakarta Mattress Rental",
     "title_part2": "Best & Most Trusted",
-    "price_tag": "Starting at Rp25,000/day",
+    "price_tag": "Package promo from Rp35,000/day",
     "feature_sameday": "✅ Same day delivery",
     "feature_free_pickup": "✅ Pickup confirmed at booking",
     "feature_clean": "✅ Clean & fresh mattress",
@@ -118,7 +118,7 @@
     "items": [
       {
         "q": "How much does mattress rental cost in Jogja?",
-        "a": "Starting from Rp25,000/day for a single foam mattress. Complete package (mattress + sheet + pillow) from Rp35,000/day."
+        "a": "Foam mattress only starts at Rp30,000/day for a single. Complete package (mattress + sheet + pillow) promo from Rp35,000/day (regular Rp40,000). Promo prices valid through 17 Dec 2026. Nataru high season 18 Dec–5 Jan uses the regular price."
       },
       {
         "q": "Can I get same-day delivery?",
@@ -215,7 +215,7 @@
     "location_label": "📍 Store location:",
     "faq_title": "❓ Frequently Asked Questions About Pricing",
     "faq_items": [
-      {"q": "How much does mattress rental cost in Jogja?", "a": "Our mattress rental prices start from Rp25,000/day for a single foam mattress only (Single Standard 90x200). For a complete package (mattress + bedsheet + pillow) it starts from Rp35,000/day."},
+      {"q": "How much does mattress rental cost in Jogja?", "a": "Mattress only, Single Standard 90x200, is Rp30,000/day. Complete package (mattress + sheet + pillow) promo: Single 90 Rp35,000, Single 100 Rp40,000, Double 120 Rp45,000, Queen 160 Rp55,000, King 180 Rp65,000 per day (regular Rp40,000/Rp45,000/Rp50,000/Rp60,000/Rp70,000). Promo prices valid through 17 Dec 2026. Nataru high season 18 Dec–5 Jan uses the regular price."},
       {"q": "Is there a discount for renting multiple units?", "a": "Yes! Rent 3-5 units and get a 10% discount. Rent 6+ units and get a 15% discount. Great for events, boarding houses, or accommodations."},
       {"q": "Are there any delivery promos?", "a": "Yes! Free delivery up to Rp10k for Google Maps reviews, and 100% free delivery for 10+ mattress rentals. Other delivery fees are confirmed at booking."},
       {"q": "What is the minimum rental period?", "a": "Minimum rental is 1 day. Daily rental is perfect for sudden guests or short events."},

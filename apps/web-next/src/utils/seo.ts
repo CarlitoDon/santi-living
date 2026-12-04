@@ -1,6 +1,12 @@
 import type { Product } from '@/types/product';
+import { priceValidUntil, resolvePricingSeason, type PricingSeason } from '@/lib/pricing-schedule';
 
-export function generateProductSchemaList(products: Product[], startIndex = 1) {
+export function generateProductSchemaList(
+  products: Product[],
+  startIndex = 1,
+  season: PricingSeason = resolvePricingSeason(),
+) {
+  const validUntil = priceValidUntil(season);
   return products.map((p, i) => ({
     '@type': 'ListItem' as const,
     position: startIndex + i,
@@ -14,6 +20,7 @@ export function generateProductSchemaList(products: Product[], startIndex = 1) {
         '@type': 'Offer' as const,
         price: p.pricePerDay,
         priceCurrency: 'IDR',
+        ...(validUntil ? { priceValidUntil: validUntil } : {}),
         availability: 'https://schema.org/InStock',
         url: 'https://santiliving.com/produk',
         seller: { '@type': 'Organization' as const, name: 'Santi Living' },
