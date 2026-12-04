@@ -1,0 +1,63 @@
+import {
+  formatIdrAmount,
+  pricingNote,
+  resolveCatalog,
+  resolveChairPrice,
+  resolvePricingSeason,
+  type PricingSeason,
+} from './pricing-schedule';
+
+function renderPriceList(season: PricingSeason): string {
+  const catalog = resolveCatalog(season);
+  const note = pricingNote(season, 'id');
+  const packages = catalog.mattressPackages.map((item) => {
+    const normal = item.compareAtPrice ? ` (normal ${formatIdrAmount(item.compareAtPrice)})` : '';
+    return `- **${item.shortName} ${item.dimensions ?? ''}** — paket kasur + sprei + bantal: ${formatIdrAmount(item.pricePerDay)}/hari${normal}`;
+  });
+  const satuanOrder = ['extra-pillow', 'extra-bolster', 'extra-sheet', 'bed-cover', 'extra-blanket', 'fan-standing', 'air-cooler'];
+  const satuan = satuanOrder
+    .map((id) => catalog.accessories.find((item) => item.id === id))
+    .filter((item): item is NonNullable<typeof item> => Boolean(item))
+    .map((item) => `${item.shortName} ${formatIdrAmount(item.pricePerDay)}`)
+    .join(', ');
+  const lipat = resolveChairPrice('lipat', season);
+  const hotel = resolveChairPrice('hotel', season);
+  const lipatNormal = lipat.compareAt ? ` (normal ${formatIdrAmount(lipat.compareAt)})` : '';
+  const hotelNormal = hotel.compareAt ? ` (normal ${formatIdrAmount(hotel.compareAt)})` : '';
+
+  return [
+    ...packages,
+    note ? `${note}.` : 'Harga di atas adalah tarif harian.',
+    `Satuan/hari (sama di promo dan high season): ${satuan}.`,
+    `Kursi lipat merah ${formatIdrAmount(lipat.price)}/pc${lipatNormal}, kursi hotel ${formatIdrAmount(hotel.price)}/pc${hotelNormal}.`,
+    'Ongkir dikonfirmasi saat booking. Tidak ada tarif ongkir per wilayah. Promo: gratis ongkir s/d Rp10.000 untuk review Google Maps, dan gratis ongkir 100% untuk sewa kasur di atas 10 pcs.',
+  ].join('\n');
+}
+
+function mulaiLabel(season: PricingSeason): string {
+  const cheapest = resolveCatalog(season).mattressPackages[0]?.pricePerDay ?? 35000;
+  const note = pricingNote(season, 'id');
+  return `Mulai ${formatIdrAmount(cheapest)}/hari${note ? ` (${note})` : ''}`;
+}
+
+const LEGACY_BULLETS = /- \*\*Kasur Single \(90x200 cm\)\*\*: Rp25\.000 - Rp35\.000 per hari\n(?:- \*\*Kasur (?:Double|Queen|King)[^\n]*\n)*(?:- \*\*Paket Lengkap[^\n]*\n)?(?:\*Harga dapat berubah\.[^\n]*\n)?/g;
+
+const LEGACY_TABLE = /\|[^\n]*\| Harga per Hari \| Harga per Minggu \| Harga per Bulan \|\n\|[-| ]+\|\n(?:\| (?:Single|Double|Queen|King|Paket Lengkap) \|[^\n]+\n)+/g;
+
+const AREA_BANDS = /- \*\*Kota Yogyakarta:\*\* Rp15\.000 - Rp25\.000\n- \*\*Sleman \(luar Godean\):\*\* Rp20\.000 - Rp30\.000\n- \*\*Bantul:\*\* Rp25\.000 - Rp35\.000\n- \*\*Kulonprogo:\*\* Rp35\.000 - Rp50\.000\n/g;
+
+const ZONE_FLAT = /\* Untuk lokasi yang lebih jauh \(Sleman Timur, Kota Jogja, Bantul\), berlaku tarif flat per zona yang dibayar satu kali saja \(sudah \*cover\* antar DAN jemput\)\./g;
+
+export function rewriteSeasonalCopy(markdown: string, now: Date = new Date()): string {
+  const season = resolvePricingSeason(now);
+  const list = `${renderPriceList(season)}\n`;
+  const mulai = mulaiLabel(season);
+
+  return markdown
+    .replaceAll('{{santi-price-list}}', list.trimEnd())
+    .replaceAll('{{santi-mulai}}', mulai)
+    .replace(LEGACY_BULLETS, `${list}\n`)
+    .replace(LEGACY_TABLE, `${list}\n`)
+    .replace(AREA_BANDS, '- **Semua area layanan:** ongkir dikonfirmasi saat booking. Tidak ada tarif per wilayah.\n')
+    .replace(ZONE_FLAT, '* Ongkir antar dan jemput dikonfirmasi saat booking. Tidak ada tarif flat per zona.');
+}

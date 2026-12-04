@@ -9,7 +9,7 @@ tags: ["sewa-kasur-busa", "kasur-tebal-15cm", "anti-kempes", "santi-living", "jo
 **Update 18 Agustus 2026** — Kualitas tidur tamu dan keluarga sangat ditentukan oleh spesifikasi kasur yang disewa. Kasur tipis (kurang dari 10 cm) seringkali menyebabkan sakit pinggang dan cepat kempes saat ditiduri. Santi Living menghadirkan standar sewa kasur busa tebal 15 cm dengan busa super density 24 yang kokoh dan nyaman.
 
 > **Ringkasan Spesifikasi & Tarif:**
-> Santi Living menyediakan kasur busa orthopedic-grade ketebalan 15 cm asli. Tarif harian: Rp40.000 (kasur saja) dan Rp50.000 (lengkap sprei, bantal empuk, dan selimut hangat). Ongkir dikonfirmasi saat booking. Workshop di Jl. Godean KM 10 Sleman. Hubungi WhatsApp **0895-1911-9092** untuk reservasi hari ini.
+> Santi Living menyediakan kasur busa orthopedic-grade ketebalan 15 cm asli. Kasur saja mulai Rp30.000/hari. Paket kasur + sprei + bantal: {{santi-mulai}}. Ongkir dikonfirmasi saat booking. Workshop di Jl. Godean KM 10 Sleman. Hubungi WhatsApp **0895-1911-9092** untuk reservasi hari ini.
 
 ## Mengapa Memilih Kasur Busa Tebal 15cm Density 24?
 

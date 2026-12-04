@@ -1,6 +1,6 @@
 ---
-title: "Rental Kasur Jogja: Sewa Kasur Harian Mulai Rp25.000"
-description: "Rental kasur Jogja — Santi Living menyewakan kasur HD Foam bersih & wangi mulai Rp25.000/hari. Antar jemput Sleman, Bantul, Kota Yogya (ongkir dikonfirmasi saat booking). 50+ unit ready, same day delivery!"
+title: "Rental Kasur Jogja: Sewa Kasur Harian {{santi-mulai}}"
+description: "Rental kasur Jogja — Santi Living menyewakan kasur HD Foam bersih dan wangi. Kasur saja mulai Rp30.000/hari. Paket kasur + sprei + bantal {{santi-mulai}}. Ongkir dikonfirmasi saat booking."
 pubDate: 2026-05-18
 author: "Tim Santi Mebel"
 tags: ["rental kasur", "sewa kasur jogja", "kasur harian", "antar jemput", "yogyakarta", "santi living"]
@@ -23,24 +23,16 @@ Rental kasur atau sewa kasur adalah layanan penyewaan kasur busa harian, minggua
 
 ## Daftar Harga Rental Kasur Santi Living
 
-**Paket Lengkap (kasur + sprei + bantal + guling):**
-- 🛏️ Single Standard — **Rp35.000/hari**
-- 🛏️ Single Super — **Rp40.000/hari**
-- 🛏️ Double — **Rp45.000/hari**
-- 🛏️ Queen — **Rp55.000/hari**
-- 🛏️ King — **Rp65.000/hari**
+Paket resmi adalah kasur + sprei + bantal.
 
-**Kasur Saja (tanpa perlengkapan):**
-- Single — Rp25.000/hari
-- Double — Rp35.000/hari
-- Queen — Rp45.000/hari
-- King — Rp55.000/hari
+{{santi-price-list}}
 
-**Ekstra:**
-- Bantal/sprei/selimut — Rp10.000/unit
-- TV LED 32" — Rp50.000/hari
-- Kipas angin — Rp29.000/hari
-- Air cooler — Rp35.000/hari
+**Kasur saja (tanpa perlengkapan), sama di promo dan high season:**
+- Single 90 — Rp30.000/hari
+- Single 100 — Rp35.000/hari
+- Double 120 — Rp40.000/hari
+- Queen 160 — Rp50.000/hari
+- King 180 — Rp60.000/hari
 
 > Diskon khusus untuk rental mingguan & bulanan. Hubungi kami untuk penawaran terbaik!
 

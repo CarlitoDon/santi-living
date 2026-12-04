@@ -1,6 +1,6 @@
 ---
 title: "Sewa Kasur untuk Kontrakan di Jogja: Solusi Isi Rumah Sewa Tanpa Beli"
-description: "Sewa kasur untuk kontrakan di Jogja — solusi cerdas isi rumah sewa tanpa beli furnitur mahal. Kasur, bantal, selimut, kipas lengkap. Mulai Rp25.000/hari. WA 0895-1911-9092!"
+description: "Sewa kasur untuk kontrakan di Jogja — solusi cerdas isi rumah sewa tanpa beli furnitur mahal. Kasur, bantal, selimut, kipas lengkap. {{santi-mulai}}. WA 0895-1911-9092!"
 pubDate: 2026-05-23
 author: "Tim Santi Living"
 tags: ["sewa kasur kontrakan", "kontrakan jogja", "sewa kasur jogja", "isi rumah sewa", "furnitur kontrakan", "sewa perlengkapan tidur"]
@@ -14,7 +14,7 @@ Beli kasur baru, bantal, guling, selimut, hingga kipas angin bisa menghabiskan R
 
 ### 1. Hemat Biaya di Awal
 
-Saat baru masuk kontrakan, biasanya ada banyak pengeluaran: uang sewa di muka, listrik, air, dan kebutuhan rumah tangga dasar. Menambah belanja furnitur besar tentu memberatkan. Dengan menyewa, Anda cukup membayar Rp25.000 per hari untuk satu unit kasur — jauh lebih ringan dibanding membeli kasur baru yang harganya Rp500 ribu hingga Rp2 juta.
+Saat baru masuk kontrakan, biasanya ada banyak pengeluaran: uang sewa di muka, listrik, air, dan kebutuhan rumah tangga dasar. Menambah belanja furnitur besar tentu memberatkan. Dengan menyewa, Anda cukup membayar Rp30.000 per hari untuk satu unit kasur — jauh lebih ringan dibanding membeli kasur baru yang harganya Rp500 ribu hingga Rp2 juta.
 
 ### 2. Tidak Repot Saat Pindah
 
@@ -29,7 +29,7 @@ Beli kasur bekas di marketplace mungkin terlihat murah, tapi kebersihannya tidak
 Santi Living tidak hanya menyewakan kasur. Untuk penghuni kontrakan yang butuh perlengkapan tidur lengkap, berikut layanan yang tersedia:
 
 - **Kasur busa HD Foam** — Tersedia ukuran single, double, queen, dan king. Cocok untuk kamar utama maupun kamar tamu di kontrakan Anda.
-- **Bantal dan guling** — Bisa disewa terpisah mulai Rp10.000/unit. Bersih, empuk, dan wangi.
+- **Bantal dan guling** — Bisa disewa terpisah Rp7.000/unit. Bersih, empuk, dan wangi.
 - **Selimut tebal** — Penting untuk malam-malam dingin di Jogja, terutama saat musim hujan.
 - **Kipas angin berdiri (stand fan)** — Solusi pendingin ruangan hemat listrik untuk kontrakan yang belum pasang AC.
 - **Air cooler** — Lebih dingin dari kipas biasa, cocok untuk ruang tamu atau kamar tidur di kontrakan.
@@ -58,10 +58,10 @@ Baru pindah ke Jogja dan belum tahu mau beli furnitur di mana? Sewa kasur dulu s
 
 Berikut gambaran biaya sewa di Santi Living yang bisa Anda jadikan patokan:
 
-- **Kasur single (90×200 cm):** Mulai Rp25.000/hari
+- **Kasur single (90×200 cm):** {{santi-mulai}}
 - **Kasur double/queen (120–160×200 cm):** Mulai Rp30.000/hari
 - **Paket lengkap (kasur + sprei + bantal + guling):** Mulai Rp35.000/hari
-- **Bantal/guling tambahan:** Mulai Rp10.000/unit/hari
+- **Bantal/guling tambahan:** Rp7.000/unit/hari
 - **Kipas angin berdiri:** Hubungi untuk harga terbaru
 - **Air cooler:** Hubungi untuk harga terbaru
 
@@ -101,7 +101,7 @@ Santi Living (divisi Santi Mebel) sudah melayani ratusan pelanggan di seluruh wi
 
 ## Siap Isi Kontrakan Anda?
 
-Tidak perlu menunggu punya budget jutaan untuk punya tempat tidur yang nyaman di kontrakan. Mulai dari Rp25.000 per hari, Anda sudah bisa tidur nyenyak di kasur bersih dan berkualitas.
+Tidak perlu menunggu punya budget jutaan untuk punya tempat tidur yang nyaman di kontrakan. Mulai dari Rp30.000 per hari, Anda sudah bisa tidur nyenyak di kasur bersih dan berkualitas.
 
 Hubungi Santi Living sekarang via **WhatsApp 0895-1911-9092** untuk konsultasi dan pemesanan. Sampaikan kebutuhan kontrakan Anda, dan kami bantu pilihkan solusi terbaik sesuai budget.
 

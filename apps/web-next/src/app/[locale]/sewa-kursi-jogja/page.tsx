@@ -5,6 +5,16 @@ import { ChairLeadForm } from '@/components/landing/ChairLeadForm';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { config } from '@/data/config';
 import { localizedSiteUrl, primarySiteUrl, PRIMARY_SITE_URL } from '@/lib/site-url';
+import {
+  formatIdrAmount,
+  pricingNote,
+  resolveChairPrice,
+  resolvePricingSeason,
+  priceValidUntil,
+  type PricingSeason,
+} from '@/lib/pricing-schedule';
+
+export const revalidate = 3600;
 
 export function generateStaticParams() {
   return [{ locale: 'id' }, { locale: 'en' }];
@@ -76,6 +86,7 @@ function waHref(text: string) {
 type CatalogItem = {
   name: string;
   price: string;
+  compareAt?: string;
   numericPrice?: number;
   tag: string;
   image: string;
@@ -83,8 +94,8 @@ type CatalogItem = {
   description: string;
 };
 
-type HeroPriceItem = { name: string; price: string; note: string };
-type PriceRow = { type: string; price: string; bestFor: string };
+type HeroPriceItem = { name: string; price: string; note: string; compareAt?: string };
+type PriceRow = { type: string; price: string; bestFor: string; compareAt?: string };
 type PackageItem = { name: string; unitCount: string; price: string; basis: string; tag: string; description: string };
 type AreaItem = { name: string; detail: string };
 type StepItem = { number: string; title: string; description: string };
@@ -142,6 +153,7 @@ type PageCopy = {
   finalCtaText: string;
   finalCtaLabel: string;
   footerNote: string;
+  seasonNote?: string;
   waText: string;
   catalog: CatalogItem[];
   priceRows: PriceRow[];
@@ -159,7 +171,7 @@ const CONTENT: Record<Locale, PageCopy> = {
     eyebrow: 'Sewa kursi Jogja / Santi Living',
     heroLead: 'Mulai Rp3.000/Unit per Hari — Bersih, Kokoh & Siap Kirim Hari Ini',
     heroIntro:
-      'Sewa kursi Jogja untuk hajatan, pengajian, seminar, dan pernikahan. Kursi plastik Rp3.000, kursi lipat seminar Rp5.000, dan kursi hotel VIP Rp7.000 per unit per hari. Antar ke Sleman, Kota Jogja, dan Bantul dari workshop Jl. Godean KM 10.',
+      'Sewa kursi Jogja untuk hajatan, pengajian, seminar, dan pernikahan. Kursi plastik Rp3.000, kursi lipat seminar {{lipat}}, dan kursi hotel VIP {{hotel}} per unit per hari. Antar ke Sleman, Kota Jogja, dan Bantul dari workshop Jl. Godean KM 10.',
     heroCta: 'Cek stok via WhatsApp',
     phoneLabel: `WhatsApp ${WHATSAPP_DISPLAY}`,
     trust: ['Ketersediaan dicek berdasarkan tanggal', 'Antar jemput terjadwal', 'Harga transparan tanpa biaya tersembunyi'],
@@ -173,12 +185,12 @@ const CONTENT: Record<Locale, PageCopy> = {
       },
       {
         name: 'Kursi Lipat Seminar',
-        price: 'Rp 5.000 / unit / hari',
+        price: '{{lipat-hero}}',
         note: 'Rapat, seminar & training',
       },
       {
         name: 'Kursi Hotel VIP',
-        price: 'Rp 7.000 / unit / hari',
+        price: '{{hotel-hero}}',
         note: 'Resepsi & area tamu formal',
       },
     ],
@@ -252,7 +264,7 @@ const CONTENT: Record<Locale, PageCopy> = {
       },
       {
         name: 'Kursi Lipat Seminar',
-        price: 'Rp5.000/unit/hari',
+        price: '{{lipat-unit}}',
         numericPrice: 5000,
         tag: 'Praktis & Rapi',
         image: '/images/kursi-lipat-merah.webp',
@@ -262,7 +274,7 @@ const CONTENT: Record<Locale, PageCopy> = {
       },
       {
         name: 'Kursi Hotel VIP',
-        price: 'Rp7.000/unit/hari',
+        price: '{{hotel-unit}}',
         numericPrice: 7000,
         tag: 'Elegan & Nyaman',
         image: '/images/kursi-susun-merah.webp',
@@ -291,8 +303,8 @@ const CONTENT: Record<Locale, PageCopy> = {
     ],
     priceRows: [
       { type: 'Kursi plastik', price: 'Rp3.000/unit/hari', bestFor: 'Hajatan, syukuran, dan pengajian dengan tamu banyak.' },
-      { type: 'Kursi lipat seminar', price: 'Rp5.000/unit/hari', bestFor: 'Seminar, rapat, training, dan acara kantor.' },
-      { type: 'Kursi hotel VIP', price: 'Rp7.000/unit/hari', bestFor: 'Resepsi, akad, dan area tamu yang butuh tampilan rapi.' },
+      { type: 'Kursi lipat seminar', price: '{{lipat-unit}}', bestFor: 'Seminar, rapat, training, dan acara kantor.' },
+      { type: 'Kursi hotel VIP', price: '{{hotel-unit}}', bestFor: 'Resepsi, akad, dan area tamu yang butuh tampilan rapi.' },
       { type: 'Meja acara / prasmanan', price: 'Konfirmasi via WhatsApp', bestFor: 'Prasmanan, registrasi tamu, dan meja VIP.' },
       { type: 'Karpet permadani', price: 'Konfirmasi via WhatsApp', bestFor: 'Area tamu, pelaminan, dan pengajian.' },
     ],
@@ -318,7 +330,7 @@ const CONTENT: Record<Locale, PageCopy> = {
       { name: 'Mbak Sari — rapat, Kota Yogyakarta', text: 'Pakai kursi lipat untuk training dua hari. Layout gampang diubah antar sesi, komunikasi WhatsApp jelas dari awal sampai pengambilan.' },
     ],
     faqs: [
-      { question: 'Berapa tarif sewa kursi di Jogja?', answer: 'Kursi plastik Rp3.000/unit/hari, kursi lipat seminar Rp5.000/unit/hari, dan kursi hotel VIP Rp7.000/unit/hari. Meja acara dan karpet permadani dihitung terpisah sesuai jumlah dan ukuran — konfirmasi via WhatsApp 0895-1911-9092.' },
+      { question: 'Berapa tarif sewa kursi di Jogja?', answer: 'Kursi plastik Rp3.000/unit/hari, kursi lipat seminar {{lipat-unit}}, dan kursi hotel VIP {{hotel-unit}}. Meja acara dan karpet permadani dihitung terpisah sesuai jumlah dan ukuran — konfirmasi via WhatsApp 0895-1911-9092.' },
       { question: 'Jenis kursi apa yang bisa ditanyakan?', answer: 'Kursi plastik, kursi lipat seminar, dan kursi hotel VIP. Pilihan akhir mengikuti tanggal acara, jumlah, dan stok. Meja acara serta karpet permadani juga tersedia.' },
       { question: 'Berapa minimal order sewa kursi dan bagaimana pengirimannya?', answer: 'Tidak ada minimal order yang kaku — tergantung stok, tanggal, dan rute. Santi Living menyediakan armada pickup dengan antar jemput terjadwal langsung ke lokasi acara.' },
       { question: 'Apakah bisa diantar ke venue saya?', answer: 'Ya, selama venue berada di Sleman, Kota Jogja, Bantul, atau Kulon Progo. Kirim alamat lengkap dan akses bongkar agar rute serta jadwal pengantaran bisa dikonfirmasi.' },
@@ -340,7 +352,7 @@ const CONTENT: Record<Locale, PageCopy> = {
     eyebrow: 'Event chair rental / Santi Living',
     heroLead: 'From Rp3,000 per Unit per Day — Clean, Sturdy & Ready Today',
     heroIntro:
-      'Event chair rental in Yogyakarta for celebrations, gatherings, seminars, and weddings. Plastic chairs Rp3,000, seminar folding chairs Rp5,000, and VIP hotel chairs Rp7,000 per unit per day. Delivered to Sleman, Yogyakarta City, and Bantul from our Jl. Godean KM 10 workshop.',
+      'Event chair rental in Yogyakarta for celebrations, gatherings, seminars, and weddings. Plastic chairs Rp3,000, seminar folding chairs {{lipat}}, and VIP hotel chairs {{hotel}} per unit per day. Delivered to Sleman, Yogyakarta City, and Bantul from our Jl. Godean KM 10 workshop.',
     heroCta: 'Check stock on WhatsApp',
     phoneLabel: `WhatsApp ${WHATSAPP_DISPLAY}`,
     trust: ['Availability checked by date', 'Scheduled pickup and delivery', 'Transparent pricing without hidden fees'],
@@ -354,12 +366,12 @@ const CONTENT: Record<Locale, PageCopy> = {
       },
       {
         name: 'Seminar Folding Chairs',
-        price: 'Rp 5,000 / unit / day',
+        price: '{{lipat-hero}}',
         note: 'Meetings, seminars & training',
       },
       {
         name: 'VIP Hotel Chairs',
-        price: 'Rp 7,000 / unit / day',
+        price: '{{hotel-hero}}',
         note: 'Receptions & formal guest areas',
       },
     ],
@@ -433,7 +445,7 @@ const CONTENT: Record<Locale, PageCopy> = {
       },
       {
         name: 'Seminar Folding Chair',
-        price: 'Rp5,000/unit/day',
+        price: '{{lipat-unit}}',
         numericPrice: 5000,
         tag: 'Practical & tidy',
         image: '/images/kursi-lipat-merah.webp',
@@ -443,7 +455,7 @@ const CONTENT: Record<Locale, PageCopy> = {
       },
       {
         name: 'VIP Hotel Chair',
-        price: 'Rp7,000/unit/day',
+        price: '{{hotel-unit}}',
         numericPrice: 7000,
         tag: 'Elegant & comfortable',
         image: '/images/kursi-susun-merah.webp',
@@ -472,8 +484,8 @@ const CONTENT: Record<Locale, PageCopy> = {
     ],
     priceRows: [
       { type: 'Plastic chair', price: 'Rp3,000/unit/day', bestFor: 'Celebrations and community gatherings with many guests.' },
-      { type: 'Seminar folding chair', price: 'Rp5,000/unit/day', bestFor: 'Seminars, meetings, training, and office events.' },
-      { type: 'VIP hotel chair', price: 'Rp7,000/unit/day', bestFor: 'Receptions, ceremonies, and guest areas that need a tidy look.' },
+      { type: 'Seminar folding chair', price: '{{lipat-unit}}', bestFor: 'Seminars, meetings, training, and office events.' },
+      { type: 'VIP hotel chair', price: '{{hotel-unit}}', bestFor: 'Receptions, ceremonies, and guest areas that need a tidy look.' },
       { type: 'Event table / buffet', price: 'Confirm via WhatsApp', bestFor: 'Buffet service, guest registration, and VIP tables.' },
       { type: 'Carpet / rug', price: 'Confirm via WhatsApp', bestFor: 'Guest areas, wedding stages, and community gatherings.' },
     ],
@@ -499,7 +511,7 @@ const CONTENT: Record<Locale, PageCopy> = {
       { name: 'Mbak Sari — meeting, Yogyakarta City', text: 'Used folding chairs for a two-day training. The layout was easy to rearrange between sessions, and WhatsApp communication was clear.' },
     ],
     faqs: [
-      { question: 'How much does chair rental cost in Yogyakarta?', answer: 'Plastic chairs are Rp3,000/unit/day, seminar folding chairs Rp5,000/unit/day, and VIP hotel chairs Rp7,000/unit/day. Tables and carpets are calculated separately by quantity and size — confirm via WhatsApp 0895-1911-9092.' },
+      { question: 'How much does chair rental cost in Yogyakarta?', answer: 'Plastic chairs are Rp3,000/unit/day, seminar folding chairs {{lipat-unit}}, and VIP hotel chairs {{hotel-unit}}. Tables and carpets are calculated separately by quantity and size — confirm via WhatsApp 0895-1911-9092.' },
       { question: 'Which chair types can I ask about?', answer: 'Plastic chairs, seminar folding chairs, and VIP hotel chairs. The final option follows the event date, quantity, and stock. Tables and carpets are also available.' },
       { question: 'Is there a minimum order and how is delivery handled?', answer: 'There is no rigid minimum order — it depends on stock, date, and route. Santi Living provides a pickup fleet with scheduled delivery directly to your event location.' },
       { question: 'Can you deliver to my venue?', answer: 'Yes, as long as the venue is in Sleman, Yogyakarta City, Bantul, or Kulon Progo. Send the full address and unloading access so the route and schedule can be confirmed.' },
@@ -518,8 +530,71 @@ const CONTENT: Record<Locale, PageCopy> = {
   },
 };
 
-function buildServiceSchema(locale: Locale) {
-  const copy = CONTENT[locale];
+function chairPlain(amount: number, locale: Locale): string {
+  return formatIdrAmount(amount, locale);
+}
+
+function chairHero(amount: number, locale: Locale): string {
+  const amountText = amount.toLocaleString(locale === 'en' ? 'en-US' : 'id-ID');
+  return locale === 'en' ? `Rp ${amountText} / unit / day` : `Rp ${amountText} / unit / hari`;
+}
+
+function chairUnit(amount: number, locale: Locale): string {
+  const amountText = amount.toLocaleString(locale === 'en' ? 'en-US' : 'id-ID');
+  return locale === 'en' ? `Rp${amountText}/unit/day` : `Rp${amountText}/unit/hari`;
+}
+
+function rateKeyFromLabel(label: string): 'plastik' | 'lipat' | 'hotel' | null {
+  const value = label.toLowerCase();
+  if (value.includes('lipat') || value.includes('folding')) return 'lipat';
+  if (value.includes('hotel')) return 'hotel';
+  if (value.includes('plastik') || value.includes('plastic')) return 'plastik';
+  return null;
+}
+
+function fillChairTokens(text: string, locale: Locale, season: PricingSeason): string {
+  const lipat = resolveChairPrice('lipat', season).price;
+  const hotel = resolveChairPrice('hotel', season).price;
+  return text
+    .replaceAll('{{lipat-hero}}', chairHero(lipat, locale))
+    .replaceAll('{{hotel-hero}}', chairHero(hotel, locale))
+    .replaceAll('{{lipat-unit}}', chairUnit(lipat, locale))
+    .replaceAll('{{hotel-unit}}', chairUnit(hotel, locale))
+    .replaceAll('{{lipat}}', chairPlain(lipat, locale))
+    .replaceAll('{{hotel}}', chairPlain(hotel, locale));
+}
+
+function materializeChairCopy(locale: Locale, now = new Date()): PageCopy {
+  const season = resolvePricingSeason(now);
+  const note = pricingNote(season, locale);
+  const copy = JSON.parse(fillChairTokens(JSON.stringify(CONTENT[locale]), locale, season)) as PageCopy;
+  const withRate = <T extends { name?: string; type?: string; price: string; compareAt?: string; numericPrice?: number }>(item: T): T => {
+    const key = rateKeyFromLabel(item.name || item.type || '');
+    if (!key) return item;
+    const quote = resolveChairPrice(key, season);
+    return {
+      ...item,
+      ...(item.numericPrice === undefined ? {} : { numericPrice: quote.price }),
+      compareAt: quote.compareAt ? formatIdrAmount(quote.compareAt, locale) : undefined,
+    };
+  };
+
+  return {
+    ...copy,
+    heroPrices: copy.heroPrices.map((item) => withRate(item)),
+    catalog: copy.catalog.map((item) => withRate(item)),
+    priceRows: copy.priceRows.map((item) => withRate(item)),
+    seasonNote: note ?? undefined,
+    faqs: copy.faqs.map((faq) => (
+      note && /tarif|how much does chair/i.test(faq.question)
+        ? { ...faq, answer: `${faq.answer} ${note}.` }
+        : faq
+    )),
+  };
+}
+
+function buildServiceSchema(locale: Locale, copy: PageCopy) {
+  const validUntil = priceValidUntil(resolvePricingSeason());
   const pageUrl = localizedSiteUrl(PAGE_PATH, locale);
 
   return {
@@ -558,6 +633,7 @@ function buildServiceSchema(locale: Locale) {
                 '@type': 'Offer',
                 priceCurrency: 'IDR',
                 price: item.numericPrice,
+                ...(validUntil ? { priceValidUntil: validUntil } : {}),
                 priceSpecification: {
                   '@type': 'UnitPriceSpecification',
                   priceCurrency: 'IDR',
@@ -579,11 +655,11 @@ function buildServiceSchema(locale: Locale) {
   };
 }
 
-function buildFaqSchema(locale: Locale) {
+function buildFaqSchema(copy: PageCopy) {
   return {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    mainEntity: CONTENT[locale].faqs.map((faq) => ({
+    mainEntity: copy.faqs.map((faq) => ({
       '@type': 'Question',
       name: faq.question,
       acceptedAnswer: {
@@ -601,7 +677,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale: rawLocale } = await params;
   const locale: Locale = rawLocale === 'en' ? 'en' : 'id';
-  const copy = CONTENT[locale];
+  const copy = materializeChairCopy(locale);
   const isEn = locale === 'en';
   const title = isEn ? TITLE_EN : TITLE_ID;
   const description = isEn ? DESCRIPTION_EN : DESCRIPTION_ID;
@@ -657,13 +733,13 @@ export default async function SewaKursiJogjaPage({
 }) {
   const { locale: rawLocale } = await params;
   const locale: Locale = rawLocale === 'en' ? 'en' : 'id';
-  const copy = CONTENT[locale];
+  const copy = materializeChairCopy(locale);
   const whatsappHref = waHref(copy.waText);
 
   return (
     <main className="lp-root min-h-screen bg-[#f4ebdd] text-[#261a14]">
-      <JsonLd data={buildServiceSchema(locale)} />
-      <JsonLd data={buildFaqSchema(locale)} />
+      <JsonLd data={buildServiceSchema(locale, copy)} />
+      <JsonLd data={buildFaqSchema(copy)} />
 
       <header className="sticky top-0 z-30 border-b border-[#ddcbb8] bg-[#fffaf3]/95 backdrop-blur-sm">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6">
@@ -756,6 +832,7 @@ export default async function SewaKursiJogjaPage({
                         </span>
                       </div>
                       <div className="lp-serif text-sm font-bold tabular-nums text-[#315a49] sm:text-right sm:text-base">
+                        {item.compareAt ? <s className="mr-1 text-xs font-medium text-[#8a7262]">{item.compareAt}</s> : null}
                         {item.price}
                       </div>
                     </div>
@@ -813,7 +890,10 @@ export default async function SewaKursiJogjaPage({
                   </div>
                   <span className="inline-block rounded-full bg-[#e5efe9] px-2.5 py-0.5 text-[11px] font-bold text-[#244537]">{item.tag}</span>
                   <h3 className="lp-serif mt-2.5 text-lg font-bold text-[#261a14]">{item.name}</h3>
-                  <p className="lp-serif mt-1.5 text-lg font-bold tabular-nums text-[#315a49]">{item.price}</p>
+                  <p className="lp-serif mt-1.5 text-lg font-bold tabular-nums text-[#315a49]">
+                    {item.compareAt ? <s className="mr-1 text-sm font-medium text-[#8a7262]">{item.compareAt}</s> : null}
+                    {item.price}
+                  </p>
                   <p className="mt-2 text-xs leading-relaxed text-[#6e5848]">{item.description}</p>
                 </div>
                 <div className="pt-5">
@@ -852,13 +932,19 @@ export default async function SewaKursiJogjaPage({
                   {copy.priceRows.map((row) => (
                     <tr key={row.type} className="transition-colors hover:bg-[#f7f0e6]/70">
                       <td className="lp-serif px-4 py-3.5 font-bold text-[#261a14]">{row.type}</td>
-                      <td className="lp-serif px-4 py-3.5 font-bold tabular-nums text-[#315a49]">{row.price}</td>
+                      <td className="lp-serif px-4 py-3.5 font-bold tabular-nums text-[#315a49]">
+                        {row.compareAt ? <s className="mr-1 text-xs font-medium text-[#8a7262]">{row.compareAt}</s> : null}
+                        {row.price}
+                      </td>
                       <td className="px-4 py-3.5 text-[#5d4638]">{row.bestFor}</td>
                     </tr>
                   ))}
                 </tbody>
               </table>
             </div>
+            {copy.seasonNote ? (
+              <p className="mx-auto mt-4 max-w-4xl text-center text-sm font-semibold text-[#315a49]">{copy.seasonNote}</p>
+            ) : null}
             <p className="mx-auto mt-4 max-w-4xl text-xs text-[#6e5848]">{copy.priceDisclaimer}</p>
             <ul className="mx-auto mt-4 max-w-4xl list-disc space-y-1 pl-5 text-xs text-[#5d4638]">
               {copy.priceTips.map((tip) => (

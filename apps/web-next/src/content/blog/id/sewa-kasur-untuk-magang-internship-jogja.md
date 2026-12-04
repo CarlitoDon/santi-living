@@ -1,6 +1,6 @@
 ---
 title: "Sewa Kasur untuk Magang Internship di Jogja"
-description: "Butuh sewa kasur magang atau internship di Jogja? Solusi sementara hemat mulai Rp25.000 per hari. Ongkir dikonfirmasi saat booking."
+description: "Butuh sewa kasur magang atau internship di Jogja? Solusi sementara hemat mulai Rp30.000 per hari. Ongkir dikonfirmasi saat booking."
 pubDate: 2026-06-26
 author: "Tim Santi Mebel"
 tags: ["sewa-kasur", "jogja", "mahasiswa", "magang"]
@@ -12,7 +12,7 @@ Magang atau internship di Jogja tapi belum punya tempat tinggal tetap? Sewa kasu
 
 Anak magang biasanya tinggal 1-6 bulan saja. Membeli kasur baru jelas tidak efisien. Sewa kasur menawarkan:
 
-- **Hemat biaya** — mulai Rp25.000 per hari
+- **Hemat biaya** — mulai Rp30.000 per hari
 - **Fleksibel** — sewa sesuai durasi magang
 - **Antar jemput tersedia** — praktis saat pindah kost. Ongkir dikonfirmasi saat booking.
 - **Tidak perlu repot jual** — saat magang selesai, kasur dijemput

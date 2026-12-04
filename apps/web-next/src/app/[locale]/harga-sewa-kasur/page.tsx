@@ -4,6 +4,8 @@ import { HargaSewaKasurContent } from './HargaSewaKasurContent';
 
 const PAGE_PATH = '/harga-sewa-kasur';
 
+export const revalidate = 3600;
+
 export async function generateMetadata({
   params,
 }: {
@@ -15,7 +17,7 @@ export async function generateMetadata({
 
   const title = locale === 'en'
     ? 'Mattress Rental Prices in Jogja — 2026'
-    : 'Harga Sewa Kasur Jogja Mulai 30rb/Hari';
+    : 'Harga Sewa Kasur Jogja — Promo Paket Mulai 35rb';
   const description = isEn
     ? 'Transparent and affordable mattress rental prices in Yogyakarta. Complete with bedsheets, pillows, and fast delivery.'
     : 'Daftar harga sewa kasur Jogja mulai Rp30.000/hari. Busa 20cm steril, sprei laundry, antar cepat 2-4 jam. Cek tarif lengkap!';

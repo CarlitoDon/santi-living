@@ -1,6 +1,6 @@
 ---
-title: "Harga Sewa Kasur 2026: Daftar Lengkap Rp25rb/Hari | Santi Living Jogja"
-description: "💰 Daftar harga sewa kasur 2026: Rp25.000/hari kasur saja, Rp35.000 paket lengkap. Simulasi sewa vs beli hemat Rp1,5 juta! Ongkir dikonfirmasi saat booking. WA 0895-1911-9092"
+title: "Harga Sewa Kasur 2026: {{santi-mulai}} | Santi Living Jogja"
+description: "Daftar harga sewa kasur 2026. Kasur saja mulai Rp30.000/hari. Paket kasur + sprei + bantal {{santi-mulai}}. Ongkir dikonfirmasi saat booking. WA 0895-1911-9092"
 pubDate: 2026-05-18
 author: "Tim Santi Mebel"
 tags: ["harga sewa kasur", "sewa kasur jogja", "biaya sewa", "tips hemat", "panduan lengkap", "2026"]
@@ -10,32 +10,17 @@ Berapa **harga sewa kasur** di Yogyakarta tahun 2026? Jangan sampai Anda membaya
 
 ## Daftar Harga Sewa Kasur Santi Living 2026
 
-Berikut harga terbaru untuk paket sewa kasur lengkap (kasur + sprei + bantal + guling):
+Paket resmi adalah kasur + sprei + bantal. Guling disewa satuan.
 
-**Paket Standar (Kasur + Sprei + Bantal + Guling):**
+{{santi-price-list}}
 
-- **Single Standard** (90×200 cm) — Rp35.000/hari
-- **Single Super** (100×200 cm) — Rp40.000/hari
-- **Double** (120×200 cm) — Rp45.000/hari
-- **Queen** (160×200 cm) — Rp55.000/hari
-- **King** (180×200 cm) — Rp65.000/hari
+**Kasur saja (tanpa sprei dan bantal), sama di promo dan high season:**
 
-**Kasur Saja (Tanpa Sprei & Bantal):**
-
-- Single Standard — Rp25.000/hari
-- Single Super — Rp30.000/hari
-- Double — Rp35.000/hari
-- Queen — Rp45.000/hari
-- King — Rp55.000/hari
-
-**Perlengkapan Tambahan:**
-
-- Bantal + Guling — Rp10.000/hari
-- Sprei — Rp10.000/hari
-- Selimut — Rp10.000/hari
-- TV LED 32" — Rp50.000/hari
-- Kipas Angin Berdiri — Rp29.000/hari
-- Air Cooler — Rp35.000/hari
+- Single Standard 90 — Rp30.000/hari
+- Single Super 100 — Rp35.000/hari
+- Double 120 — Rp40.000/hari
+- Queen 160 — Rp50.000/hari
+- King 180 — Rp60.000/hari
 
 > 💰 **[Lihat daftar lengkap rental kasur + semua ukuran →](/artikel/rental-kasur-jogja-santi-living)**
 
@@ -44,8 +29,8 @@ Berikut harga terbaru untuk paket sewa kasur lengkap (kasur + sprei + bantal + g
 Mari kita hitung secara nyata. Misalnya Anda butuh kasur untuk tamu yang menginap 3 hari:
 
 **Opsi 1: Sewa di Santi Living**
-- Paket Double 3 hari: 3 × Rp45.000 = **Rp135.000**
-- Ongkir (area Sleman): Gratis*
+- Paket Double 3 hari: 3 × tarif harian di daftar di atas
+- Ongkir: dikonfirmasi saat booking. Promo gratis ongkir s/d Rp10.000 untuk review Google Maps, dan gratis ongkir 100% untuk kasur di atas 10 pcs.
 - **Total: Rp135.000**
 
 **Opsi 2: Beli Kasur Baru**
@@ -102,10 +87,7 @@ Setiap rupiah yang Anda bayar sudah mencakup:
 ## Area Pengiriman & Estimasi Biaya Ongkir
 
 - **Godean & sekitar:** ongkir dikonfirmasi saat booking (tidak ada radius gratis)
-- **Kota Yogyakarta:** Rp15.000 - Rp25.000
-- **Sleman (luar Godean):** Rp20.000 - Rp30.000
-- **Bantul:** Rp25.000 - Rp35.000
-- **Kulonprogo:** Rp35.000 - Rp50.000
+- **Semua area layanan:** ongkir dikonfirmasi saat booking. Tidak ada tarif per wilayah.
 - **Gunungkidul:** di luar area layanan (tidak dilayani)
 
 *Catatan: Promo yang berlaku hanya gratis ongkir s/d Rp10.000 untuk review Google Maps, dan gratis ongkir 100% untuk sewa kasur lebih dari 10 pcs. Selain itu ongkir dikonfirmasi saat booking.*
@@ -144,7 +126,7 @@ A: Bisa! Minimum sewa 1 hari (24 jam). Untuk kebutuhan beberapa jam saja, tetap 
 
 📱 **Chat sekarang untuk harga terbaru: [0895-1911-9092](https://wa.me/6289519119092)**
 
-> *Santi Living — Harga sewa kasur Jogja paling transparan. Mulai Rp25.000/hari, tanpa biaya tersembunyi. Divisi khusus persewaan kasur dari Santi Mebel.*
+> *Santi Living — Harga sewa kasur Jogja paling transparan. {{santi-mulai}}, tanpa biaya tersembunyi. Divisi khusus persewaan kasur dari Santi Mebel.*
 
 
 ---

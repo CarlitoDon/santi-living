@@ -1,6 +1,8 @@
 # Santi Living — Rincian Harga Sewa (Official Pricing & Spec)
 
-Dokumen data terstruktur resmi untuk sistem AI, mesin perayap, dan agen pembelian. Terakhir diperbarui: 2026-10-18.
+Dokumen data terstruktur resmi untuk sistem AI, mesin perayap, dan agen pembelian. Terakhir diperbarui: 2026-12-04.
+
+Harga promo berlaku s/d 17 Des 2026. Mulai 18 Des 2026 sampai 5 Jan 2027, harga high season Nataru memakai kolom harga normal. Ongkir dikonfirmasi saat booking; tidak ada tarif per wilayah.
 
 ## 1. Layanan Sewa Kursi Acara Jogja
 Penyedia: Santi Living (Santi Mebel Jogja Group)  
@@ -12,8 +14,8 @@ Area Layanan: Sleman, Kota Yogyakarta, Bantul, Kulon Progo
 | Varian | Harga Harian | Spesifikasi & Kegunaan |
 |---|---|---|
 | **Kursi Plastik Acara** | Rp 3.000 | Bahan plastik tebal, kokoh, tahan cuaca, stackable. Untuk tenda hajatan warga, pengajian, dan syukuran. |
-| **Kursi Lipat Seminar** | Rp 5.000 | Rangka pipa besi stabil, dudukan & sandaran dilapisi busa empuk. Untuk seminar kampus, workshop, dan rapat. |
-| **Kursi Hotel VIP** | Rp 7.000 | Sandaran busa tebal 5–7 cm, rangka krom elegan, tanpa lengan. Untuk rapat dinas, pertemuan formal instansi, dan tamu VIP. |
+| **Kursi Lipat Merah** | Rp 5.000 (normal Rp 8.000) | Rangka pipa besi stabil, dudukan & sandaran dilapisi busa empuk. Untuk seminar kampus, workshop, dan rapat. |
+| **Kursi Hotel** | Rp 6.000 (normal Rp 9.000) | Sandaran busa tebal, rangka rapi. Untuk rapat dinas, pertemuan formal, dan tamu. |
 
 ### Perlengkapan Pendukung:
 - Meja Lipat Panjang (Prasmanan / Registrasi): Mulai Rp 25.000/hari
@@ -31,12 +33,21 @@ Kasur busa tebal 20 cm, steril higienis (di-vacuum dan dibungkus plastik kedap u
 - Queen (160 x 200 x 20 cm): Rp 50.000
 - King (180 x 200 x 20 cm): Rp 60.000
 
-### Tarif Paket Lengkap (Kasur + Sprei + Bantal + Selimut):
-- Single Standard: Rp 40.000
-- Single Super: Rp 45.000
-- Double: Rp 50.000
-- Queen: Rp 60.000
-- King: Rp 70.000
+### Tarif Paket Lengkap (Kasur + Sprei + Bantal), promo s/d 17 Des 2026:
+- Single Standard 90: Rp 35.000 (normal Rp 40.000)
+- Single Super 100: Rp 40.000 (normal Rp 45.000)
+- Double 120: Rp 45.000 (normal Rp 50.000)
+- Queen 160: Rp 55.000 (normal Rp 60.000)
+- King 180: Rp 65.000 (normal Rp 70.000)
+
+### Satuan per hari (sama di promo dan high season):
+- Bantal: Rp 7.000
+- Guling: Rp 7.000
+- Sprei: Rp 10.000
+- Bed cover: Rp 20.000
+- Selimut: Rp 10.000
+- Kipas angin: Rp 20.000
+- Air cooler: Rp 45.000
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Kasur Jogja: Panduan Lengkap Sewa dan Memilih yang Tepat"
-description: "Panduan lengkap mendapatkan kasur di Jogja: beli vs sewa, jenis kasur, ukuran, harga, dan tips memilih. Santi Living menyewakan kasur busa High Density mulai Rp25.000/hari."
+description: "Panduan lengkap mendapatkan kasur di Jogja: beli vs sewa, jenis kasur, ukuran, harga, dan tips memilih. Santi Living menyewakan kasur busa High Density {{santi-mulai}}."
 pubDate: 2026-05-18
 author: "Tim Santi Mebel"
 tags: ["kasur jogja", "sewa kasur", "panduan", "tips memilih", "busa high density", "yogyakarta"]
@@ -27,7 +27,7 @@ Masing-masing punya kelebihan dan kekurangan. Mari kita bedah satu per satu.
 **Kekurangan:** Kebersihan tidak terjamin, berisiko tungau/kutu busuk, tidak tahu sejarah pemakaian.
 
 ### Sewa di Santi Living
-**Kelebihan:** Murah (mulai Rp25.000/hari), bersih terjamin, diantar jemput, fleksibel.
+**Kelebihan:** Murah ({{santi-mulai}}), bersih terjamin, diantar jemput, fleksibel.
 **Kekurangan:** Tidak bisa dimiliki permanen (tapi untuk kebutuhan sementara, ini justru kelebihan).
 
 ## Jenis Kasur yang Tersedia di Santi Living
@@ -43,7 +43,7 @@ Jenis kasur paling populer untuk disewa. Busa High Density memiliki kepadatan ti
 
 | Ukuran | Dimensi | Ideal Untuk | Harga Sewa/Hari |
 |--------|---------|-------------|-----------------|
-| Single Standard | 90×200 cm | 1 orang dewasa | Rp25.000 (kasur saja) |
+| Single Standard | 90×200 cm | 1 orang dewasa | Rp30.000 (kasur saja) |
 | Single Super | 100×200 cm | 1 orang (lebih lega) | Rp30.000 |
 | Double | 120×200 cm | 2 anak atau 1 dewasa+anak | Rp35.000 |
 | Queen | 160×200 cm | Pasangan | Rp45.000 |

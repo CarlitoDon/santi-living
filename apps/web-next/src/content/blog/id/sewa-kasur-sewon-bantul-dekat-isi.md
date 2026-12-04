@@ -1,6 +1,6 @@
 ---
 title: "Sewa Kasur Sewon Bantul: Dekat ISI Yogyakarta, Kos Mahasiswa & Acara Keluarga"
-description: "Sewa kasur terdekat di Sewon Bantul — dekat ISI Yogyakarta & kampus selatan Jogja! Kasur HD Foam bersih, biaya antar dan jemput dikonfirmasi saat booking, mulai Rp25.000/hari. WA 0895-1911-9092!"
+description: "Sewa kasur terdekat di Sewon Bantul — dekat ISI Yogyakarta & kampus selatan Jogja! Kasur HD Foam bersih, biaya antar dan jemput dikonfirmasi saat booking, {{santi-mulai}}. WA 0895-1911-9092!"
 pubDate: 2026-05-27
 author: "Tim Santi Living"
 ---
@@ -13,7 +13,7 @@ Bagi Anda yang tinggal, kos, atau punya acara di area Sewon, kebutuhan kasur tam
 
 ### 1. Banyak Mahasiswa dan Anak Kos
 
-Sewon dan sekitarnya dipenuhi kos-kosan mahasiswa. Setiap awal semester, banyak mahasiswa baru yang belum punya perlengkapan lengkap. Beli kasur baru tentu mahal, apalagi untuk kebutuhan sementara. Sewa kasur harian atau bulanan jauh lebih hemat — cukup Rp25.000 per hari sudah bisa tidur nyenyak di kasur busa HD Foam yang bersih dan wangi.
+Sewon dan sekitarnya dipenuhi kos-kosan mahasiswa. Setiap awal semester, banyak mahasiswa baru yang belum punya perlengkapan lengkap. Beli kasur baru tentu mahal, apalagi untuk kebutuhan sementara. Sewa kasur harian atau bulanan jauh lebih hemat — cukup Rp30.000 per hari sudah bisa tidur nyenyak di kasur busa HD Foam yang bersih dan wangi.
 
 ### 2. Dekat Banyak Kampus
 
@@ -40,9 +40,9 @@ Semua barang dijamin bersih, wangi, dan terawat. Kasur Santi Living menjalani pr
 
 Harga sewa di Santi Living sangat terjangkau, cocok untuk kantong mahasiswa maupun keluarga:
 
-- **Kasur saja:** Mulai Rp25.000 per hari
+- **Kasur saja:** Mulai Rp30.000 per hari
 - **Paket lengkap (kasur + sprei + bantal + guling):** Mulai Rp35.000 per hari
-- **Perlengkapan tambahan:** Bantal Rp10.000/hari, selimut Rp10.000/hari, kipas angin dan air cooler tersedia dengan harga terpisah
+- **Perlengkapan tambahan:** Bantal Rp7.000/hari, guling Rp7.000/hari, selimut Rp10.000/hari, kipas angin dan air cooler tersedia dengan harga terpisah
 
 Untuk penyewaan dalam jumlah banyak (misalnya untuk acara keluarga atau rombongan), tersedia harga grosir dengan diskon 10–20%. Semakin banyak unit yang disewa, semakin hemat harga per unitnya.
 

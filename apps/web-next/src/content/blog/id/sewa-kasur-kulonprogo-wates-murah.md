@@ -1,6 +1,6 @@
 ---
 title: "Sewa Kasur Kulonprogo & Wates: Solusi Tidur Nyaman di Luar Kota Jogja"
-description: "Sewa kasur di Kulonprogo & Wates — solusi tidur nyaman untuk mahasiswa, keluarga, dan acara. Harga mulai Rp25.000/hari, antar jemput area Kulonprogo. Chat WA 0895-1911-9092!"
+description: "Sewa kasur di Kulonprogo & Wates — solusi tidur nyaman untuk mahasiswa, keluarga, dan acara. Harga {{santi-mulai}}, antar jemput area Kulonprogo. Chat WA 0895-1911-9092!"
 pubDate: 2026-05-22
 author: "Tim Santi Living"
 tags: ["sewa kasur kulonprogo", "sewa kasur wates", "rental kasur kulonprogo", "sewa kasur jogja", "kulonprogo", "wates"]

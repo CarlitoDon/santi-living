@@ -28,7 +28,7 @@ Kami memberikan **promo gratis ongkir s/d Rp10rb** untuk pelanggan yang meningga
 Setiap kasur di-vacuum, disanitasi, dan dibungkus plastik kedap udara sebelum dikirim. Sprei dicuci di laundry higienis dengan pewangi premium.
 
 ### 4. Harga Terjangkau
-Mulai dari Rp30.000/hari untuk kasur saja, atau Rp40.000/hari untuk paket lengkap (kasur + sprei + bantal).
+Kasur saja mulai Rp30.000/hari. Paket lengkap {{santi-mulai}}.
 
 ## Cara Pesan Kasur di Godean
 

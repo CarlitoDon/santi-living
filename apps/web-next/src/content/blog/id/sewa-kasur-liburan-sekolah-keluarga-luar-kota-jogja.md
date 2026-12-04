@@ -1,6 +1,6 @@
 ---
 title: "Sewa Kasur Liburan Sekolah: Solusi Keluarga dari Luar Kota Menginap Hemat di Jogja"
-description: "Keluarga dari luar kota liburan ke Jogja saat libur sekolah? Sewa kasur ekstra dari Santi Living — hemat dan bersih. Biaya antar dan jemput dikonfirmasi saat booking. Mulai Rp25.000/hari. WA 0895-1911-9092!"
+description: "Keluarga dari luar kota liburan ke Jogja saat libur sekolah? Sewa kasur ekstra dari Santi Living — hemat dan bersih. Biaya antar dan jemput dikonfirmasi saat booking. {{santi-mulai}}. WA 0895-1911-9092!"
 pubDate: 2026-05-25
 author: "Tim Santi Living"
 tags: ["sewa kasur liburan", "libur sekolah jogja", "keluarga luar kota", "sewa kasur jogja", "tempat menginap hemat", "extra bed keluarga"]
@@ -19,7 +19,7 @@ Sewa kasur dari Santi Living menawarkan solusi yang tidak hanya hemat tetapi jug
 - **Tanpa perlu beli kasur baru** yang hanya dipakai beberapa hari
 - **Kasur langsung diantar** ke rumah saudara, homestay, atau tempat Anda menginap
 - **Bersih dan tersterilisasi** melalui proses 7 tahap sebelum dikirim
-- **Harga terjangkau** mulai Rp25.000 per hari
+- **Harga terjangkau** mulai Rp30.000 per hari
 - **Antar jemput tersedia** di Sleman, Bantul, dan Kota Yogyakarta (ongkir dikonfirmasi saat booking)
 
 Dibanding harus booking kamar hotel ekstra yang bisa menghabiskan ratusan ribu per malam, menyewa kasur tambahan jelas jauh lebih ramah di kantong.
@@ -56,18 +56,13 @@ Santi Living menyediakan beberapa pilihan yang bisa disesuaikan dengan kebutuhan
 
 Setiap kasur terbuat dari busa High Density (HD Foam) dengan density 20-24 kg/m³ yang memberikan kenyamanan optimal tanpa terlalu empuk atau terlalu keras. Kasur dijamin bersih, wangi, dan sudah melalui proses sterilisasi sebelum dikirim.
 
-Selain kasur, Anda juga bisa menyewa perlengkapan tidur tambahan seperti bantal, guling, dan selimut. Harga paket lengkap (kasur + sprei + bantal + guling) mulai Rp35.000 per hari.
+Selain kasur, Anda juga bisa menyewa perlengkapan tidur tambahan seperti bantal, guling, dan selimut.
+
+{{santi-price-list}}
 
 ## Berapa Biayanya? Simulasi untuk Keluarga
 
-Mari kita hitung simulasi biaya untuk keluarga dari luar kota yang liburan ke Jogja selama 4 hari:
-
-| Kebutuhan | Jumlah | Harga/Hari | Total 4 Hari |
-|-----------|--------|------------|--------------|
-| Kasur Double + paket lengkap | 3 unit | Rp35.000 | Rp420.000 |
-| Bantal + guling tambahan | 4 set | Rp10.000 | Rp160.000 |
-| Selimut tebal | 3 lembar | Rp10.000 | Rp120.000 |
-| **Total** | | | **Rp700.000** |
+Kalikan tarif harian di daftar di atas dengan jumlah unit dan jumlah hari. Contoh promo: paket Double Rp45.000/hari, bantal Rp7.000, guling Rp7.000, selimut Rp10.000. Mulai 18 Des 2026 sampai 5 Jan 2027, paket memakai harga normal.
 
 Bandingkan jika Anda harus menyewa 2 kamar hotel tambahan selama 4 malam: minimal Rp400.000 x 2 kamar x 4 malam = Rp3.200.000. Dengan menyewa kasur, Anda bisa menghemat hingga Rp2,5 juta!
 

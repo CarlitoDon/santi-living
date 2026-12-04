@@ -1,6 +1,6 @@
 ---
-title: "Santi Mebel Jogja: Sewa Kasur Terpercaya, Mulai Rp25rb/Hari"
-description: "⭐ Santi Mebel Godean Sleman — divisi Santi Living sewa kasur profesional. 51 review bintang 5, sterilisasi 7 tahap, antar 2 jam. Mulai Rp25.000/hari! WA 0895-1911-9092"
+title: "Santi Mebel Jogja: Sewa Kasur Terpercaya, {{santi-mulai}}"
+description: "⭐ Santi Mebel Godean Sleman — divisi Santi Living sewa kasur profesional. 51 review bintang 5, sterilisasi 7 tahap, antar 2 jam. {{santi-mulai}}! WA 0895-1911-9092"
 pubDate: 2026-05-18
 author: "Tim Santi Mebel"
 tags: ["santi mebel", "santi living", "sewa kasur jogja", "tentang kami", "terpercaya", "godean"]

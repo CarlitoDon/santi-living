@@ -10,6 +10,10 @@ const ProductSchema = z.object({
   description: z.string(),
   description_en: z.string().optional(),
   pricePerDay: z.number(),
+  /** Harga normal / high season. Diisi hanya jika ada harga promo. */
+  promoPrice: z.number().optional(),
+  /** Harga normal yang dicoret saat promo. Diisi oleh resolver, bukan oleh JSON. */
+  compareAtPrice: z.number().optional(),
   costPrice: z.number(),
   dimensions: z.string().optional(),
   capacity: z.string().optional(),

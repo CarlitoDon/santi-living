@@ -16,7 +16,7 @@ Kami berfokus pada penyewaan kipas angin berdiri ukuran 16 inch karena jenis ini
 
 1.  **Mudah Dipindah (Portabel)**: Berbeda dengan kipas dinding atau kipas langit-langit yang butuh instalasi permanen, *stand fan* bisa dipindah dengan mudah dari ruang tamu ke kamar tidur, atau bahkan ke teras depan.
 2.  **Aman untuk Anak-anak**: Tinggi kipas angin kami bisa disesuaikan, dan jaring pelindungnya cukup rapat sehingga aman meskipun Anda memiliki balita di rumah.
-3.  **Harga Mulai Belasan Ribu**: Kami mematok tarif sewa harian yang sangat ramah di kantong (mulai dari Rp 29.000/hari). Jika Anda menyewa untuk mingguan atau bulanan (khusus anak kos), harganya akan jauh lebih murah lagi!
+3.  **Harga Mulai Belasan Ribu**: Kami mematok tarif sewa harian yang sangat ramah di kantong (mulai dari Rp 20.000/hari). Jika Anda menyewa untuk mingguan atau bulanan (khusus anak kos), harganya akan jauh lebih murah lagi!
 
 ## Layanan Kirim Tepat Waktu
 

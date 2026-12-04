@@ -2,8 +2,10 @@
 
 import Image from 'next/image';
 import Link from 'next/link';
-import { products } from '@/data/products';
 import { config } from '@/data/config';
+import { SeasonNote } from '@/components/pricing/PriceAmount';
+import { usePricedCatalog, usePricingSeason } from '@/contexts/pricing-season';
+import { pricingNote } from '@/lib/pricing-schedule';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { PriceTable } from '@/components/pricing/PriceTable';
 import { PageHero } from '@/components/layout/PageHero';
@@ -16,6 +18,8 @@ import { localeHref } from '@/utils/localeHref';
 import { ArrowRightIcon, CheckIcon, WhatsAppIcon } from '@/components/landing/LandingIcons';
 
 export function HargaSewaKasurContent() {
+  const products = usePricedCatalog();
+  const season = usePricingSeason();
   const t = useT();
   const dict = useDictionary();
   const { locale } = useLocale();
@@ -42,8 +46,9 @@ export function HargaSewaKasurContent() {
       products.mattressOnly.length +
       products.accessories.length,
     itemListElement: generateProductSchemaList(
-      [...products.mattressPackages, ...products.mattressOnly],
+      [...products.mattressPackages, ...products.mattressOnly, ...products.accessories],
       1,
+      season,
     ),
   };
 
@@ -63,6 +68,10 @@ export function HargaSewaKasurContent() {
             : 'Stok kasur busa bersih siap antar Santi Living Yogyakarta'
         }
       />
+
+      <div className="container pt-8">
+        <SeasonNote note={pricingNote(season, isEn ? 'en' : 'id')} />
+      </div>
 
       {/* Prices */}
       <PriceTable

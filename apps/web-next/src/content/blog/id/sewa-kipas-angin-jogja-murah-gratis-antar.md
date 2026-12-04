@@ -6,7 +6,7 @@ author: "Admin Santi Living"
 tags: ["sewa kipas angin murah", "antar jemput", "rental jogja", "hemat"]
 ---
 
-Kamar kos panas dan pengap? Butuh kipas angin tapi tidak mau repot beli baru? **Santi Living** hadir dengan solusi **sewa kipas angin Jogja murah** mulai Rp29.000/hari dengan layanan yang praktis dan cepat.
+Kamar kos panas dan pengap? Butuh kipas angin tapi tidak mau repot beli baru? **Santi Living** hadir dengan solusi **sewa kipas angin Jogja murah** mulai Rp20.000/hari dengan layanan yang praktis dan cepat.
 
 Kami memahami kebutuhan mahasiswa dan pekerja di Jogja yang mencari solusi pendingin ruangan yang hemat dan tidak ribet.
 
@@ -14,7 +14,7 @@ Kami memahami kebutuhan mahasiswa dan pekerja di Jogja yang mencari solusi pendi
 
 Beli kipas angin baru di toko elektronik bisa menghabiskan Rp200.000 - Rp400.000. Padahal Anda mungkin hanya butuh untuk beberapa bulan saja. Dengan sewa, Anda hanya bayar sesuai durasi kebutuhan:
 
-- **Harian**: Rp29.000/hari
+- **Harian**: Rp20.000/hari
 - **Mingguan**: Lebih hemat dengan diskon khusus
 - **Bulanan**: Harga special untuk mahasiswa
 

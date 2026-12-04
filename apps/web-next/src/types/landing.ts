@@ -14,6 +14,9 @@ const PriceCardSchema = z.object({
   name: z.string(),
   size: z.string(),
   price: z.string(),
+  compareAt: z.string().optional(),
+  /** Kunci katalog (`single-std-pkg`, `air-cooler`, `fan-standing`, …) agar harga ikut jadwal. */
+  priceKey: z.string().optional(),
   daily: z.string(),
   note: z.string(),
   popular: z.boolean().optional(),
@@ -67,6 +70,7 @@ export const LandingPageConfigSchema = z.object({
     subtitle: z.string(),
     badge: z.string().optional(),
     priceFrom: z.string().optional(),
+    priceKey: z.string().optional(),
     priceUnit: z.string().optional(),
     highlightNote: z.string().optional(),
     features: z.array(z.object({ icon: z.string().optional(), text: z.string() })).optional(),
@@ -118,6 +122,7 @@ export type LandingPageConfig = z.infer<typeof LandingPageConfigSchema> & {
       subtitle?: string;
       badge?: string;
       priceFrom?: string;
+      priceKey?: string;
       priceUnit?: string;
       highlightNote?: string;
       bgImage?: string;
@@ -139,6 +144,8 @@ export type LandingPageConfig = z.infer<typeof LandingPageConfigSchema> & {
       name?: string;
       size?: string;
       price?: string;
+      compareAt?: string;
+      priceKey?: string;
       daily?: string;
       note?: string;
       popular?: boolean;
