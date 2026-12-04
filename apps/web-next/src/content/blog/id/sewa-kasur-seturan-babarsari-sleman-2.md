@@ -1,6 +1,6 @@
 ---
 title: "Sewa Kasur Seturan Babarsari: Pusat Kos Mahasiswa Sleman, Antar 2 Jam"
-description: "⭐ Sewa kasur terdekat di Seturan & Babarsari Sleman — pusat kos mahasiswa UGM! Antar 2 jam, jemput gratis (promo tersedia). Kasur bersih HD Foam mulai Rp25.000/hari. Chat WA 0895-1911-9092!"
+description: "⭐ Sewa kasur terdekat di Seturan & Babarsari Sleman — pusat kos mahasiswa UGM! Antar 2 jam, biaya jemput dikonfirmasi saat booking. Kasur bersih HD Foam mulai Rp25.000/hari. Chat WA 0895-1911-9092!"
 pubDate: 2026-05-22
 author: "Tim Santi Living"
 tags: ["sewa kasur seturan", "sewa kasur babarsari", "sewa kasur sleman", "kos mahasiswa", "dekat ugm", "sewa kasur jogja"]

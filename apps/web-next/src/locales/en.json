@@ -134,7 +134,7 @@
       },
       {
         "q": "What are the delivery areas?",
-        "a": "Our active service areas: Sleman, Bantul, Jogja City, and Kulonprogo. Delivery fees are confirmed at booking."
+        "a": "Our active service areas: Yogyakarta City, Sleman, Bantul, and Kulon Progo. Gunungkidul is not served. There is no free-delivery radius. Delivery and pickup fees are confirmed at booking."
       },
       {
         "q": "What is the minimum rental period?",
@@ -209,7 +209,7 @@
     "diskon_title": "🎉 Volume Discount",
     "diskon_desc": "The more mattresses you rent, the more you save!",
     "ongkir_title": "🚚 Delivery Fee",
-    "ongkir_desc": "Delivery & pickup to your location in Jogja area",
+    "ongkir_desc": "There is no free-delivery radius. Delivery and pickup fees are confirmed on WhatsApp when you book.",
     "table_distance": "Distance from Store",
     "table_fee": "Delivery Fee",
     "location_label": "📍 Store location:",
@@ -219,7 +219,7 @@
       {"q": "Is there a discount for renting multiple units?", "a": "Yes! Rent 3-5 units and get a 10% discount. Rent 6+ units and get a 15% discount. Great for events, boarding houses, or accommodations."},
       {"q": "Are there any delivery promos?", "a": "Yes! Free delivery up to Rp10k for Google Maps reviews, and 100% free delivery for 10+ mattress rentals. Other delivery fees are confirmed at booking."},
       {"q": "What is the minimum rental period?", "a": "Minimum rental is 1 day. Daily rental is perfect for sudden guests or short events."},
-      {"q": "Does the price include delivery and pickup?", "a": "The mattress price does not include delivery fees. Delivery fees are confirmed at booking depending on location and order quantity."}
+      {"q": "Does the price include delivery and pickup?", "a": "The mattress price does not include delivery. Delivery and end-of-rental pickup fees are confirmed at booking. Pickup at the end of the rental is not free."}
     ],
     "cta_title": "Ready to rent a mattress?",
     "cta_desc": "Contact us via WhatsApp to order or ask questions",
@@ -232,7 +232,7 @@
     "table_capacity": "Capacity",
     "table_price_day": "Price/Day",
     "per_day": "/day",
-    "free": "🎉 FREE",
+    "free": "Confirmed via WhatsApp",
     "per_km": "/km",
     "save": "Save"
   },

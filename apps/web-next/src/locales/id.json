@@ -134,7 +134,7 @@
       },
       {
         "q": "Apa saja area jangkauan pengiriman?",
-        "a": "Area layanan aktif kami: Sleman, Bantul, Kota Jogja, dan Kulonprogo. Biaya ongkir dikonfirmasi saat booking."
+        "a": "Area layanan aktif kami: Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo. Gunungkidul tidak dilayani. Tidak ada radius gratis ongkir. Biaya antar dan jemput dikonfirmasi saat booking."
       },
       {
         "q": "Berapa lama minimal sewa?",
@@ -209,7 +209,7 @@
     "diskon_title": "🎉 Diskon Sewa Banyak",
     "diskon_desc": "Semakin banyak kasur yang disewa, semakin hemat!",
     "ongkir_title": "🚚 Biaya Pengiriman",
-    "ongkir_desc": "Antar jemput ke lokasi kamu di area Jogja",
+    "ongkir_desc": "Tidak ada radius gratis ongkir. Biaya antar dan jemput dikonfirmasi saat booking via WhatsApp.",
     "table_distance": "Jarak dari Toko",
     "table_fee": "Biaya Ongkir",
     "location_label": "📍 Lokasi toko:",
@@ -219,7 +219,7 @@
       {"q": "Apakah ada diskon untuk sewa banyak?", "a": "Ya! Sewa 3-5 unit dapat diskon 10%, dan sewa 6 unit ke atas dapat diskon 15%. Cocok untuk acara, kos-kosan, atau penginapan."},
       {"q": "Apakah ada promo ongkir?", "a": "Ya! Promo gratis ongkir s/d Rp10rb untuk yang tinggalkan review Google Maps, dan gratis ongkir 100% untuk sewa kasur 10+ pcs. Biaya ongkir lainnya dikonfirmasi saat booking."},
       {"q": "Minimal sewa berapa hari?", "a": "Minimal sewa 1 hari. Bisa sewa harian, cocok untuk tamu dadakan atau acara singkat."},
-      {"q": "Apakah harga sudah termasuk antar jemput?", "a": "Harga kasur belum termasuk ongkir. Biaya ongkir dikonfirmasi saat booking tergantung lokasi dan jumlah pesanan."}
+      {"q": "Apakah harga sudah termasuk antar jemput?", "a": "Harga kasur belum termasuk ongkir. Biaya antar dan biaya jemput di akhir sewa dikonfirmasi saat booking. Jemput di akhir sewa tidak gratis."}
     ],
     "cta_title": "Mau sewa kasur sekarang?",
     "cta_desc": "Hubungi kami via WhatsApp untuk order atau tanya-tanya",
@@ -232,7 +232,7 @@
     "table_capacity": "Kapasitas",
     "table_price_day": "Harga/Hari",
     "per_day": "/hari",
-    "free": "🎉 GRATIS",
+    "free": "Dikonfirmasi via WhatsApp",
     "per_km": "/km",
     "save": "Hemat"
   },

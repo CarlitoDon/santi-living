@@ -1,6 +1,6 @@
 ---
 title: "Sewa Kasur Seturan Babarsari Sleman Terdekat & Murah"
-description: "Sewa kasur terdekat di Seturan & Babarsari Sleman. Mulai Rp25.000/hari, kasur busa berkualitas, bersih wangi, jemput gratis (promo tersedia). Chat WA 0895-1911-9092!"
+description: "Sewa kasur terdekat di Seturan & Babarsari Sleman. Mulai Rp25.000/hari, kasur busa berkualitas, bersih wangi. Biaya jemput dikonfirmasi saat booking. Chat WA 0895-1911-9092!"
 pubDate: 2026-05-21
 author: "Tim Santi Living"
 tags: ["sewa kasur", "seturan", "babarsari", "sleman"]

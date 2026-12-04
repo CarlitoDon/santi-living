@@ -78,7 +78,7 @@ export function LandingHero({
       ? features.map((f) => f.text)
       : isEn
         ? ['5.0 ★ 100+ Google Maps reviews', 'Same-day delivery across Jogja', 'Workshop Jl. Godean KM 10']
-        : ['5.0 ★ 100+ Ulasan Google Maps', 'Siap antar cepat se-DIY', 'Workshop Jl. Godean KM 10'];
+        : ['5.0 ★ 100+ Ulasan Google Maps', 'Antar ke Sleman, Kota Jogja, Bantul & Kulon Progo', 'Workshop Jl. Godean KM 10'];
 
   return (
     <section className="lp-hero" aria-labelledby="lp-hero-title">

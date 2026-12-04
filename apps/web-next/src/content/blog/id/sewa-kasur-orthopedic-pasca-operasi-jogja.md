@@ -23,7 +23,7 @@ Kasur orthopedic dirancang khusus untuk:
 Pemulihan biasanya hanya 2-8 minggu. Membeli kasur orthopedic seharga jutaan untuk pemakaian singkat tidak efisien. Sewa memberi Anda:
 - Kasur berkualitas rumah sakit tanpa harga rumah sakit
 - Bisa dikembalikan setelah pemulihan selesai
-- Antar-jemput gratis — tidak perlu repot angkat kasur
+- Antar-jemput tersedia — biaya dikonfirmasi saat booking, tanpa perlu angkat kasur sendiri
 - Sterilisasi profesional sebelum dikirim
 
 ## Tips Memilih Kasur Pasca Operasi

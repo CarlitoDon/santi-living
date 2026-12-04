@@ -704,7 +704,7 @@ export default async function SewaKursiJogjaPage({
                   <span className="text-[#c8b29b]">•</span>
                   <span className="font-semibold text-[#473227]">100+ Ulasan Maps</span>
                   <span className="text-[#c8b29b]">•</span>
-                  <span className="text-[#315a49]">{locale === 'en' ? 'Delivered across DIY' : 'Siap Antar se-DIY'}</span>
+                  <span className="text-[#315a49]">{locale === 'en' ? 'Sleman, Yogyakarta City, Bantul & Kulon Progo' : 'Sleman, Kota Jogja, Bantul & Kulon Progo'}</span>
                 </div>
               </div>
 

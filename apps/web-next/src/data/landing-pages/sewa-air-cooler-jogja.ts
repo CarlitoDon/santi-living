@@ -3,12 +3,12 @@ import type { LandingPageConfig } from '@/types/landing';
 export const sewaAirCoolerJogja: LandingPageConfig = {
   meta: {
     title: 'Sewa Air Cooler Jogja 35rb/Hari | Hemat Listrik 50-70W, MCB Kos Aman',
-    description: 'Sewa air cooler Jogja mulai Rp35rb/hari. Daya 50-70W (vs AC portable 400-800W), MCB kos 450VA aman. Antar 2-4 jam se-DIY!',
+    description: 'Sewa air cooler Jogja mulai Rp35rb/hari. Daya 50-70W (vs AC portable 400-800W), MCB kos 450VA aman. Antar ke Sleman, Kota Jogja, Bantul, dan Kulon Progo.',
   },
   hero: {
     title: 'Sewa Air Cooler Jogja 35rb/Hari',
     subtitle: 'Pendingin 50-70 Watt — 10x lebih hemat dari AC portable 400-800W. MCB kos tidak jeglek.',
-    badge: 'Antar 2-4 jam se-DIY',
+    badge: 'Antar: Sleman, Jogja, Bantul, Kulon Progo',
     priceFrom: 'Rp 35.000',
     priceUnit: '/ hari',
     bgImage: '/images/air-cooler.webp',
@@ -105,13 +105,13 @@ export const sewaAirCoolerJogja: LandingPageConfig = {
     },
     {
       question: 'Berapa lama durasi pengiriman dan area mana saja yang dijangkau?',
-      answer: 'Pengiriman siap diantar 2–4 jam ke seluruh area DIY (Sleman, Bantul, Kota Yogyakarta, dan Kulon Progo). Jika Anda butuh alternatif varian pendingin lainnya, silakan cek katalog lengkap di layanan sewa cooling Santi Living.',
+      answer: 'Pengiriman siap diantar 2–4 jam ke Sleman, Bantul, Kota Yogyakarta, dan Kulon Progo. Gunungkidul tidak dilayani. Jika Anda butuh alternatif varian pendingin lainnya, silakan cek katalog lengkap di layanan sewa cooling Santi Living.',
     },
   ],
 
   cta: {
     title: 'Kamar kos panas? Sejukkan dgn 35rb/hari.',
-    description: 'Sewa air cooler Jogja siap antar 2-4 jam se-DIY. Stok terbatas saat cuaca terik!',
+    description: 'Sewa air cooler Jogja siap antar ke Sleman, Kota Jogja, Bantul, dan Kulon Progo. Stok terbatas saat cuaca terik!',
     waText: 'Halo Santi Living, saya mau sewa Air Cooler Jogja',
     waSource: 'sewa_air_cooler_jogja_page',
     secondaryLabel: 'Lihat varian pendingin lain',
@@ -126,7 +126,7 @@ export const sewaAirCoolerJogja: LandingPageConfig = {
     hero: {
       title: 'Rent Air Cooler Jogja from Rp35k/Day',
       subtitle: '50–70 Watts cooling — 10x more energy-efficient than 400–800W portable AC. No tripped circuit breakers.',
-      badge: 'Fast 2-4 hr delivery across DIY',
+      badge: 'Sleman, Yogyakarta City, Bantul & Kulon Progo',
     },
     benefits: [
       { icon: '⚡', title: '10x Energy Efficient', description: 'Consumes only 50–70 Watts, 10x more efficient than 400–800W portable air conditioners.' },
@@ -213,12 +213,12 @@ export const sewaAirCoolerJogja: LandingPageConfig = {
       },
       {
         question: 'How fast is delivery and which areas are covered?',
-        answer: 'Fast delivery within 2–4 hours across DIY (Sleman, Bantul, Yogyakarta City, and Kulon Progo). Need other cooling options? Check out our full cooling catalog on the sewa cooling page.',
+        answer: 'Fast delivery within 2–4 hours to Sleman, Bantul, Yogyakarta City, and Kulon Progo. Gunungkidul is not served. Need other cooling options? Check out our full cooling catalog on the sewa cooling page.',
       },
     ],
     cta: {
       title: 'Room feeling hot? Cool it down for Rp35k/day.',
-      description: 'Rent an air cooler in Jogja with delivery in 2-4 hours across DIY. Limited units available during heatwaves!',
+      description: 'Rent an air cooler in Jogja with delivery to Sleman, Yogyakarta City, Bantul, and Kulon Progo. Limited units available during heatwaves!',
       waText: 'Hello Santi Living, I want to rent an Air Cooler in Jogja',
       waSource: 'sewa_air_cooler_jogja_page',
       secondaryLabel: 'View other cooling options',

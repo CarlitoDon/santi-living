@@ -1,5 +1,5 @@
 ---
-title: "Tempat Sewa Selimut Terdekat di Bantul Jogja (Antar Jemput Gratis)"
+title: "Tempat Sewa Selimut Terdekat di Bantul Jogja (Antar Jemput)"
 description: "Cari tempat sewa selimut terdekat di area Bantul, Kasihan, atau Sewon? Santi Living menyewakan selimut tebal wangi laundry dengan layanan antar kilat."
 pubDate: 2026-04-18
 author: "Admin Santi Living"

@@ -51,7 +51,7 @@ Santi Living menawarkan **kerjasama sewa kasur jangka panjang** untuk pemilik ko
 - Sprei + bantal + guling
 - Penggantian kasur rusak tanpa biaya tambahan
 - Sterilisasi berkala setiap 3 bulan
-- Antar & jemput gratis
+- Antar dan jemput; biaya dikonfirmasi saat booking. Ongkir 100% gratis untuk sewa kasur di atas 10 pcs.
 
 ## Cara Kerjasama
 

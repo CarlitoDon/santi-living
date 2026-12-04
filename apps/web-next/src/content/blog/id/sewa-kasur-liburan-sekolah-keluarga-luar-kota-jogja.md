@@ -1,6 +1,6 @@
 ---
 title: "Sewa Kasur Liburan Sekolah: Solusi Keluarga dari Luar Kota Menginap Hemat di Jogja"
-description: "Keluarga dari luar kota liburan ke Jogja saat libur sekolah? Sewa kasur ekstra dari Santi Living — hemat, bersih, antar jemput gratis. Mulai Rp25.000/hari. WA 0895-1911-9092!"
+description: "Keluarga dari luar kota liburan ke Jogja saat libur sekolah? Sewa kasur ekstra dari Santi Living — hemat dan bersih. Biaya antar dan jemput dikonfirmasi saat booking. Mulai Rp25.000/hari. WA 0895-1911-9092!"
 pubDate: 2026-05-25
 author: "Tim Santi Living"
 tags: ["sewa kasur liburan", "libur sekolah jogja", "keluarga luar kota", "sewa kasur jogja", "tempat menginap hemat", "extra bed keluarga"]
@@ -73,7 +73,7 @@ Bandingkan jika Anda harus menyewa 2 kamar hotel tambahan selama 4 malam: minima
 
 ## Area Layanan Antar Jemput
 
-Santi Living melayani antar jemput gratis ke seluruh area Yogyakarta dan sekitarnya, termasuk:
+Santi Living mengantar dan menjemput di area layanan berikut. Biaya antar dan jemput dikonfirmasi saat booking. Tidak ada radius gratis ongkir.
 
 - **Kota Yogyakarta**: Mantrijeron, Kraton, Mergangsan, Umbulharjo, Danurejan, Jetis, Tegalrejo, Gondokusuman, Ngampilan, Wirobrajan, Gedongtengen, Pakualaman, Gondomanan
 - **Sleman**: Depok, Mlati, Gamping, Berbah, Kalasan, Ngaglik, Tempel, dan seluruh kecamatan

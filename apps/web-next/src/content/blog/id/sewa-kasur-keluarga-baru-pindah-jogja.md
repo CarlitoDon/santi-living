@@ -57,7 +57,7 @@ Kasur Santi Living sudah melalui sterilisasi 7 tahap. Langsung bisa dipakai mala
 
 ## Area Layanan
 
-Santi Living melayani pengiriman ke seluruh area DIY:
+Santi Living melayani pengiriman ke area berikut, bukan seluruh DIY:
 - **Sleman** — Kaliurang, Godean, Gamping, Depok
 - **Bantul** — Kasihan, Sewon, Banguntapan
 - **Kota Yogyakarta** — Seluruh kecamatan

@@ -3,7 +3,7 @@ import type { LandingPageConfig } from '@/types/landing';
 export const sewaKipasAngin: LandingPageConfig = {
   meta: {
     title: 'Sewa Kipas Angin Jogja Mulai 29rb | Stand Fan 16 Inch Bersih Siap Antar',
-    description: 'Sewa kipas angin Jogja mulai Rp29.000/hari. Stand fan 16 inch angin kencang bersih untuk kamar kos & acara. Antar jemput same day se-DIY!',
+    description: 'Sewa kipas angin Jogja mulai Rp29.000/hari. Stand fan 16 inch angin kencang bersih untuk kamar kos & acara. Antar ke Sleman, Kota Jogja, Bantul, dan Kulon Progo.',
   },
   hero: {
     title: 'Sewa Kipas Angin Jogja Mulai 29rb',

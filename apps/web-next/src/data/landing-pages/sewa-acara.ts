@@ -3,7 +3,7 @@ import type { LandingPageConfig } from '@/types/landing';
 export const sewaAcara: LandingPageConfig = {
   meta: {
     title: 'Sewa Perlengkapan Event & Acara Jogja | Kasur, Kursi, Karpet & Cooler',
-    description: 'Sewa perlengkapan event & acara Jogja satu pintu: kasur panitia, kursi acara, karpet permadani, air cooler, & TV display. Siap antar tepat waktu se-DIY!',
+    description: 'Sewa perlengkapan event & acara Jogja satu pintu: kasur panitia, kursi acara, karpet permadani, air cooler, & TV display. Antar ke Sleman, Kota Jogja, Bantul, dan Kulon Progo.',
   },
   hero: {
     title: 'Sewa Perlengkapan Event & Acara Jogja',

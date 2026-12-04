@@ -35,7 +35,7 @@ Anak magang biasanya tinggal 1-6 bulan saja. Membeli kasur baru jelas tidak efis
 ## Keunggulan Santi Living untuk Magang
 
 1. **Sewa fleksibel** — per hari, minggu, atau bulan
-2. **Antar jemput gratis** — saat check-in dan check-out
+2. **Antar dan jemput** — saat check-in dan check-out, biaya dikonfirmasi saat booking
 3. **Kasur bersih** — spring bed dan dastina berkualitas
 4. **Bisa ganti ukuran** — upgrade ke double jika perlu
 

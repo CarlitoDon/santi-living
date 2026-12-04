@@ -58,7 +58,7 @@ Harga sama dengan area lain di Jogja — tidak ada biaya tambahan untuk area Dep
 2. **Konfirmasi pesanan** — Tim kami hitungkan total biaya dan jadwal antar.
 3. **Kasur diantar** — Tim Santi Living antar ke alamat Anda di Depok Sleman.
 4. **Bayar saat terima** — Pembayaran tunai atau transfer saat kasur sampai.
-5. **Selesai sewa?** — Chat kami, kasur dijemput gratis.
+5. **Selesai sewa?** — Chat kami. Kasur dijemput, dan biaya jemput dikonfirmasi saat booking.
 
 ## FAQ Sewa Kasur Depok Sleman
 
@@ -66,7 +66,7 @@ Harga sama dengan area lain di Jogja — tidak ada biaya tambahan untuk area Dep
 A: 1 hari. Tidak ada minimum durasi.
 
 **Q: Apakah ada biaya antar ke Depok Sleman?**
-A: Tidak. Antar jemput gratis untuk seluruh area Sleman, termasuk Depok.
+A: Ada. Biaya antar dan jemput ke Depok dan seluruh Sleman dikonfirmasi saat booking. Tidak ada radius gratis ongkir. Promo: gratis ongkir s/d Rp10.000 untuk review Google Maps, dan gratis ongkir 100% untuk sewa kasur di atas 10 pcs.
 
 **Q: Bisa sewa untuk 1 bulan?**
 A: Bisa! Harga bulanan lebih hemat. Chat kami untuk penawaran khusus.
@@ -76,7 +76,7 @@ A: 100%. Setiap kasur melalui 7 tahap sterilisasi sebelum dikirim.
 
 ---
 
-> **Santi Living** — divisi persewaan kasur dari Santi Mebel — melayani **sewa kasur Depok Sleman** dan seluruh Yogyakarta. Kasur bersih, harga transparan, antar jemput gratis.
+> **Santi Living** — divisi persewaan kasur dari Santi Mebel — melayani **sewa kasur Depok Sleman** serta Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo. Kasur bersih, harga transparan. Biaya antar dan jemput dikonfirmasi saat booking. Gunungkidul tidak dilayani.
 >
 > 📱 **WhatsApp: [0895-1911-9092](https://wa.me/6289519119092)**
 > 📍 **Workshop: Jl. Godean KM10, Sleman, Yogyakarta**

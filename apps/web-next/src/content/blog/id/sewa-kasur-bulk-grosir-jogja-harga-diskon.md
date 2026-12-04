@@ -1,6 +1,6 @@
 ---
 title: "Sewa Kasur Bulk di Jogja: Diskon 10-20% untuk 10+ Unit, Cocok untuk Hajatan & Asrama"
-description: "Sewa kasur bulk/grosir di Jogja — diskon 10-20% untuk 10+ unit! Cocok untuk kos, asrama, hajatan, dan event. Stok 50+ unit, antar jemput gratis. Chat WA 0895-1911-9092!"
+description: "Sewa kasur bulk/grosir di Jogja — diskon 10-20% untuk 10+ unit! Cocok untuk kos, asrama, hajatan, dan event. Stok 50+ unit. Ongkir 100% gratis untuk sewa kasur di atas 10 pcs. Chat WA 0895-1911-9092!"
 pubDate: 2026-05-22
 author: "Tim Santi Living"
 tags: ["sewa kasur bulk", "sewa kasur grosir", "sewa kasur jogja", "harga diskon", "sewa banyak unit", "hajatan jogja"]
@@ -92,14 +92,14 @@ A: 10 unit. Di bawah itu, harga standar berlaku.
 A: Bisa! Untuk order sangat besar, chat kami minimal 3 hari sebelumnya agar stok dipersiapkan.
 
 **Q: Apakah ada biaya antar untuk order bulk?**
-A: Tidak. Antar jemput gratis untuk seluruh area Sleman, Bantul, dan Kota Yogyakarta.
+A: Ongkir antar 100% gratis untuk sewa kasur di atas 10 pcs. Biaya jemput di akhir sewa tetap dikonfirmasi saat booking. Area layanan: Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo. Gunungkidul tidak dilayani.
 
 **Q: Bagaimana jika ada kasur yang rusak?**
 A: Kami ganti langsung tanpa biaya tambahan.
 
 ---
 
-> **Santi Living** — solusi **sewa kasur bulk / grosir di Jogja** untuk kos, asrama, hajatan, dan event. Stok 50+ unit, harga diskon, antar jemput gratis.
+> **Santi Living** — solusi **sewa kasur bulk / grosir di Jogja** untuk kos, asrama, hajatan, dan event. Stok 50+ unit, harga diskon. Ongkir 100% gratis untuk sewa kasur di atas 10 pcs. Biaya jemput dikonfirmasi saat booking.
 >
 > 📱 **WhatsApp: [0895-1911-9092](https://wa.me/6289519119092)**
 > 📍 **Workshop: Jl. Godean KM10, Sleman, Yogyakarta**
