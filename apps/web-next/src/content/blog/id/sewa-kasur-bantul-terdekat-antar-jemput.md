@@ -1,12 +1,12 @@
 ---
 title: "Sewa Kasur Bantul Terdekat: Harga Mulai Rp25.000"
-description: "⭐ Sewa kasur terdekat di Bantul — antar jemput tersedia. Kasur HD Foam bersih wangi, mulai Rp25.000/hari. Melayani Bantul kota, Pleret, Imogiri, dan sekitarnya. Chat WA 0895-1911-9092!"
+description: "⭐ Sewa kasur terdekat di Bantul — antar jemput tersedia. Kasur HD Foam bersih wangi, {{santi-mulai}}. Melayani Bantul kota, Pleret, Imogiri, dan sekitarnya. Chat WA 0895-1911-9092!"
 pubDate: 2026-05-22
 author: "Tim Santi Living"
 tags: ["sewa kasur bantul", "sewa kasur terdekat", "rental kasur bantul", "sewa kasur jogja", "antar jemput kasur", "bantul"]
 ---
 
-Mencari **sewa kasur terdekat di Bantul**? Santi Living melayani pengiriman kasur ke seluruh wilayah Bantul — dari Bantul kota hingga Pleret, Imogiri, Sewon, dan sekitarnya. Harga mulai Rp25.000/hari.
+Mencari **sewa kasur terdekat di Bantul**? Santi Living melayani pengiriman kasur ke seluruh wilayah Bantul — dari Bantul kota hingga Pleret, Imogiri, Sewon, dan sekitarnya. Harga {{santi-mulai}}.
 
 Bantul adalah salah satu kabupaten dengan pertumbuhan kos-kosan dan homestay terpesat di Yogyakarta. Banyak mahasiswa ISI, UIN, dan kampus swasta yang memilih kost di Bantul karena harga sewa lebih terjangkau. Kebutuhan kasur tambahan pun tinggi — baik untuk kos, acara keluarga, maupun tamu mendadak.
 
@@ -33,8 +33,8 @@ Harga standar Santi Living — **tidak ada biaya tambahan** untuk area Bantul:
 - Single: Rp25.000/hari | Double: Rp35.000/hari | Queen: Rp45.000/hari | King: Rp55.000/hari
 
 **Ekstra:**
-- Bantal/guling/sprei/selimut: Rp10.000/item/hari
-- Kipas angin: Rp29.000/hari | Air cooler: Rp35.000/hari
+- Bantal Rp7.000, guling Rp7.000, sprei Rp10.000, selimut Rp10.000 per hari
+- Kipas angin: Rp20.000/hari | Air cooler: Rp45.000/hari
 - TV 32 inch: Rp50.000/hari
 
 ## Siapa yang Sewa Kasur di Bantul?
@@ -70,12 +70,12 @@ Santi Living mengirim ke seluruh kecamatan di Bantul:
 2. **Terima estimasi** — Tim kami berikan total biaya dan jadwal antar.
 3. **Kasur diantar** — Tim Santi Living ke lokasi Anda.
 4. **Bayar saat terima** — Cash atau transfer.
-5. **Selesai? Chat kami** — Kasur dijemput kembali, gratis.
+5. **Selesai? Chat kami** — Kasur dijemput kembali. Biaya jemput dikonfirmasi saat booking.
 
 ## FAQ
 
 **Q: Apakah ada biaya antar ke Bantul?**
-A: Tidak. Antar jemput gratis untuk seluruh area Bantul.
+A: Ada. Biaya antar dan jemput ke Bantul dikonfirmasi saat booking. Tidak ada radius gratis ongkir.
 
 **Q: Bisa sewa 20+ unit untuk hajatan?**
 A: Bisa! Kami punya stok 50+ unit. Chat untuk harga grosir.
@@ -85,7 +85,7 @@ A: 2-4 jam setelah konfirmasi pesanan.
 
 ---
 
-> **Santi Living** — solusi **sewa kasur Bantul** yang praktis dan terjangkau. Kasur bersih, antar jemput gratis, harga mulai Rp25.000/hari.
+> **Santi Living** — solusi **sewa kasur Bantul** yang praktis dan terjangkau. Kasur bersih, biaya antar dan jemput dikonfirmasi saat booking, harga {{santi-mulai}}.
 >
 > 📱 **WhatsApp: [0895-1911-9092](https://wa.me/6289519119092)**
 > 📍 **Workshop: Jl. Godean KM10, Sleman, Yogyakarta**

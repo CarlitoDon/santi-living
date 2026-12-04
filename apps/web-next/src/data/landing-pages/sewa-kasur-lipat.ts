@@ -4,7 +4,7 @@ export const sewaKasurLipat: LandingPageConfig = {
   meta: {
     title: 'Sewa Kasur Lipat Jogja Mulai 30rb | Praktis 3 Bagian Bersih Steril',
     description:
-      'Sewa kasur lipat di Jogja mulai Rp30.000/hari. Busa lipat 3 tebal & praktis, bersih higienis, include sprei laundry & bantal. Antar cepat 2 jam ke Sleman, Kota Jogja & Bantul!',
+      'Sewa kasur lipat di Jogja mulai Rp30.000/hari. Busa lipat 3 tebal & praktis, bersih higienis, include sprei laundry & bantal. Antar cepat 2 jam ke Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo!',
   },
   hero: {
     title: 'Sewa Kasur Lipat Jogja Mulai 30rb',
@@ -28,7 +28,8 @@ export const sewaKasurLipat: LandingPageConfig = {
       name: 'Kasur Lipat Single 90',
       size: '90 × 200 cm (Lipat 3)',
       price: 'Rp 30.000',
-      daily: 'Per Hari (Paket lengkap Rp 40.000)',
+      priceKey: 'single-std',
+      daily: 'Per Hari • kasur lipat saja',
       note: 'Praktis disimpan pagi hari • cocok tamu kos & rumah',
       popular: false,
       image: '/images/saja-90.webp',
@@ -37,7 +38,8 @@ export const sewaKasurLipat: LandingPageConfig = {
       name: 'Paket Kasur Lipat 100',
       size: '100 × 200 cm (Lengkap)',
       price: 'Rp 40.000',
-      daily: 'Per Hari • Sprei + Bantal + Selimut',
+      priceKey: 'single-super-pkg',
+      daily: 'Per Hari • kasur + sprei + bantal',
       note: 'Pilihan favorit untuk tamu menginap & ekstra bed',
       popular: true,
       image: '/images/paket-100.webp',
@@ -46,7 +48,8 @@ export const sewaKasurLipat: LandingPageConfig = {
       name: 'Paket Kasur Lipat Double',
       size: '120 × 200 cm (Lengkap)',
       price: 'Rp 50.000',
-      daily: 'Per Hari • Sprei + Bantal + Selimut',
+      priceKey: 'double-pkg',
+      daily: 'Per Hari • kasur + sprei + bantal',
       note: 'Luas untuk 1–2 orang • mudah dilipat rapi setelah dipakai',
       popular: false,
       image: '/images/paket-120.webp',

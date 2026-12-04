@@ -21,7 +21,7 @@ describe('SEO Action Plan fixes', () => {
   describe('1. Title duplication fixes', () => {
     it('harga-sewa-kasur does not duplicate site name in title property', async () => {
       const metaId = await generateHargaSewaKasurMetadata({ params: Promise.resolve({ locale: 'id' }) });
-      expect(metaId.title).toBe('Harga Sewa Kasur Jogja Mulai 30rb/Hari');
+      expect(metaId.title).toBe('Harga Sewa Kasur Jogja — Promo Paket Mulai 35rb');
 
       const metaEn = await generateHargaSewaKasurMetadata({ params: Promise.resolve({ locale: 'en' }) });
       expect(metaEn.title).toBe('Mattress Rental Prices in Jogja — 2026');
@@ -71,7 +71,7 @@ describe('SEO Action Plan fixes', () => {
 
     it('id.json seo.home_desc matches trimmed text', () => {
       expect(idDict.seo.home_desc).toBe(
-        'Sewa kasur, kursi acara, dan karpet di Jogja. Praktis, bersih, steril, dan siap antar jemput cepat ke Sleman, Kota Jogja, Bantul via WhatsApp Santi Living.'
+        'Sewa kasur, kursi acara, dan karpet di Jogja. Praktis, bersih, steril, dan siap antar ke Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo via WhatsApp Santi Living.'
       );
     });
     it('layout fallback description matches trimmed text', async () => {
@@ -80,7 +80,7 @@ describe('SEO Action Plan fixes', () => {
         children: null,
       });
       expect(meta.description).toBe(
-        'Sewa kasur, kursi acara, dan karpet di Jogja. Praktis, bersih, steril, dan siap antar jemput cepat ke Sleman, Kota Jogja, Bantul via WhatsApp Santi Living.'
+        'Sewa kasur, kursi acara, dan karpet di Jogja. Praktis, bersih, steril, dan siap antar ke Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo via WhatsApp Santi Living.'
       );
     });
   });

@@ -1,5 +1,5 @@
 ---
-title: "Sewa Kasur untuk Rombongan Tour di Jogja: Harga Grosir, Antar Jemput Gratis"
+title: "Sewa Kasur untuk Rombongan Tour di Jogja: Harga Grosir, Ongkir Dikonfirmasi"
 description: "Sewa kasur massal untuk rombongan tour di Jogja. Harga grosir mulai Rp20.000/unit/hari. Cocok untuk study tour, outing kantor, family gathering."
 pubDate: 2026-05-18
 author: "Tim Santi Living"
@@ -43,7 +43,7 @@ Dengan menyewa kasur dalam jumlah besar, rombongan tour bisa menginap di homesta
 - ✅ Sprei bersih wangi
 - ✅ Bantal + guling
 - ✅ Selimut tebal
-- ✅ Antar & jemput gratis area Jogja
+- ✅ Antar dan jemput ke Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo. Biaya dikonfirmasi saat booking. Ongkir 100% gratis untuk sewa kasur di atas 10 pcs.
 
 ## Jenis Rombongan yang Cocok
 

@@ -17,7 +17,7 @@ Bagi warga Jogja yang membutuhkan kasur, pertanyaan klasik selalu muncul: lebih 
 - **Total biaya 2 tahun (setelah depresiasi): ~Rp 2.500.000 — Rp 6.000.000+**
 
 **Biaya Sewa di Santi Living:**
-- Mulai dari Rp 25.000/hari (kasur saja) atau Rp 35.000/hari (paket lengkap dengan sprei & bantal)
+- Mulai dari Rp 30.000/hari (kasur saja) atau Rp 35.000/hari (paket lengkap dengan sprei & bantal)
 - Biaya perawatan: SUDAH TERMASUK dalam harga sewa
 - Tidak perlu pusing urusan jual kembali
 - **Total biaya 3 bulan: ~Rp 2.250.000 (paket lengkap, jauh lebih hemat untuk jangka pendek)**

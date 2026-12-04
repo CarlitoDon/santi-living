@@ -5,10 +5,12 @@ import { signWebhookPayload } from '@notionhq/client';
 const mocks = vi.hoisted(() => ({
   getNotionSlugsForPage: vi.fn(),
   revalidateTag: vi.fn(),
+  revalidatePath: vi.fn(),
 }));
 
 vi.mock('next/cache', () => ({
   revalidateTag: mocks.revalidateTag,
+  revalidatePath: mocks.revalidatePath,
 }));
 
 vi.mock('@/lib/notion', () => ({
@@ -38,12 +40,14 @@ describe('POST /api/notion/revalidate', () => {
     delete process.env.NOTION_WEBHOOK_VERIFICATION_TOKEN;
     mocks.getNotionSlugsForPage.mockReset();
     mocks.revalidateTag.mockReset();
+    mocks.revalidatePath.mockReset();
   });
 
   it('rejects a request without the private subscription secret', async () => {
     const response = await POST(request({ type: 'page.content_updated' }, 'wrong'));
     expect(response.status).toBe(401);
     expect(mocks.revalidateTag).not.toHaveBeenCalled();
+    expect(mocks.revalidatePath).not.toHaveBeenCalled();
   });
 
   it('captures the one-time Notion verification token in private runtime logs', async () => {
@@ -55,6 +59,7 @@ describe('POST /api/notion/revalidate', () => {
       '[notion-webhook] verification_token=%s',
       'secret_notion_token',
     );
+    expect(mocks.revalidatePath).not.toHaveBeenCalled();
     log.mockRestore();
   });
 
@@ -67,6 +72,7 @@ describe('POST /api/notion/revalidate', () => {
 
     expect(response.status).toBe(401);
     expect(mocks.revalidateTag).not.toHaveBeenCalled();
+    expect(mocks.revalidatePath).not.toHaveBeenCalled();
   });
 
   it('accepts a correctly signed event', async () => {
@@ -95,12 +101,13 @@ describe('POST /api/notion/revalidate', () => {
     expect(response.status).toBe(200);
     expect(mocks.revalidateTag).toHaveBeenCalledWith(
       'notion-blog-posts-v3',
-      'max',
+      { expire: 0 },
     );
     expect(mocks.revalidateTag).toHaveBeenCalledWith(
       'notion-blog-post-v3:tips-sewa-kasur',
-      'max',
+      { expire: 0 },
     );
+    expect(mocks.revalidatePath).toHaveBeenCalledWith('/sitemap.xml');
   });
 
   it.each(['page.moved', 'page.deleted'])('invalidates old and current slugs for %s', async (type) => {
@@ -113,12 +120,13 @@ describe('POST /api/notion/revalidate', () => {
     expect(response.status).toBe(200);
     expect(mocks.revalidateTag).toHaveBeenCalledWith(
       'notion-blog-post-v3:slug-lama',
-      'max',
+      { expire: 0 },
     );
     expect(mocks.revalidateTag).toHaveBeenCalledWith(
       'notion-blog-post-v3:slug-baru',
-      'max',
+      { expire: 0 },
     );
+    expect(mocks.revalidatePath).toHaveBeenCalledWith('/sitemap.xml');
   });
 
   it('expires all article details when a deleted page has no recoverable slug', async () => {
@@ -131,7 +139,8 @@ describe('POST /api/notion/revalidate', () => {
     expect(response.status).toBe(200);
     expect(mocks.revalidateTag).toHaveBeenCalledWith(
       'notion-blog-post-details-v3',
-      'max',
+      { expire: 0 },
     );
+    expect(mocks.revalidatePath).toHaveBeenCalledWith('/sitemap.xml');
   });
 });

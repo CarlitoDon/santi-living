@@ -1,6 +1,6 @@
 ---
 title: "Sewa Kasur Mlati Sleman: Sepanjang Jl. Magelang, Stok Ready"
-description: "Sewa kasur terdekat di Mlati Sleman — sepanjang Jl. Magelang! Stok 50+ unit ready. Kasur bersih HD Foam mulai Rp25.000/hari. Ongkir dikonfirmasi saat booking. Chat WA 0895-1911-9092!"
+description: "Sewa kasur terdekat di Mlati Sleman — sepanjang Jl. Magelang! Stok 50+ unit ready. Kasur bersih HD Foam {{santi-mulai}}. Ongkir dikonfirmasi saat booking. Chat WA 0895-1911-9092!"
 pubDate: 2026-05-22
 author: "Tim Santi Living"
 tags: ["sewa kasur mlati", "sewa kasur sleman", "jl magelang", "sewa kasur terdekat", "sewa kasur jogja", "mlati"]
@@ -57,7 +57,7 @@ Kasur saja mulai **Rp25.000/hari**.
 ## FAQ
 
 **Q: Apakah ada biaya antar ke Mlati?**
-A: Tidak. Antar jemput gratis untuk seluruh Sleman.
+A: Ada. Biaya antar dan jemput ke Mlati dan seluruh Sleman dikonfirmasi saat booking. Tidak ada radius gratis ongkir.
 
 **Q: Bisa sewa untuk 1 bulan?**
 A: Bisa! Harga bulanan lebih hemat. Chat untuk penawaran.
@@ -67,7 +67,7 @@ A: 100%. Setiap kasur melalui 7 tahap sterilisasi sebelum dikirim.
 
 ---
 
-> **Santi Living** — **sewa kasur Mlati Sleman** dan seluruh Yogyakarta. Kasur bersih, antar cepat, harga mulai Rp25.000/hari.
+> **Santi Living** — **sewa kasur Mlati Sleman**, Kota Yogyakarta, Bantul, dan Kulon Progo. Kasur bersih, antar cepat, harga {{santi-mulai}}. Gunungkidul tidak dilayani.
 >
 > 📱 **WhatsApp: [0895-1911-9092](https://wa.me/6289519119092)**
 > 📍 **Workshop: Jl. Godean KM10, Sleman**

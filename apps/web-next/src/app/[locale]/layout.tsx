@@ -17,6 +17,9 @@ import { shouldLoadTracking } from '@/lib/tracking-environment';
 import { AlertModal } from '@/components/ui/AlertModal';
 import { MotionController } from '@/components/ui/MotionController';
 import { Providers } from './providers';
+import { resolvePricingSeason } from '@/lib/pricing-schedule';
+
+export const revalidate = 3600;
 import { getDictionary } from '@/locales/dictionary';
 import type { Locale } from '@/locales/dictionary';
 import { localizedSiteUrl, primarySiteUrl } from '@/lib/site-url';
@@ -67,7 +70,7 @@ export async function generateMetadata({ params }: LayoutProps): Promise<Metadat
     },
     description:
       dict.seo?.home_desc ??
-      'Sewa kasur, kursi acara, dan karpet di Jogja. Praktis, bersih, steril, dan siap antar jemput cepat ke Sleman, Kota Jogja, Bantul via WhatsApp Santi Living.',
+      'Sewa kasur, kursi acara, dan karpet di Jogja. Praktis, bersih, steril, dan siap antar ke Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo via WhatsApp Santi Living.',
     keywords: [
       'sewa kasur jogja',
       'rental kasur yogyakarta',
@@ -184,7 +187,7 @@ export default async function RootLayout({
         />
       </head>
       <body style={{ display: 'flex', flexDirection: 'column', minHeight: '100vh' }}>
-        <Providers locale={locale as Locale} dictionary={dict}>
+        <Providers locale={locale as Locale} dictionary={dict} season={resolvePricingSeason(new Date())}>
           <MotionController />
           <AttributionCapture />
           <ConditionalLayout header={<Header />} footer={<Footer />}>

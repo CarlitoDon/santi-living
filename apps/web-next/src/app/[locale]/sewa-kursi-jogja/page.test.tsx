@@ -16,6 +16,7 @@ type ServiceSchema = {
   '@type': string;
   '@id': string;
   url: string;
+  priceRange: string;
   areaServed: Array<{ name: string }>;
   provider: { address: { streetAddress: string } };
   hasOfferCatalog: {
@@ -46,9 +47,9 @@ describe('Sewa Kursi Jogja Page', () => {
     const metadata = await generateMetadata({ params: Promise.resolve({ locale: 'id' }) });
     const pageUrl = `${PRIMARY_SITE_URL}/id${PAGE_PATH}`;
 
-    expect(metadata.title).toBe('Sewa Kursi Jogja Mulai Rp3.000 | Siap Antar H-1 Sleman, Jogja & Bantul');
+    expect(metadata.title).toBe('Sewa Kursi Jogja Mulai Rp3.900 | Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo');
     expect(metadata.description).toBe(
-      'Sewa kursi Jogja mulai Rp3.000/unit untuk hajatan, seminar & pengajian. Siap antar H-1 Sleman, Kota Jogja & Bantul. Pesan cepat WhatsApp 0895-1911-9092!',
+      'Sewa kursi Jogja mulai Rp3.900/unit untuk hajatan, seminar & pengajian. Siap antar ke Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo. Pesan cepat WhatsApp 0895-1911-9092!',
     );
     expect(metadata.alternates?.canonical).toBe(pageUrl);
     expect(metadata.alternates?.languages).toEqual({
@@ -85,8 +86,8 @@ describe('Sewa Kursi Jogja Page', () => {
     expect(service.url).toBe(`${PRIMARY_SITE_URL}/id${PAGE_PATH}`);
     expect(service.provider.address.streetAddress).toBe('Jl. Godean KM 10');
     expect(service.areaServed.map((area) => area.name)).toEqual([
+      'Kota Yogyakarta',
       'Sleman',
-      'Kota Jogja',
       'Bantul',
       'Kulon Progo',
     ]);
@@ -98,7 +99,8 @@ describe('Sewa Kursi Jogja Page', () => {
       'Kursi Lipat Seminar',
       'Kursi Hotel VIP',
     ]);
-    expect(offers.map((offer) => offer.price)).toEqual([3000, 5000, 7000]);
+    expect(offers.map((offer) => offer.price)).toEqual([3900, 5000, 6000]);
+    expect(service.priceRange).toBe('Rp3.900 - Rp6.000');
     expect(offers.every((offer) => offer.priceSpecification.unitText === 'per unit per hari')).toBe(true);
 
     expect(faq['@type']).toBe('FAQPage');
@@ -125,18 +127,22 @@ describe('Sewa Kursi Jogja Page', () => {
     expect(screen.getAllByText('Kursi Hotel VIP').length).toBeGreaterThan(0);
     expect(screen.getByText('Kursi Plastik Hajatan')).toBeTruthy();
     expect(screen.getByText('Siap Antar Jemput')).toBeTruthy();
-    expect(screen.getByText('Rp 3.000 / unit / hari')).toBeTruthy();
+    expect(screen.getByText('Rp 3.900 / unit / hari')).toBeTruthy();
     expect(screen.getByText('Rp 5.000 / unit / hari')).toBeTruthy();
-    expect(screen.getByText('Rp 7.000 / unit / hari')).toBeTruthy();
+    expect(screen.getByText('Rp 6.000 / unit / hari')).toBeTruthy();
+    expect(screen.getAllByText('Rp4.500').length).toBeGreaterThan(0);
+    expect(screen.getAllByText('Rp9.000').length).toBeGreaterThan(0);
+    expect(screen.getAllByText('Rp8.000').length).toBeGreaterThan(0);
+    expect(screen.getByText('Harga promo berlaku s/d 17 Des 2026')).toBeTruthy();
     expect(screen.getByText('Meja Acara / Prasmanan')).toBeTruthy();
     expect(screen.getByText('Karpet Permadani')).toBeTruthy();
 
-    expect(screen.getAllByText('Rp3.000/unit/hari').length).toBeGreaterThan(0);
+    expect(screen.getAllByText('Rp3.900/unit/hari').length).toBeGreaterThan(0);
     expect(screen.getAllByText('Rp5.000/unit/hari').length).toBeGreaterThan(0);
-    expect(screen.getAllByText('Rp7.000/unit/hari').length).toBeGreaterThan(0);
+    expect(screen.getAllByText('Rp6.000/unit/hari').length).toBeGreaterThan(0);
 
     expect(screen.getByText(/✓ Sleman/i)).toBeTruthy();
-    expect(screen.getByText(/✓ Kota Jogja/i)).toBeTruthy();
+    expect(screen.getByText(/✓ Kota Yogyakarta/i)).toBeTruthy();
     expect(screen.getByText(/✓ Bantul/i)).toBeTruthy();
     expect(screen.getAllByText(/jl\. godean km 10/i).length).toBeGreaterThan(0);
     expect(screen.getAllByText(/tidak melayani pengiriman ke gunungkidul maupun solo/i).length).toBeGreaterThan(0);
@@ -154,9 +160,12 @@ describe('Sewa Kursi Jogja Page', () => {
       expect(rendered).not.toMatch(/chitose|futura|napolly|tiffany/i);
       expect(rendered).not.toMatch(/km\s*4\b/i);
       expect(rendered).toContain('Jl. Godean KM 10');
-      expect(rendered).toContain(locale === 'en' ? 'Rp3,000/unit/day' : 'Rp3.000/unit/hari');
+      expect(rendered).toContain(locale === 'en' ? 'Rp3,900/unit/day' : 'Rp3.900/unit/hari');
+      expect(rendered).toContain(locale === 'en' ? 'Rp4,500' : 'Rp4.500');
       expect(rendered).toContain(locale === 'en' ? 'Rp5,000/unit/day' : 'Rp5.000/unit/hari');
-      expect(rendered).toContain(locale === 'en' ? 'Rp7,000/unit/day' : 'Rp7.000/unit/hari');
+      expect(rendered).toContain(locale === 'en' ? 'Rp6,000/unit/day' : 'Rp6.000/unit/hari');
+      expect(rendered).toContain(locale === 'en' ? 'Rp9,000' : 'Rp9.000');
+      expect(rendered).toContain(locale === 'en' ? 'Rp8,000' : 'Rp8.000');
     }
   });
 });

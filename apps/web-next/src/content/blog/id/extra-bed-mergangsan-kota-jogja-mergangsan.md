@@ -18,7 +18,7 @@ Banyak orang menghadapi situasi yang sama: butuh extra bed di Mergangsan untuk k
 
 | Aspek | Sewa | Beli Baru |
 |-------|------|-----------|
-| Biaya awal | Mulai Rp25.000/hari | Rp200.000 - Rp500.000 |
+| Biaya awal | {{santi-mulai}} | Rp200.000 - Rp500.000 |
 | Perawatan | Gratis (kami urus) | Anda sendiri |
 | Penyimpanan | Tidak perlu | Butuh ruang |
 | Fleksibilitas | Bisa ganti ukuran | Terikat |
@@ -27,13 +27,7 @@ Untuk keluarga dan penghuni kos, sewa jelas lebih hemat dan praktis.
 
 ## Harga Sewa Extra Bed, bantal, guling, selimut di Jogja 2026
 
-| Extra Bed, bantal, guling, selimut | Harga per Hari | Harga per Minggu | Harga per Bulan |
-|----------|---------------|------------------|-----------------|
-| Single | Rp25.000 | Rp150.000 | Rp500.000 |
-| Double | Rp35.000 | Rp210.000 | Rp700.000 |
-| Queen | Rp50.000 | Rp300.000 | Rp1.000.000 |
-| King | Rp60.000 | Rp360.000 | Rp1.200.000 |
-| Paket Lengkap | Rp40.000 | Rp240.000 | Rp800.000 |
+{{santi-price-list}}
 
 *Harga update 2026-06-28. Untuk info terbaru hubungi WhatsApp.*
 
@@ -43,7 +37,7 @@ Untuk keluarga dan penghuni kos, sewa jelas lebih hemat dan praktis.
 
 1. **Layanan antar jemput** area Sleman, Bantul, Kota Jogja, dan Kulonprogo
 2. **Kasur bersih** — spring bed, lipat, dastina berkualitas
-3. **Harga terjangkau** mulai Rp25.000/hari
+3. **Harga terjangkau** {{santi-mulai}}
 4. **Antar hari ini** — pesan sebelum jam 15:00
 5. **51+ review bintang 5** — bukti nyata kepuasan
 

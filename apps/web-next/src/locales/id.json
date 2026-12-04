@@ -32,7 +32,7 @@
     "badge": "🏆 #1 Rental Kasur di Yogyakarta",
     "title_part1": "Sewa Kasur Jogja",
     "title_part2": "Terbaik & Terpercaya",
-    "price_tag": "Mulai Rp25.000/hari",
+    "price_tag": "Promo paket mulai Rp35.000/hari",
     "feature_sameday": "✅ Antar hari ini",
     "feature_free_pickup": "✅ Jemput sesuai booking",
     "feature_clean": "✅ Kasur bersih & wangi",
@@ -118,11 +118,15 @@
     "items": [
       {
         "q": "Berapa harga sewa kasur di Jogja?",
-        "a": "Mulai dari Rp25.000/hari untuk kasur busa single. Paket lengkap (kasur + sprei + bantal) mulai Rp35.000/hari."
+        "a": "Kasur busa single saja Rp30.000/hari. Paket lengkap (kasur + sprei + bantal) promo mulai Rp35.000/hari (normal Rp40.000). Harga promo berlaku s/d 17 Des 2026. High Season Nataru 18 Des–5 Jan memakai harga normal."
+      },
+      {
+        "q": "Berapa harga sewa kursi plastik?",
+        "a": "Kursi plastik promo Rp3.900/unit/hari (normal Rp4.500) s/d 17 Des 2026. High Season Nataru 18 Des–5 Jan memakai Rp4.500. Kursi lipat merah promo Rp5.000 (normal Rp8.000), kursi hotel promo Rp6.000 (normal Rp9.000)."
       },
       {
         "q": "Apakah bisa antar hari ini?",
-        "a": "Ya! Pesan sebelum jam 15:00 WIB dan kasur bisa sampai di hari yang sama untuk area Jogja, Sleman, dan Bantul."
+        "a": "Ya! Pesan sebelum jam 15:00 WIB dan kasur bisa sampai di hari yang sama untuk Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo."
       },
       {
         "q": "Bagaimana cara memesan?",
@@ -134,7 +138,7 @@
       },
       {
         "q": "Apa saja area jangkauan pengiriman?",
-        "a": "Area layanan aktif kami: Sleman, Bantul, Kota Jogja, dan Kulonprogo. Biaya ongkir dikonfirmasi saat booking."
+        "a": "Area layanan aktif kami: Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo. Gunungkidul tidak dilayani. Ongkir dikonfirmasi saat booking via WhatsApp. Gratis ongkir hingga Rp10.000 untuk review Google Maps, dan gratis ongkir 100% untuk sewa kasur di atas 10 pcs. Jemput tidak gratis."
       },
       {
         "q": "Berapa lama minimal sewa?",
@@ -154,7 +158,7 @@
     "workshop_name": "Workshop Santi Living",
     "maps_link": "📍 Lihat di Google Maps",
     "service_areas_label": "Area Layanan (Delivery)",
-    "service_areas": ["Kota Yogyakarta", "Sleman", "Bantul", "Kulonprogo"]
+    "service_areas": ["Kota Yogyakarta", "Sleman", "Bantul", "Kulon Progo"]
   },
   "cta_final": {
     "title": "Siap Sewa Kasur Hari Ini?",
@@ -209,17 +213,18 @@
     "diskon_title": "🎉 Diskon Sewa Banyak",
     "diskon_desc": "Semakin banyak kasur yang disewa, semakin hemat!",
     "ongkir_title": "🚚 Biaya Pengiriman",
-    "ongkir_desc": "Antar jemput ke lokasi kamu di area Jogja",
+    "ongkir_desc": "Ongkir dikonfirmasi saat booking via WhatsApp. Gratis ongkir hingga Rp10.000 untuk review Google Maps, dan gratis ongkir 100% untuk sewa kasur di atas 10 pcs. Jemput tidak gratis.",
     "table_distance": "Jarak dari Toko",
     "table_fee": "Biaya Ongkir",
     "location_label": "📍 Lokasi toko:",
     "faq_title": "❓ Pertanyaan Umum Tentang Harga",
     "faq_items": [
-      {"q": "Berapa harga sewa kasur di Jogja?", "a": "Harga sewa kasur di Santi Living mulai dari Rp25.000/hari untuk kasur busa saja (ukuran Single Standard 90x200). Untuk paket lengkap (kasur + sprei + bantal) mulai dari Rp35.000/hari."},
+      {"q": "Berapa harga sewa kasur di Jogja?", "a": "Kasur busa saja Single Standard 90x200 Rp30.000/hari. Paket lengkap (kasur + sprei + bantal) promo: Single 90 Rp35.000, Single 100 Rp40.000, Double 120 Rp45.000, Queen 160 Rp55.000, King 180 Rp65.000 per hari (harga normal Rp40.000/Rp45.000/Rp50.000/Rp60.000/Rp70.000). Harga promo berlaku s/d 17 Des 2026. High Season Nataru 18 Des–5 Jan memakai harga normal."},
+      {"q": "Berapa harga sewa kursi plastik?", "a": "Kursi plastik promo Rp3.900/unit/hari (normal Rp4.500) sampai 17 Des 2026. Mulai 18 Des 2026 sampai 5 Jan 2027 harganya Rp4.500."},
       {"q": "Apakah ada diskon untuk sewa banyak?", "a": "Ya! Sewa 3-5 unit dapat diskon 10%, dan sewa 6 unit ke atas dapat diskon 15%. Cocok untuk acara, kos-kosan, atau penginapan."},
-      {"q": "Apakah ada promo ongkir?", "a": "Ya! Promo gratis ongkir s/d Rp10rb untuk yang tinggalkan review Google Maps, dan gratis ongkir 100% untuk sewa kasur 10+ pcs. Biaya ongkir lainnya dikonfirmasi saat booking."},
+      {"q": "Apakah ada promo ongkir?", "a": "Ongkir dikonfirmasi saat booking via WhatsApp. Gratis ongkir hingga Rp10.000 untuk review Google Maps, dan gratis ongkir 100% untuk sewa kasur di atas 10 pcs. Jemput tidak gratis."},
       {"q": "Minimal sewa berapa hari?", "a": "Minimal sewa 1 hari. Bisa sewa harian, cocok untuk tamu dadakan atau acara singkat."},
-      {"q": "Apakah harga sudah termasuk antar jemput?", "a": "Harga kasur belum termasuk ongkir. Biaya ongkir dikonfirmasi saat booking tergantung lokasi dan jumlah pesanan."}
+      {"q": "Apakah harga sudah termasuk antar jemput?", "a": "Harga kasur belum termasuk ongkir. Biaya antar dan biaya jemput di akhir sewa dikonfirmasi saat booking. Jemput di akhir sewa tidak gratis."}
     ],
     "cta_title": "Mau sewa kasur sekarang?",
     "cta_desc": "Hubungi kami via WhatsApp untuk order atau tanya-tanya",
@@ -232,7 +237,7 @@
     "table_capacity": "Kapasitas",
     "table_price_day": "Harga/Hari",
     "per_day": "/hari",
-    "free": "🎉 GRATIS",
+    "free": "Dikonfirmasi via WhatsApp",
     "per_km": "/km",
     "save": "Hemat"
   },
@@ -274,7 +279,7 @@
   },
   "seo": {
     "home_title": "Sewa Kasur, Kursi, dan Karpet Jogja | Santi Living",
-    "home_desc": "Sewa kasur, kursi acara, dan karpet di Jogja. Praktis, bersih, steril, dan siap antar jemput cepat ke Sleman, Kota Jogja, Bantul via WhatsApp Santi Living.",
+    "home_desc": "Sewa kasur, kursi acara, dan karpet di Jogja. Praktis, bersih, steril, dan siap antar ke Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo via WhatsApp Santi Living.",
     "site_name": "Santi Living",
     "og_title": "Sewa Kasur, Kursi, dan Karpet Jogja | Santi Living",
     "og_desc": "Konsultasikan sewa kasur, kursi acara, dan karpet di Jogja. Kirim tanggal, jumlah atau ukuran, dan lokasi untuk cek ketersediaan via WhatsApp."

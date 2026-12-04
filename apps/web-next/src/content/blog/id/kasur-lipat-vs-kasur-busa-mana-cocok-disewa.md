@@ -36,7 +36,7 @@ tags: ["kasur lipat", "kasur busa", "perbandingan", "sewa kasur", "jogja", "pand
 ## Rekomendasi dari Santi Living
 
 Untuk **kebutuhan sementara** → Pilih kasur lipat (mulai Rp20.000/hari)
-Untuk **kebutuhan harian** → Pilih kasur busa (mulai Rp25.000/hari)
+Untuk **kebutuhan harian** → Pilih kasur busa ({{santi-mulai}})
 
 ## Spesifikasi Kasur Santi Living
 

@@ -2,8 +2,10 @@
 
 import Image from 'next/image';
 import Link from 'next/link';
-import { products } from '@/data/products';
 import { config } from '@/data/config';
+import { SeasonNote } from '@/components/pricing/PriceAmount';
+import { usePricedCatalog, usePricingSeason } from '@/contexts/pricing-season';
+import { pricingNote } from '@/lib/pricing-schedule';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { PriceTable } from '@/components/pricing/PriceTable';
 import { PageHero } from '@/components/layout/PageHero';
@@ -16,6 +18,8 @@ import { localeHref } from '@/utils/localeHref';
 import { ArrowRightIcon, CheckIcon, WhatsAppIcon } from '@/components/landing/LandingIcons';
 
 export function HargaSewaKasurContent() {
+  const products = usePricedCatalog();
+  const season = usePricingSeason();
   const t = useT();
   const dict = useDictionary();
   const { locale } = useLocale();
@@ -42,8 +46,9 @@ export function HargaSewaKasurContent() {
       products.mattressOnly.length +
       products.accessories.length,
     itemListElement: generateProductSchemaList(
-      [...products.mattressPackages, ...products.mattressOnly],
+      [...products.mattressPackages, ...products.mattressOnly, ...products.accessories],
       1,
+      season,
     ),
   };
 
@@ -63,6 +68,10 @@ export function HargaSewaKasurContent() {
             : 'Stok kasur busa bersih siap antar Santi Living Yogyakarta'
         }
       />
+
+      <div className="container pt-8">
+        <SeasonNote note={pricingNote(season, isEn ? 'en' : 'id')} />
+      </div>
 
       {/* Prices */}
       <PriceTable
@@ -120,7 +129,7 @@ export function HargaSewaKasurContent() {
                   <li><CheckIcon size={15} /><span>2 karpet permadani jumbo</span></li>
                   <li><CheckIcon size={15} /><span>20 kursi plastik/lipat</span></li>
                   <li><CheckIcon size={15} /><span>1 air cooler + ice pack</span></li>
-                  <li><CheckIcon size={15} /><span>Antar-jemput se-DIY</span></li>
+                  <li><CheckIcon size={15} /><span>{isEn ? 'Delivery across Yogyakarta City, Sleman, Bantul, and Kulon Progo' : 'Antar ke Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo'}</span></li>
                 </ul>
                 <div className="lp-price-figure-wrap">
                   <div className="lp-price-figure">Estimasi via WA</div>
@@ -270,49 +279,38 @@ export function HargaSewaKasurContent() {
         <div className="container">
           <div className="lp-section-head centered" data-reveal="up">
             <p className="lp-eyebrow lp-eyebrow-dark">
-              {isEn ? 'Delivery Fee Matrix' : 'Tarif Antar-Jemput'}
+              {isEn ? 'Confirmed at booking' : 'Dikonfirmasi saat booking'}
             </p>
             <h2>{hs('ongkir_title')}</h2>
             <p>{hs('ongkir_desc')}</p>
           </div>
-          <div className="mx-auto max-w-[660px] overflow-x-auto rounded-2xl border border-[#ddcbb8] bg-[#fffaf3] shadow-[0_12px_28px_rgba(38,26,20,0.06)]">
-            <table className="w-full border-collapse text-left text-sm">
-              <thead className="bg-[#261a14] text-[#fff9f0]">
-                <tr>
-                  <th className="px-5 py-3.5 font-semibold whitespace-nowrap">
-                    {hs('table_distance')}
-                  </th>
-                  <th className="px-5 py-3.5 font-semibold whitespace-nowrap">
-                    {hs('table_fee')}
-                  </th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-[#eaded0]">
-                {config.deliveryZones.map((zone, i) => (
-                  <tr key={i} className="transition-colors hover:bg-[#f7f0e6]/70">
-                    <td className="px-5 py-3.5 font-medium text-[#473227]">
-                      ≤ {zone.maxDistance} km
-                    </td>
-                    <td className="lp-serif px-5 py-3.5 font-bold tabular-nums whitespace-nowrap text-[#315a49]">
-                      {zone.price === 0 ? pr('free') : formatPrice(zone.price)}
-                    </td>
-                  </tr>
-                ))}
-                <tr className="transition-colors hover:bg-[#f7f0e6]/70">
-                  <td className="px-5 py-3.5 font-medium text-[#473227]">
-                    &gt; {config.deliveryZones[config.deliveryZones.length - 1].maxDistance} km
-                  </td>
-                  <td className="lp-serif px-5 py-3.5 font-bold tabular-nums whitespace-nowrap text-[#315a72]">
-                    {formatPrice(config.deliveryPricePerKm)}
-                    {pr('per_km')}
-                  </td>
-                </tr>
-              </tbody>
-            </table>
+          <div className="mx-auto max-w-[660px] rounded-2xl border border-[#ddcbb8] bg-[#fffaf3] p-6 text-left text-sm leading-relaxed text-[#473227] shadow-[0_12px_28px_rgba(38,26,20,0.06)]">
+            <ul className="space-y-3">
+              <li>
+                {isEn
+                  ? 'Delivery fees are confirmed at booking via WhatsApp. Free delivery up to Rp10,000 for a Google Maps review, and 100% free delivery for mattress rentals above 10 pieces. Pickup is not free.'
+                  : 'Ongkir dikonfirmasi saat booking via WhatsApp. Gratis ongkir hingga Rp10.000 untuk review Google Maps, dan gratis ongkir 100% untuk sewa kasur di atas 10 pcs. Jemput tidak gratis.'}
+              </li>
+              <li>
+                {isEn
+                  ? 'Delivery and end-of-rental pickup fees are confirmed on WhatsApp when you book. Pickup at the end of the rental is not free.'
+                  : 'Biaya antar dan biaya jemput di akhir sewa dikonfirmasi saat booking via WhatsApp. Jemput di akhir sewa tidak gratis.'}
+              </li>
+              <li>
+                {isEn
+                  ? 'Promos: free delivery up to Rp10,000 for a Google Maps review, and 100% free delivery for mattress rentals above 10 pieces.'
+                  : 'Promo: gratis ongkir s/d Rp10.000 untuk review Google Maps, dan gratis ongkir 100% untuk sewa kasur di atas 10 pcs.'}
+              </li>
+              <li>
+                {isEn
+                  ? 'Service area: Yogyakarta City, Sleman, Bantul, and Kulon Progo. Gunungkidul is not served.'
+                  : 'Area layanan: Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo. Gunungkidul tidak dilayani.'}
+              </li>
+            </ul>
+            <p className="mt-4 text-[#6e5848]">
+              {hs('location_label')} {config.storeLocation.name} (Jl. Godean KM 10)
+            </p>
           </div>
-          <p className="mt-4 text-center text-sm text-[#6e5848]">
-            {hs('location_label')} {config.storeLocation.name} (Jl. Godean KM 10)
-          </p>
         </div>
       </section>
 

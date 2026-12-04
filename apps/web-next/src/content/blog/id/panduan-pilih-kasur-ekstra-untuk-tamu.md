@@ -24,7 +24,7 @@ Kasur cadangan yang disimpan lama di gudang seringkali berdebu, lembab, atau ber
 ## 4. Keuntungan Menyewa vs Membeli
 Membeli kasur baru untuk penggunaan 2-3 hari dalam setahun adalah pemborosan.
 - **Beli:** Butuh biaya Rp1.500.000+, butuh ruang penyimpanan permanen, kasur bisa rusak/jamuran jika jarang dipakai.
-- **Sewa:** Biaya mulai Rp25.000/hari, tidak perlu simpan (langsung dijemput setelah tamu pulang), biaya sudah termasuk perawatan.
+- **Sewa:** Biaya {{santi-mulai}}, tidak perlu simpan (langsung dijemput setelah tamu pulang), biaya sudah termasuk perawatan.
 
 ## 5. Lengkapi dengan Paket Bedding
 Tidur yang nyaman bukan hanya soal kasur, tapi juga bantal dan sprei yang lembut. Carilah penyedia layanan yang menawarkan paket lengkap. Di **Santi Living**, setiap sewa kasur sudah mendapatkan bantal dan sprei premium. Anda tidak perlu lagi membongkar lemari mencari bantal tambahan yang mungkin sudah kempes.

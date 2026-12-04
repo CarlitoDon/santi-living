@@ -1,6 +1,6 @@
 ---
 title: "Sewa Kasur untuk Wisuda Kampus di Jogja: Hemat untuk Keluarga Mahasiswa"
-description: "Sewa kasur untuk wisuda UGM, UNY, UIN di Jogja. Keluarga mahasiswa butuh tempat menginap? Santi Living solusinya — mulai Rp35.000/hari, antar jemput gratis."
+description: "Sewa kasur untuk wisuda UGM, UNY, UIN di Jogja. Keluarga mahasiswa butuh tempat menginap? Santi Living solusinya — mulai Rp35.000/hari, biaya antar dan jemput dikonfirmasi saat booking."
 pubDate: 2026-05-18
 author: "Tim Santi Living"
 tags: ["wisuda", "kampus", "UGM", "UNY", "sewa kasur", "jogja", "keluarga"]

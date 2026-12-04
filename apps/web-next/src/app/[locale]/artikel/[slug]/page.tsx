@@ -9,9 +9,10 @@ import { getTranslatedAuthor } from '@/utils/author';
 import { cache } from 'react';
 import { localizedSiteUrl } from '@/lib/site-url';
 import { config } from '@/data/config';
+import { rewriteSeasonalCopy } from '@/lib/seasonal-copy';
 
 export const dynamicParams = true;
-export const revalidate = false;
+export const revalidate = 3600;
 const BUILD_PRERENDERED_LOCAL_POSTS_PER_LOCALE = 40;
 const BUILD_PRERENDERED_NOTION_POSTS_PER_LOCALE = 40;
 
@@ -35,24 +36,24 @@ function normalizePost(post: NotionPost | MarkdownPost | null | undefined): Arti
   if ('frontmatter' in post) {
     return {
       slug: post.slug,
-      title: post.frontmatter.title,
-      description: post.frontmatter.description,
+      title: rewriteSeasonalCopy(post.frontmatter.title),
+      description: rewriteSeasonalCopy(post.frontmatter.description),
       date: post.frontmatter.pubDate,
       author: post.frontmatter.author || 'Santi Living',
       image: post.frontmatter.image || 'https://santiliving.com/logo.png',
       tags: post.frontmatter.tags || [],
-      content: post.content || '',
+      content: rewriteSeasonalCopy(post.content || ''),
     };
   }
   return {
     slug: post.slug,
-    title: post.title,
-    description: post.description,
+    title: rewriteSeasonalCopy(post.title),
+    description: rewriteSeasonalCopy(post.description),
     date: post.date ? new Date(post.date) : undefined,
     author: 'Santi Living',
     image: post.image || post.featuredImage || 'https://santiliving.com/logo.png',
     tags: post.category ? [post.category] : [],
-    content: post.content || '',
+    content: rewriteSeasonalCopy(post.content || ''),
   };
 }
 
@@ -358,7 +359,7 @@ export default async function ArtikelSlugPage({ params }: PageProps) {
             >
               {locale === 'en'
                 ? 'Get clean, comfortable mattresses delivered to your door in Yogyakarta. Calculate your cost or chat directly with our team.'
-                : 'Santi Living menyediakan kasur bersih, wangi, dan steril siap antar jemput di Sleman, Kota Jogja, dan Bantul.'}
+                : 'Santi Living menyediakan kasur bersih, wangi, dan steril siap antar ke Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo.'}
             </p>
             <div
               style={{

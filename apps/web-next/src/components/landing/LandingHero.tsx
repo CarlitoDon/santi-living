@@ -78,8 +78,8 @@ export function LandingHero({
     features && features.length > 0
       ? features.map((f) => f.text)
       : isEn
-        ? ['5.0 ★ 100+ Google Maps reviews', 'Same-day delivery across Jogja', 'Workshop Jl. Godean KM 10']
-        : ['5.0 ★ 100+ Ulasan Google Maps', 'Siap antar cepat se-DIY', 'Workshop Jl. Godean KM 10'];
+        ? ['5.0 ★ 100+ Google Maps reviews', 'Delivery in Yogyakarta City, Sleman, Bantul, and Kulon Progo', 'Workshop Jl. Godean KM 10']
+        : ['5.0 ★ 100+ Ulasan Google Maps', 'Antar ke Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo', 'Workshop Jl. Godean KM 10'];
 
   return (
     <section className="lp-hero" aria-labelledby="lp-hero-title">
@@ -192,8 +192,8 @@ export function LandingHero({
                 {highlightNote ||
                   badge ||
                   (isEn
-                    ? 'Clean, hygienic units ready for same-day delivery across Sleman, Jogja City & Bantul.'
-                    : 'Unit bersih, terawat, dan siap antar jemput terjadwal ke Sleman, Kota Jogja, Bantul & Kulon Progo.')}
+                    ? 'Clean, well-kept units ready for scheduled delivery in Yogyakarta City, Sleman, Bantul, and Kulon Progo.'
+                    : 'Unit bersih, terawat, dan siap antar terjadwal ke Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo.')}
               </p>
 
               <div className="lp-hero-card-meta">

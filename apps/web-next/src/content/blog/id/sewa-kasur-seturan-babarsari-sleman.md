@@ -1,6 +1,6 @@
 ---
 title: "Sewa Kasur Seturan Babarsari Sleman Terdekat & Murah"
-description: "Sewa kasur terdekat di Seturan & Babarsari Sleman. Mulai Rp25.000/hari, kasur busa berkualitas, bersih wangi, jemput gratis (promo tersedia). Chat WA 0895-1911-9092!"
+description: "Sewa kasur terdekat di Seturan & Babarsari Sleman. {{santi-mulai}}, kasur busa berkualitas, bersih wangi. Biaya jemput dikonfirmasi saat booking. Chat WA 0895-1911-9092!"
 pubDate: 2026-05-21
 author: "Tim Santi Living"
 tags: ["sewa kasur", "seturan", "babarsari", "sleman"]
@@ -33,32 +33,28 @@ Memilih sewa kasur dibanding membeli baru memberikan keuntungan praktis yang sej
 
 Kami menjunjung tinggi transparansi harga. Di Santi Living, seluruh biaya sewa tertera jelas tanpa ada biaya tersembunyi. Pilihan layanan terbagi menjadi dua paket utama sesuai bujet Anda:
 
-### 1. Paket Lengkap (Kasur + Sprei + Bantal + Guling)
-Sangat cocok bagi Anda yang praktis dan tidak membawa sprei atau bantal sendiri. Sprei yang disediakan dijamin bersih, steril, dan wangi siap pakai.
+### 1. Paket lengkap (kasur + sprei + bantal)
 
-- **Single Standard** (90×200 cm) — Rp35.000 per hari
-- **Single Super** (100×200 cm) — Rp40.000 per hari
-- **Double** (120×200 cm) — Rp45.000 per hari
-- **Queen** (160×200 cm) — Rp55.000 per hari
-- **King** (180×200 cm) — Rp65.000 per hari
+{{santi-price-list}}
 
-### 2. Paket Kasur Saja (Tanpa Sprei & Bantal)
-Opsi hemat bagi Anda yang sudah memiliki sprei favorit atau bantal sendiri dari rumah.
+### 2. Kasur saja (tanpa sprei dan bantal)
+Opsi hemat bagi Anda yang sudah memiliki sprei atau bantal sendiri. Tarif ini sama di promo dan high season.
 
-- **Single Standard** (90×200 cm) — Rp25.000 per hari
-- **Single Super** (100×200 cm) — Rp30.000 per hari
-- **Double** (120×200 cm) — Rp35.000 per hari
-- **Queen** (160×200 cm) — Rp45.000 per hari
-- **King** (180×200 cm) — Rp55.000 per hari
+- **Single Standard** (90×200 cm) — Rp30.000 per hari
+- **Single Super** (100×200 cm) — Rp35.000 per hari
+- **Double** (120×200 cm) — Rp40.000 per hari
+- **Queen** (160×200 cm) — Rp50.000 per hari
+- **King** (180×200 cm) — Rp60.000 per hari
 
 ### 3. Layanan Sewa Elektronik & Perlengkapan Kos Tambahan
 Kami juga menyewakan perlengkapan elektronik pendukung di kamar kos agar aktivitas belajar Anda tetap nyaman:
 
-- **Kipas Angin Berdiri (Stand Fan)** — Rp29.000 per hari
-- **Air Cooler Sejuk** — Rp35.000 per hari
+- **Kipas Angin Berdiri (Stand Fan)** — Rp20.000 per hari
+- **Air Cooler** — Rp45.000 per hari
 - **TV LED 32 Inch** (lengkap dengan remote dan port HDMI) — Rp50.000 per hari
 - **Ekstra Selimut Tebal** — Rp10.000 per hari
-- **Ekstra Bantal & Guling** — Rp10.000 per hari
+- **Ekstra Bantal** — Rp7.000 per hari
+- **Ekstra Guling** — Rp7.000 per hari
 - **Ekstra Sprei Bersih** — Rp10.000 per hari
 
 Untuk Anda yang bingung menentukan ukuran, silakan baca artikel mengenai [panduan memilih ukuran kasur sewaan](/artikel/tips-memilih-ukuran-kasur-sewa-jogja).

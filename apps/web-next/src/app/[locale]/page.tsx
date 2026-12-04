@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { Suspense } from 'react';
 import { config } from '@/data/config';
+import { formatIdrAmount, formatIdrSpaced, mattressPriceRange, resolveChairPrice, resolvePricingSeason } from '@/lib/pricing-schedule';
 import { AutoLocationTrigger } from '@/components/home/AutoLocationTrigger';
 import { ServiceCatalog } from '@/components/home/ServiceCatalog';
 import { CartBar } from '@/components/home/CartBar';
@@ -103,6 +104,8 @@ function ArrowRightIcon() {
   );
 }
 
+export const revalidate = 3600;
+
 export default async function HomePage({
   params,
 }: {
@@ -111,6 +114,10 @@ export default async function HomePage({
   const { locale: localeParam } = await params;
   const locale: Locale = localeParam === 'en' ? 'en' : 'id';
   const isEnglish = locale === 'en';
+  const plasticFrom = formatIdrSpaced(
+    resolveChairPrice('plastik', resolvePricingSeason(new Date())).price,
+    isEnglish ? 'en' : 'id',
+  );
   const dict = await getDictionary(locale);
   const choices = serviceChoices(locale);
   const serviceInquiryMessage = locale === 'en' ? HOME_SERVICE_INQUIRY_EN : HOME_SERVICE_INQUIRY;
@@ -127,7 +134,10 @@ export default async function HomePage({
     description: dict.seo.home_desc,
     url: primarySiteUrl(),
     telephone: `+${config.whatsappNumber}`,
-    priceRange: 'Rp30.000 - Rp900.000',
+    priceRange: (() => {
+      const range = mattressPriceRange(resolvePricingSeason(new Date()));
+      return `${formatIdrAmount(range.min)} - ${formatIdrAmount(range.max)}`;
+    })(),
     image: 'https://santiliving.com/og-image-santiliving.jpg',
     address: {
       '@type': 'PostalAddress' as const,
@@ -310,7 +320,7 @@ export default async function HomePage({
             <p>
               {isEnglish ? 'Planning a hajatan or seminar?' : 'Ada acara hajatan atau seminar?'}{' '}
               <Link href={'/' + locale + '/sewa-kursi-jogja'} className="font-semibold text-blue-600 hover:underline">
-                {isEnglish ? 'Event Chair Rental Jogja (from Rp 3,000) →' : 'Sewa Kursi Jogja — Kursi Plastik & Lipat (mulai Rp 3.000) →'}
+                {isEnglish ? `Event Chair Rental Jogja (from ${plasticFrom}) →` : `Sewa Kursi Jogja — Kursi Plastik & Lipat (mulai ${plasticFrom}) →`}
               </Link>
             </p>
           </div>

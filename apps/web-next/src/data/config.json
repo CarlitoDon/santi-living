@@ -17,7 +17,25 @@
   ],
   "operatingHours": "08:00 - 21:00",
   "cutoffHour": 20,
-  "priceRange": "Rp 30.000 - Rp 55.000",
+  "priceRange": "Rp 30.000 - Rp 70.000",
+  "pricingSchedule": {
+    "timezone": "Asia/Jakarta",
+    "promoUntil": "2026-12-17T23:59:59+07:00",
+    "highSeasonUntil": "2027-01-05T23:59:59+07:00",
+    "notes": {
+      "promo": "Harga promo berlaku s/d 17 Des 2026",
+      "highSeason": "Harga High Season Nataru 18 Des – 5 Jan"
+    },
+    "notesEn": {
+      "promo": "Promo prices valid through 17 Dec 2026",
+      "highSeason": "Nataru high season prices 18 Dec – 5 Jan"
+    },
+    "chairs": {
+      "plastik": { "list": 4500, "promo": 3900 },
+      "lipat": { "list": 8000, "promo": 5000 },
+      "hotel": { "list": 9000, "promo": 6000 }
+    }
+  },
   "siteUrl": "https://santiliving.com",
   "socialLinks": [
     "https://www.instagram.com/santiliving/",
@@ -30,7 +48,6 @@
     "googleMapsUrl": "https://maps.app.goo.gl/DiUP3REYVqYBHtuA8"
   },
   "deliveryZones": [
-    { "maxDistance": 3, "price": 0 },
     { "maxDistance": 8, "price": 15000 },
     { "maxDistance": 15, "price": 25000 }
   ],

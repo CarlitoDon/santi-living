@@ -32,7 +32,7 @@ Kenapa HD Foam dan bukan spring bed?
 **Kasur Single (90×200 cm)**
 - Cocok untuk: 1 orang dewasa, mahasiswa, anak
 - Ketebalan: 15 cm
-- Harga sewa: Rp25.000/hari (kasur saja) | Rp35.000/hari (paket lengkap)
+- Harga sewa: Rp30.000/hari (kasur saja) | Rp35.000/hari (paket lengkap)
 
 **Kasur Super Single (100×200 cm)**
 - Cocok untuk: 1 orang dewasa yang butuh ruang lebih

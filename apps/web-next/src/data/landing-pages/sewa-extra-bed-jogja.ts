@@ -8,8 +8,9 @@ export const sewaExtraBedJogja: LandingPageConfig = {
   hero: {
     title: 'Sewa & Rental Extra Bed Jogja Terdekat',
     subtitle: 'Solusi kasur tambahan (extra bed) steril, tebal, dan nyaman untuk tamu hotel, homestay, villa, dan acara keluarga di Yogyakarta.',
-    badge: 'Mulai Rp40.000/hari',
-    priceFrom: 'Mulai Rp40.000',
+    badge: 'Mulai Rp35.000/hari',
+    priceFrom: 'Mulai Rp35.000',
+    priceKey: 'single-std-pkg',
     priceUnit: '/ hari',
     bgImage: '/images/sewa-kasur-bantul-keluarga.webp',
     bgImageAlt: 'Sewa extra bed kasur busa tebal siap pakai untuk hotel dan homestay di Yogyakarta',
@@ -25,7 +26,7 @@ export const sewaExtraBedJogja: LandingPageConfig = {
     {
       icon: '⚡',
       title: 'Antar Cepat 2 Jam',
-      description: 'Layanan delivery kilat siap kirim ke hotel, homestay, guesthouse, maupun rumah tinggal di seluruh area Jogja.',
+      description: 'Layanan antar kilat siap kirim ke hotel, homestay, guesthouse, maupun rumah tinggal di Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo.',
     },
     {
       icon: '🧼',
@@ -43,9 +44,10 @@ export const sewaExtraBedJogja: LandingPageConfig = {
     {
       name: 'Kasur Single (Extra Bed Only)',
       size: '90 x 200 cm (Tebal 10-15 cm)',
-      price: 'Rp 40.000',
+      price: 'Rp 35.000',
+      priceKey: 'single-std-pkg',
       daily: 'Per Hari / 24 Jam',
-      note: 'Termasuk kasur busa steril + sprei terpasang',
+      note: 'Harga promo s/d 17 Des 2026. Termasuk kasur busa steril + sprei terpasang',
       popular: false,
       image: '/images/saja-90.webp',
     },
@@ -140,7 +142,8 @@ export const sewaExtraBedJogja: LandingPageConfig = {
     hero: {
       title: 'Rent & Hire Extra Bed in Jogja',
       subtitle: 'Sterile, thick, and comfortable extra bed solutions for guests at hotels, homestays, villas, and family gatherings in Yogyakarta.',
-      badge: 'From IDR 40,000/day',
+      badge: 'From Rp35,000/day',
+      priceKey: 'single-std-pkg',
     },
     benefits: [
       {
@@ -151,7 +154,7 @@ export const sewaExtraBedJogja: LandingPageConfig = {
       {
         icon: '⚡',
         title: 'Fast 2-Hour Delivery',
-        description: 'Express delivery ready to send to hotels, homestays, guesthouses, and private residences across Yogyakarta.',
+        description: 'Express delivery to hotels, homestays, guesthouses, and homes in Yogyakarta City, Sleman, Bantul, and Kulon Progo.',
       },
       {
         icon: '🧼',
@@ -169,8 +172,9 @@ export const sewaExtraBedJogja: LandingPageConfig = {
         name: 'Single Mattress (Extra Bed Only)',
         size: '90 x 200 cm (Thickness 10-15 cm)',
         price: 'Rp 40,000',
+        priceKey: 'single-std-pkg',
         daily: 'Per Day / 24 Hours',
-        note: 'Includes sterile foam mattress + fitted sheet',
+        note: 'Promo through 17 Dec 2026. Includes sterile foam mattress + fitted sheet',
         popular: false,
       },
       {
@@ -219,7 +223,7 @@ export const sewaExtraBedJogja: LandingPageConfig = {
       },
       {
         question: 'Can you deliver directly to our hotel or homestay?',
-        answer: 'Yes! Our delivery team frequently coordinates with receptionists and management at hotels, villas, and homestays across Yogyakarta, Sleman, Bantul, and surrounding areas.',
+        answer: 'Yes! Our delivery team coordinates with receptionists and management at hotels, villas, and homestays in Yogyakarta City, Sleman, Bantul, and Kulon Progo. Gunungkidul is not served.',
       },
       {
         question: 'How fast can the extra bed be delivered?',

@@ -27,13 +27,7 @@ Untuk keluarga dan pekerja di Kulonprogo, sewa jelas lebih hemat dan praktis.
 
 ## Harga Sewa karpet, permadani di Jogja 2026
 
-| karpet, permadani | Harga per Hari | Harga per Minggu | Harga per Bulan |
-|----------|---------------|------------------|-----------------|
-| Single | Rp25.000 | Rp150.000 | Rp500.000 |
-| Double | Rp35.000 | Rp210.000 | Rp700.000 |
-| Queen | Rp50.000 | Rp300.000 | Rp1.000.000 |
-| King | Rp60.000 | Rp360.000 | Rp1.200.000 |
-| Paket Lengkap | Rp40.000 | Rp240.000 | Rp800.000 |
+{{santi-price-list}}
 
 *Harga update 2026-06-29. Untuk info terbaru hubungi WhatsApp.*
 

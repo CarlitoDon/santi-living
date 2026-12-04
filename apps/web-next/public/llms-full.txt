@@ -1,6 +1,6 @@
 # Santi Living — Panduan Lengkap (llms-full.txt)
 
-> Santi Living adalah divisi sewa kasur & perlengkapan acara resmi Santi Mebel Godean di Yogyakarta. Menyewakan kasur busa berkualitas, extra bed hotel/apartemen, dan paket kasur lengkap (kasur + sprei + bantal + selimut) dengan pengantaran antar-jemput armada sendiri di Kota Yogyakarta, Sleman, Bantul, dan Kulonprogo. Pemesanan via WhatsApp 0895-1911-9092 (fast response 07.00–21.00 WIB).
+> Santi Living adalah divisi sewa kasur & perlengkapan acara resmi Santi Mebel Godean di Yogyakarta. Menyewakan kasur busa berkualitas, extra bed hotel/apartemen, dan paket kasur lengkap (kasur + sprei + bantal + selimut) dengan pengantaran armada sendiri di Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo. Pemesanan via WhatsApp 0895-1911-9092 (fast response 07.00–21.00 WIB).
 
 Dokumen ini adalah versi lengkap (llms-full.txt) yang memuat seluruh informasi penting situs dan indeks lengkap halaman & artikel. Versi ringkas ada di https://santiliving.com/llms.txt. Konten tersedia dalam Bahasa Indonesia (`/id/`) dan English (`/en/`).
 
@@ -32,17 +32,21 @@ Pemesanan utama melalui WhatsApp: 0895-1911-9092 (email/telp: hubungi via WhatsA
 
 **Paket Lengkap (Kasur + Sprei + Bantal, per hari):**
 
-| Ukuran | Dimensi | Harga/hari |
-|---|---|---|
-| Single Std | 90 x 200 cm | Rp 40.000 |
-| Single Super | 100 x 200 cm | Rp 45.000 |
-| Double | 120 x 200 cm | Rp 50.000 |
-| Queen | 160 x 200 cm | Rp 60.000 |
-| King | 180 x 200 cm | Rp 70.000 |
+Harga promo berlaku s/d 17 Des 2026. Harga normal dipakai otomatis sebagai High Season Nataru 18 Des 2026–5 Jan 2027.
 
-**Ekstra (per hari):** Bantal Rp 10.000, Sprei Rp 10.000, Selimut Rp 10.000, Guling Rp 10.000, TV 32" Rp 50.000, Kipas angin 16" Rp 29.000, Air cooler Rp 35.000.
+| Ukuran | Dimensi | Harga promo | Harga normal / high season |
+|---|---|---|---|
+| Single Std | 90 x 200 cm | Rp 35.000 | Rp 40.000 |
+| Single Super | 100 x 200 cm | Rp 40.000 | Rp 45.000 |
+| Double | 120 x 200 cm | Rp 45.000 | Rp 50.000 |
+| Queen | 160 x 200 cm | Rp 55.000 | Rp 60.000 |
+| King | 180 x 200 cm | Rp 65.000 | Rp 70.000 |
 
-Catatan harga: harga dapat berubah tanpa pemberitahuan; konfirmasi terbaru via WhatsApp. Diskon tersedia untuk pemesanan banyak unit (kemitraan kos, event organizer, kantor) sebesar 10–15%. Minimal sewa 1 hari.
+**Kursi (per unit / hari):** plastik promo Rp 3.900 (normal Rp 4.500). Lipat merah promo Rp 5.000 (normal Rp 8.000). Hotel promo Rp 6.000 (normal Rp 9.000). High Season 18 Des 2026–5 Jan 2027 memakai harga normal.
+
+**Ekstra (per hari, sama di promo dan high season):** Bantal Rp 7.000, Guling Rp 7.000, Sprei Rp 10.000, Bed cover Rp 20.000, Selimut Rp 10.000, TV 32" Rp 50.000, Kipas angin 16" Rp 20.000, Air cooler Rp 45.000.
+
+Catatan harga: setelah 5 Jan 2027 tarif kembali ke harga normal tanpa label Nataru. Diskon tersedia untuk pemesanan banyak unit (kemitraan kos, event organizer, kantor) sebesar 10–15%. Minimal sewa 1 hari. Ongkir dikonfirmasi saat booking; tidak ada tarif per wilayah.
 
 ## Ukuran Kasur
 
@@ -58,10 +62,10 @@ Kasur lipat tersedia ukuran Single (90x200), Single Super (100x200), dan Double 
 
 ## Area Layanan Antar-Jemput
 
-- **Melayani:** Kota Yogyakarta, Kabupaten Sleman, Kabupaten Bantul, Kabupaten Kulonprogo.
+- **Melayani:** Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo.
 - **Tidak melayani:** Gunungkidul.
-- Biaya ongkir dikonfirmasi saat booking. Promo: gratis ongkir s/d Rp10rb untuk yang tinggalkan review Google Maps, dan gratis ongkir 100% untuk sewa kasur 10+ pcs.
-- Same-day delivery: pesanan sebelum pukul 15.00 WIB diantar di hari yang sama (2–4 jam) untuk area Jogja, Sleman, Bantul.
+- Ongkir dikonfirmasi saat booking via WhatsApp. Gratis ongkir hingga Rp10.000 untuk review Google Maps, dan gratis ongkir 100% untuk sewa kasur di atas 10 pcs. Jemput tidak gratis.
+- Same-day delivery: pesanan sebelum pukul 15.00 WIB diantar di hari yang sama (2–4 jam) untuk Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo.
 
 ## Jaminan Kualitas & Higienitas (USP)
 
@@ -72,7 +76,7 @@ Kasur lipat tersedia ukuran Single (90x200), Single Super (100x200), dan Double 
 - **Fast response WhatsApp:** CS merespons cepat 07.00–21.00 WIB setiap hari.
 - **Harga transparan:** tanpa biaya tersembunyi; harga paket sudah termasuk sprei bersih & bantal.
 - **Stok selalu ready:** ratusan unit kasur siap kirim.
-- **Penjemputan:** biaya jemput di akhir sewa dikonfirmasi saat booking, sama seperti ongkir antar.
+- **Penjemputan:** jemput di akhir sewa tidak gratis. Biayanya dikonfirmasi saat booking via WhatsApp.
 
 ## Cara Sewa / Alur Pemesanan
 
@@ -84,10 +88,10 @@ Kasur lipat tersedia ukuran Single (90x200), Single Super (100x200), dan Double 
 
 ## Pertanyaan Umum (FAQ)
 
-- **Berapa harga sewa kasur di Jogja?** Mulai Rp 30.000/hari kasur saja; paket lengkap (kasur + sprei + bantal) mulai Rp 40.000/hari. Promo mulai Rp 25.000/hari.
-- **Bisa antar hari ini?** Ya — pesan sebelum jam 15.00 WIB untuk area Jogja, Sleman, Bantul.
+- **Berapa harga sewa kasur di Jogja?** Kasur saja mulai Rp 30.000/hari. Paket lengkap promo s/d 17 Des 2026 mulai Rp 35.000/hari (normal mulai Rp 40.000). High Season Nataru 18 Des–5 Jan memakai harga normal.
+- **Bisa antar hari ini?** Ya — pesan sebelum jam 15.00 WIB untuk Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo.
 - **Kasur sewaan bersih?** Ya — setiap kasur dicuci dan disanitasi higienis sebelum dikirim; sprei bersih dan bantal baru disediakan.
-- **Area jangkauan?** Sleman, Bantul, Kota Jogja, Kulonprogo; biaya ongkir dikonfirmasi saat booking.
+- **Area jangkauan?** Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo. Gunungkidul tidak dilayani. Ongkir dikonfirmasi saat booking via WhatsApp. Jemput tidak gratis.
 - **Minimal sewa?** 1 hari (tarif harian sesuai durasi kebutuhan).
 - **Pembayaran apa saja?** QRIS, transfer bank, GoPay.
 - **Apakah ada diskon jumlah banyak?** Ya, 10–15% untuk pemesanan banyak unit / kemitraan.

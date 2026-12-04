@@ -80,6 +80,11 @@ export function CartItem({
             </span>
           )}
           <span className="calc-cart-item-price">
+            {product.compareAtPrice && product.compareAtPrice > product.pricePerDay ? (
+              <s className="mr-1 text-[#8a7262]">
+                Rp {new Intl.NumberFormat("id-ID").format(product.compareAtPrice)}
+              </s>
+            ) : null}
             Rp {new Intl.NumberFormat("id-ID").format(product.pricePerDay)}/hari
           </span>
         </div>

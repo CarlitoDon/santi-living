@@ -38,6 +38,29 @@ const PaymentSchema = z.object({
   qris: PaymentQrisSchema,
 });
 
+const PricingNoteSchema = z.object({
+  promo: z.string(),
+  highSeason: z.string(),
+});
+
+const ChairRateSchema = z.object({
+  list: z.number(),
+  promo: z.number().optional(),
+});
+
+const PricingScheduleSchema = z.object({
+  timezone: z.string(),
+  promoUntil: z.string(),
+  highSeasonUntil: z.string(),
+  notes: PricingNoteSchema,
+  notesEn: PricingNoteSchema,
+  chairs: z.object({
+    plastik: ChairRateSchema,
+    lipat: ChairRateSchema,
+    hotel: ChairRateSchema,
+  }),
+});
+
 export const ConfigSchema = z.object({
   businessName: z.string(),
   tagline: z.string(),
@@ -54,6 +77,7 @@ export const ConfigSchema = z.object({
   operatingHours: z.string(),
   cutoffHour: z.number(),
   priceRange: z.string(),
+  pricingSchedule: PricingScheduleSchema,
   siteUrl: z.string(),
   socialLinks: z.array(z.string()),
   storeLocation: StoreLocationSchema,

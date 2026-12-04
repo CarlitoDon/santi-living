@@ -29,7 +29,7 @@ const FAQ_ITEMS = [
   {
     question: 'Area mana saja yang dilayani untuk sewa karpet?',
     answer:
-      'Area layanan mencakup Sleman, Kota Jogja, Bantul, dan Kulon Progo. Estimasi ongkir menyesuaikan alamat lengkap, akses kendaraan, jam kirim, dan jam jemput.',
+      'Area layanan: Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo. Gunungkidul tidak dilayani. Ongkir dikonfirmasi saat booking via WhatsApp. Jemput tidak gratis.',
   },
   {
     question: 'Bagaimana cara pesan sewa karpet via WhatsApp?',

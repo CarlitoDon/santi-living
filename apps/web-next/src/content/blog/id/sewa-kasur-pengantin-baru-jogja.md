@@ -23,7 +23,7 @@ Santi Living menawarkan:
 - Kasur queen size dengan kenyamanan premium
 - Sprei dan bantal couple
 - Bed cover eksklusif
-- Antar-jemput gratis
+- Antar-jemput; biaya dikonfirmasi saat booking
 
 ## Tips Memilih Kasur untuk Pengantin Baru
 

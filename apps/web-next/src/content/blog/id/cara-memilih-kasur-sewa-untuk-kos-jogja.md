@@ -1,6 +1,6 @@
 ---
 title: "Cara Memilih Kasur Sewa untuk Kos di Yogyakarta: Panduan Lengkap Mahasiswa"
-description: "Panduan memilih kasur sewa untuk kos di Jogja. Tips lengkap: ukuran, kebersihan, harga, dan rekomendasi paket hemat mahasiswa. Mulai Rp25.000/hari!"
+description: "Panduan memilih kasur sewa untuk kos di Jogja. Tips lengkap: ukuran, kebersihan, harga, dan rekomendasi paket hemat mahasiswa. {{santi-mulai}}!"
 pubDate: 2026-05-18
 author: "Tim Santi Mebel"
 tags: ["kasur kos", "sewa kasur jogja", "mahasiswa", "tips memilih", "kos-kosan", "panduan"]
@@ -83,7 +83,7 @@ Sebelum memutuskan, cek review dari pelanggan lain. Vendor terpercaya biasanya p
 
 ## Area Layanan Sewa Kasur Kos di Jogja
 
-Santi Living melayani pengiriman ke seluruh area DIY:
+Santi Living melayani pengiriman ke area berikut, bukan seluruh DIY:
 - **Sleman** — Depok, Gamping, Mlati, Ngaglik, Godean
 - **Bantul** — Sewon, Kasihan, Banguntapan, Piyungan
 - **Kota Yogyakarta** — Umbulharjo, Kotagede, Tegalrejo, Danurejan

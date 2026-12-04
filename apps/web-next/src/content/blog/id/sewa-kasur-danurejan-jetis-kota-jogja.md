@@ -1,6 +1,6 @@
 ---
 title: "Sewa Kasur Danurejan & Jetis: Dekat Malioboro, Antar Kilat Pusat Kota Jogja"
-description: "Sewa kasur di Danurejan & Jetis Yogyakarta — dekat Malioboro, pusat kota! Antar kilat. Ongkir dan biaya jemput dikonfirmasi saat booking. Kasur bersih HD Foam mulai Rp25.000/hari. Chat WA 0895-1911-9092!"
+description: "Sewa kasur di Danurejan & Jetis Yogyakarta — dekat Malioboro, pusat kota! Antar kilat. Ongkir dan biaya jemput dikonfirmasi saat booking. Kasur bersih HD Foam {{santi-mulai}}. Chat WA 0895-1911-9092!"
 pubDate: 2026-05-22
 author: "Tim Santi Living"
 tags: ["sewa kasur danurejan", "sewa kasur jetis", "sewa kasur kota jogja", "dekat malioboro", "sewa kasur terdekat", "pusat kota"]
@@ -27,11 +27,11 @@ Harga standar Santi Living — sama untuk seluruh Kota Yogyakarta:
 - Single: Rp35.000/hari | Super Single: Rp40.000/hari
 - Double: Rp45.000/hari | Queen: Rp55.000/hari | King: Rp65.000/hari
 
-**Kasur saja:** mulai Rp25.000/hari
+**Kasur saja:** {{santi-mulai}}
 
 **Ekstra:**
-- Bantal/guling/sprei/selimut: Rp10.000/item
-- Kipas angin: Rp29.000/hari | Air cooler: Rp35.000/hari
+- Bantal Rp7.000, guling Rp7.000, sprei Rp10.000, selimut Rp10.000 per item
+- Kipas angin: Rp20.000/hari | Air cooler: Rp45.000/hari
 
 ## Untuk Siapa?
 
@@ -65,7 +65,7 @@ A: Bisa! Sewa harian, bisa untuk 1-30 hari.
 
 ---
 
-> **Santi Living** — **sewa kasur Danurejan Jetis** dan seluruh Kota Yogyakarta. Kasur bersih, antar kilat, harga mulai Rp25.000/hari.
+> **Santi Living** — **sewa kasur Danurejan Jetis** dan seluruh Kota Yogyakarta. Kasur bersih, antar kilat, harga {{santi-mulai}}.
 >
 > 📱 **WhatsApp: [0895-1911-9092](https://wa.me/6289519119092)**
 > 📍 **Workshop: Jl. Godean KM10, Sleman**

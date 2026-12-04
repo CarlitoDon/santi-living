@@ -129,7 +129,7 @@ export function SewaKarpetContent({
                 </h1>
                 <p className="lp-hero-subtitle" data-reveal="up" data-reveal-delay="90">
                   Karpet polos, permadani motif emas, merah, hingga hijau untuk tahlilan, aqiqah,
-                  pengajian, dan pernikahan. Bersih terawat, antar jemput langsung se-DIY.
+                  pengajian, dan pernikahan. Bersih terawat, antar ke Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo.
                 </p>
 
                 <div className="lp-hero-actions" data-reveal="up" data-reveal-delay="140">
@@ -152,7 +152,7 @@ export function SewaKarpetContent({
 
                 <ul className="lp-trust-list" data-reveal="fade" data-reveal-delay="180">
                   <li><CheckIcon size={15} /><span>Mulai Rp25.000/hari</span></li>
-                  <li><CheckIcon size={15} /><span>Antar jemput Sleman, Kota Jogja, Bantul</span></li>
+                  <li><CheckIcon size={15} /><span>Antar ke Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo</span></li>
                   <li><CheckIcon size={15} /><span>Gratis konsultasi ukuran ruang</span></li>
                 </ul>
               </div>

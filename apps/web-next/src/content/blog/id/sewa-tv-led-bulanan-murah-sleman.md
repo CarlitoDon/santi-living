@@ -1,6 +1,6 @@
 ---
 title: "Sewa TV LED Bulanan Murah di Sleman untuk Hiburan Mahasiswa"
-description: "Mau ngekos serasa di apartemen? Sewa TV LED bulanan murah di Sleman dari Santi Living. Cocok untuk main PS atau nonton Netflix. Antar jemput gratis!"
+description: "Mau ngekos serasa di apartemen? Sewa TV LED bulanan murah di Sleman dari Santi Living. Cocok untuk main PS atau nonton Netflix. Biaya antar dan jemput dikonfirmasi saat booking."
 pubDate: 2026-04-18
 author: "Admin Santi Living"
 tags: ["sewa tv bulanan sleman", "tv led mahasiswa", "rental tv murah", "hiburan kos"]

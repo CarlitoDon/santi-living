@@ -48,7 +48,7 @@ Kasur rusak atau kotor? Hubungi kami, langsung diganti. Tidak perlu repot memper
 - Prioritas penggantian jika ada kerusakan
 
 **Perlengkapan Tambahan:**
-- Bantal + guling: Rp10.000/unit/hari
+- Bantal Rp7.000 dan guling Rp7.000 per hari
 - Selimut: Rp10.000/unit/hari
 - Sprei: Rp10.000/unit/hari
 

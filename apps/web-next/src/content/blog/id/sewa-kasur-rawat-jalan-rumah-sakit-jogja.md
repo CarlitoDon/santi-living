@@ -1,6 +1,6 @@
 ---
 title: "Sewa Kasur untuk Pasien Rawat Jalan di Jogja: Solusi Nyaman Pemulihan di Rumah"
-description: "Butuh kasur tambahan untuk pasien rawat jalan di Jogja? Santi Living menyediakan sewa kasur nyaman untuk pemulihan di rumah. Harga mulai Rp25.000/hari, antar same day."
+description: "Butuh kasur tambahan untuk pasien rawat jalan di Jogja? Santi Living menyediakan sewa kasur nyaman untuk pemulihan di rumah. Harga {{santi-mulai}}, antar same day."
 pubDate: 2026-05-18
 author: "Tim Santi Living"
 tags: ["sewa kasur", "rawat jalan", "rumah sakit", "pemulihan", "jogja", "kesehatan"]
@@ -17,7 +17,7 @@ Berikut alasan kenapa **sewa kasur** menjadi solusi terbaik:
 - **Hemat biaya** — Tidak perlu beli kasur baru untuk kebutuhan sementara
 - **Bersih & higienis** — Santi Living melakukan sterilisasi 7 tahap sebelum pengiriman
 - **Fleksibel durasi** — Bisa sewa harian, mingguan, atau bulanan sesuai masa pemulihan
-- **Antar jemput gratis** — Kami antar langsung ke rumah Anda di area Jogja
+- **Antar jemput** — Kami antar ke rumah Anda. Biaya antar dan jemput dikonfirmasi saat booking.
 
 ## Paket Sewa Kasur untuk Kebutuhan Medis
 

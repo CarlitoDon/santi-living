@@ -2,14 +2,15 @@ import type { LandingPageConfig } from '@/types/landing';
 
 export const sewaBantal: LandingPageConfig = {
   meta: {
-    title: 'Sewa Bantal Jogja Mulai 10rb | Bantal Dacron Empuk Bersih Higienis',
-    description: 'Sewa bantal Jogja mulai Rp10.000/hari. Bantal dacron empuk ekstra sarung wangi laundry, bersih higienis untuk tamu keluarga & asrama. Antar kilat ke lokasi!',
+    title: 'Sewa Bantal Jogja Mulai 7rb | Bantal Dacron Empuk Bersih Higienis',
+    description: 'Sewa bantal Jogja mulai Rp7.000/hari. Bantal dacron empuk ekstra sarung wangi laundry, bersih higienis untuk tamu keluarga & asrama. Antar kilat ke lokasi!',
   },
   hero: {
-    title: 'Sewa Bantal Jogja Mulai 10rb',
+    title: 'Sewa Bantal Jogja Mulai 7rb',
     subtitle: 'Cari tempat sewa bantal terdekat? Kami sediakan bantal guling ekstra yang dijamin bersih, wangi, dan steril untuk kenyamanan tamu Anda.',
-    badge: 'Mulai Rp10.000/hari',
-    priceFrom: 'Mulai Rp10.000',
+    badge: 'Mulai Rp7.000/hari',
+    priceFrom: 'Mulai Rp7.000',
+    priceKey: 'extra-pillow',
     priceUnit: '/ hari',
     bgImage: '/images/ekstra-bantal.webp',
     bgImageAlt: 'Sewa bantal dacron empuk bersih wangi laundry Santi Living Yogyakarta',
@@ -23,9 +24,9 @@ export const sewaBantal: LandingPageConfig = {
     { icon: '💰', title: 'Harga Termurah', description: 'Solusi paling hemat daripada beli baru. Sewa harian praktis sesuai kebutuhan.' },
   ],
   priceCards: [
-    { name: 'Bantal Tidur', size: 'Standar Dewasa', price: 'Rp 10.000', daily: 'Per Hari', note: 'Termasuk sarung bersih', popular: false, image: '/images/bantal-extra.webp' },
-    { name: 'Guling', size: 'Standar Dewasa', price: 'Rp 10.000', daily: 'Per Hari', note: 'Termasuk sarung bersih', popular: false, image: '/images/ekstra-guling.webp' },
-    { name: 'Paket Hemat (B+G)', size: '1 Bantal + 1 Guling', price: 'Rp 18.000', daily: 'Per Hari', note: 'Lebih hemat Rp 2.000', popular: true, image: '/images/paket-100.webp' },
+    { name: 'Bantal Tidur', size: 'Standar Dewasa', price: 'Rp 7.000', priceKey: 'extra-pillow', daily: 'Per Hari', note: 'Termasuk sarung bersih', popular: false, image: '/images/bantal-extra.webp' },
+    { name: 'Guling', size: 'Standar Dewasa', price: 'Rp 7.000', priceKey: 'extra-bolster', daily: 'Per Hari', note: 'Termasuk sarung bersih', popular: false, image: '/images/ekstra-guling.webp' },
+    { name: 'Paket Hemat (B+G)', size: '1 Bantal + 1 Guling', price: 'Rp 14.000', daily: 'Per Hari', note: '1 bantal + 1 guling', popular: true, image: '/images/paket-100.webp' },
   ],
   audience: [
     { icon: '🏠', title: 'Tamu Menginap', description: 'Sediakan bantal ekstra yang layak untuk kerabat atau keluarga yang berkunjung.' },
@@ -53,7 +54,7 @@ en: {
   hero: {
     title: 'Pillow Rental in Jogja',
     subtitle: 'Looking for the nearest pillow rental? We provide extra pillows and bolsters guaranteed to be clean, fresh, and sterile for your guests\' comfort.',
-    badge: 'Starting from Rp10,000/day',
+    badge: 'Starting from Rp7,000/day',
   },
   benefits: [
     { icon: '🧼', title: '100% Hygienic', description: 'Pillows are deep cleaned and sanitized and pillowcases are always freshly laundered.' },
@@ -62,9 +63,9 @@ en: {
     { icon: '💰', title: 'Lowest Price', description: 'The most affordable solution compared to buying new. Flexible daily rental to suit your needs.' },
   ],
   priceCards: [
-    { name: 'Sleeping Pillow', size: 'Adult Standard', price: 'Rp 10,000', daily: 'Per Day', note: 'Includes clean pillowcase', popular: true },
-    { name: 'Bolster', size: 'Adult Standard', price: 'Rp 10,000', daily: 'Per Day', note: 'Includes clean cover', popular: false },
-    { name: 'Value Bundle (P+B)', size: '1 Pillow + 1 Bolster', price: 'Rp 18,000', daily: 'Per Day', note: 'Save Rp 2,000', popular: true },
+    { name: 'Sleeping Pillow', size: 'Adult Standard', price: 'Rp 7,000', priceKey: 'extra-pillow', daily: 'Per Day', note: 'Includes clean pillowcase', popular: true },
+    { name: 'Bolster', size: 'Adult Standard', price: 'Rp 7,000', priceKey: 'extra-bolster', daily: 'Per Day', note: 'Includes clean cover', popular: false },
+    { name: 'Value Bundle (P+B)', size: '1 Pillow + 1 Bolster', price: 'Rp 14,000', daily: 'Per Day', note: '1 pillow + 1 bolster', popular: true },
   ],
   audience: [
     { icon: '🏠', title: 'Overnight Guests', description: 'Provide proper extra pillows for relatives or family members who are visiting.' },

@@ -20,7 +20,7 @@ Tergoda kasur murah di marketplace? Pikirkan lagi. Sewa dari Santi Living jauh l
 
 **Garansi**: Sewa — rusak lapor, langsung ganti. Beli bekas — tidak ada garansi, uang hilang.
 
-**Logistik**: Sewa — antar-jemput gratis. Beli bekas — urus sendiri angkut dari penjual.
+**Logistik**: Sewa — antar dan jemput, biaya dikonfirmasi saat booking. Beli bekas — urus sendiri angkut dari penjual.
 
 ## Risiko Beli Kasur Bekas
 

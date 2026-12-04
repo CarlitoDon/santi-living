@@ -23,7 +23,7 @@ Ketiga, **kualitas tetap premium**. Kasur yang kami sewakan selalu dalam kondisi
 ## Pilihan Kasur untuk Mahasiswa
 
 Santi Living menyediakan berbagai pilihan kasur yang cocok untuk mahasiswa:
-- **Kasur single (90x200 cm)** — pas untuk kamar kost standar, mulai Rp 25.000/hari
+- **Kasur single (90x200 cm)** — pas untuk kamar kost standar, mulai Rp 30.000/hari
 - **Kasur busa premium** — empuk dan mendukung postur tubuh
 - **Paket bundling dengan bantal dan sprei** — lebih hemat mulai Rp 35.000/hari!
 

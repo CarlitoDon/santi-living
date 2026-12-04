@@ -1,6 +1,6 @@
 import { timingSafeEqual } from 'node:crypto';
 import { verifyWebhookSignature } from '@notionhq/client';
-import { revalidateTag } from 'next/cache';
+import { revalidatePath, revalidateTag } from 'next/cache';
 import { NextRequest, NextResponse } from 'next/server';
 import { z } from 'zod';
 import {
@@ -75,18 +75,20 @@ export async function POST(request: NextRequest) {
   }
 
   const slugs = await getNotionSlugsForPage(pageId);
-  revalidateTag(NOTION_POSTS_TAG, 'max');
+  revalidateTag(NOTION_POSTS_TAG, { expire: 0 });
 
   if (slugs.length > 0) {
     for (const slug of slugs) {
-      revalidateTag(notionPostTag(slug), 'max');
+      revalidateTag(notionPostTag(slug), { expire: 0 });
     }
   } else {
     // If Notion no longer exposes the page and the old slug is not in the
     // cached index, expire every detail data entry so a deleted article cannot
     // remain permanently available under an unknown route.
-    revalidateTag(NOTION_POST_DETAILS_TAG, 'max');
+    revalidateTag(NOTION_POST_DETAILS_TAG, { expire: 0 });
   }
+
+  revalidatePath('/sitemap.xml');
 
   return NextResponse.json({
     received: true,

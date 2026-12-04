@@ -12,8 +12,8 @@ Di **Santi Living**, kami menerapkan transparansi harga tanpa biaya tersembunyi.
 
 ## Daftar Harga Sewa Kasur Harian
 Untuk kebutuhan mendadak seperti tamu menginap, sewa harian adalah solusi paling populer. Harga biasanya berkisar antara:
-- **Kasur Saja:** Mulai dari Rp25.000/hari.
-- **Paket Lengkap (Kasur + Bantal + Sprei):** Mulai dari Rp35.000/hari.
+- **Kasur saja:** Single 90 Rp30.000/hari. Angka ini sama di promo dan high season.
+- **Paket lengkap (kasur + sprei + bantal):** {{santi-mulai}}.
 
 ## Kenapa Sewa Bulanan Lebih Menguntungkan?
 Bagi mahasiswa baru atau pekerja yang menetap sementara di Yogyakarta, **sewa kasur bulanan Jogja** bisa menghemat hingga 60% dibandingkan tarif harian. Anda tidak perlu pusing memikirkan cara membuang atau menjual kasur saat masa kontrak kost berakhir.

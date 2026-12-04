@@ -93,6 +93,9 @@ export function LandingPricingGrid({
                   )}
 
                   <div className="lp-price-figure-wrap">
+                    {card.compareAt ? (
+                      <div className="text-sm font-semibold text-[#8a7262] line-through">{card.compareAt}</div>
+                    ) : null}
                     <div className="lp-price-figure">{card.price}</div>
                     {card.daily && <div className="lp-price-daily">{card.daily}</div>}
                   </div>

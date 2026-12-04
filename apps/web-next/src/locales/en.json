@@ -32,7 +32,7 @@
     "badge": "🏆 #1 Mattress Rental in Yogyakarta",
     "title_part1": "Yogyakarta Mattress Rental",
     "title_part2": "Best & Most Trusted",
-    "price_tag": "Starting at Rp25,000/day",
+    "price_tag": "Package promo from Rp35,000/day",
     "feature_sameday": "✅ Same day delivery",
     "feature_free_pickup": "✅ Pickup confirmed at booking",
     "feature_clean": "✅ Clean & fresh mattress",
@@ -118,11 +118,15 @@
     "items": [
       {
         "q": "How much does mattress rental cost in Jogja?",
-        "a": "Starting from Rp25,000/day for a single foam mattress. Complete package (mattress + sheet + pillow) from Rp35,000/day."
+        "a": "Foam mattress only starts at Rp30,000/day for a single. Complete package (mattress + sheet + pillow) promo from Rp35,000/day (regular Rp40,000). Promo prices valid through 17 Dec 2026. Nataru high season 18 Dec–5 Jan uses the regular price."
+      },
+      {
+        "q": "How much is plastic chair rental?",
+        "a": "Plastic chairs are Rp3,900/unit/day through 17 Dec 2026 (regular Rp4,500). Nataru high season 18 Dec–5 Jan uses Rp4,500. Folding chairs are Rp5,000 (regular Rp8,000) and hotel chairs are Rp6,000 (regular Rp9,000) during the promo."
       },
       {
         "q": "Can I get same-day delivery?",
-        "a": "Yes! Order before 3:00 PM WIB and the mattress arrives the same day for Jogja, Sleman, and Bantul areas."
+        "a": "Yes! Order before 3:00 PM WIB and the mattress arrives the same day in Yogyakarta City, Sleman, Bantul, and Kulon Progo."
       },
       {
         "q": "How do I order?",
@@ -134,7 +138,7 @@
       },
       {
         "q": "What are the delivery areas?",
-        "a": "Our active service areas: Sleman, Bantul, Jogja City, and Kulonprogo. Delivery fees are confirmed at booking."
+        "a": "Our active service areas: Yogyakarta City, Sleman, Bantul, and Kulon Progo. Gunungkidul is not served. Delivery fees are confirmed at booking via WhatsApp. Free delivery up to Rp10,000 for a Google Maps review, and 100% free delivery for mattress rentals above 10 pieces. Pickup is not free."
       },
       {
         "q": "What is the minimum rental period?",
@@ -154,7 +158,7 @@
     "workshop_name": "Santi Living Workshop",
     "maps_link": "📍 View on Google Maps",
     "service_areas_label": "Delivery Service Areas",
-    "service_areas": ["Yogyakarta City", "Sleman", "Bantul", "Kulonprogo"]
+    "service_areas": ["Yogyakarta City", "Sleman", "Bantul", "Kulon Progo"]
   },
   "cta_final": {
     "title": "Ready to Rent a Mattress Today?",
@@ -209,17 +213,18 @@
     "diskon_title": "🎉 Volume Discount",
     "diskon_desc": "The more mattresses you rent, the more you save!",
     "ongkir_title": "🚚 Delivery Fee",
-    "ongkir_desc": "Delivery & pickup to your location in Jogja area",
+    "ongkir_desc": "Delivery fees are confirmed at booking via WhatsApp. Free delivery up to Rp10,000 for a Google Maps review, and 100% free delivery for mattress rentals above 10 pieces. Pickup is not free.",
     "table_distance": "Distance from Store",
     "table_fee": "Delivery Fee",
     "location_label": "📍 Store location:",
     "faq_title": "❓ Frequently Asked Questions About Pricing",
     "faq_items": [
-      {"q": "How much does mattress rental cost in Jogja?", "a": "Our mattress rental prices start from Rp25,000/day for a single foam mattress only (Single Standard 90x200). For a complete package (mattress + bedsheet + pillow) it starts from Rp35,000/day."},
+      {"q": "How much does mattress rental cost in Jogja?", "a": "Mattress only, Single Standard 90x200, is Rp30,000/day. Complete package (mattress + sheet + pillow) promo: Single 90 Rp35,000, Single 100 Rp40,000, Double 120 Rp45,000, Queen 160 Rp55,000, King 180 Rp65,000 per day (regular Rp40,000/Rp45,000/Rp50,000/Rp60,000/Rp70,000). Promo prices valid through 17 Dec 2026. Nataru high season 18 Dec–5 Jan uses the regular price."},
+      {"q": "How much is plastic chair rental?", "a": "Plastic chairs are Rp3,900/unit/day through 17 Dec 2026 (regular Rp4,500). From 18 Dec 2026 through 5 Jan 2027 the price is Rp4,500."},
       {"q": "Is there a discount for renting multiple units?", "a": "Yes! Rent 3-5 units and get a 10% discount. Rent 6+ units and get a 15% discount. Great for events, boarding houses, or accommodations."},
-      {"q": "Are there any delivery promos?", "a": "Yes! Free delivery up to Rp10k for Google Maps reviews, and 100% free delivery for 10+ mattress rentals. Other delivery fees are confirmed at booking."},
+      {"q": "Are there any delivery promos?", "a": "Delivery fees are confirmed at booking via WhatsApp. Free delivery up to Rp10,000 for a Google Maps review, and 100% free delivery for mattress rentals above 10 pieces. Pickup is not free."},
       {"q": "What is the minimum rental period?", "a": "Minimum rental is 1 day. Daily rental is perfect for sudden guests or short events."},
-      {"q": "Does the price include delivery and pickup?", "a": "The mattress price does not include delivery fees. Delivery fees are confirmed at booking depending on location and order quantity."}
+      {"q": "Does the price include delivery and pickup?", "a": "The mattress price does not include delivery. Delivery and end-of-rental pickup fees are confirmed at booking. Pickup at the end of the rental is not free."}
     ],
     "cta_title": "Ready to rent a mattress?",
     "cta_desc": "Contact us via WhatsApp to order or ask questions",
@@ -232,7 +237,7 @@
     "table_capacity": "Capacity",
     "table_price_day": "Price/Day",
     "per_day": "/day",
-    "free": "🎉 FREE",
+    "free": "Confirmed via WhatsApp",
     "per_km": "/km",
     "save": "Save"
   },

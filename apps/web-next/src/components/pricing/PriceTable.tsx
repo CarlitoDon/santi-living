@@ -2,7 +2,7 @@
 
 import Image from 'next/image';
 import type { Product } from '@/types/product';
-import { formatPrice } from '@/utils/currency';
+import { PriceAmount } from '@/components/pricing/PriceAmount';
 import { useLocale } from '@/contexts/locale';
 import { WhatsAppLink } from '@/components/ui/WhatsAppLink';
 import { WhatsAppIcon } from '@/components/landing/LandingIcons';
@@ -88,7 +88,7 @@ export function PriceTable({
                   <td className="px-4 py-3.5 text-[#5d4638]">{item.dimensions}</td>
                   <td className="px-4 py-3.5 text-[#5d4638]">{pcap(item, locale)}</td>
                   <td className="lp-serif px-4 py-3.5 text-base font-bold tabular-nums whitespace-nowrap text-[#315a49]">
-                    {formatPrice(item.pricePerDay, locale)}
+                    <PriceAmount price={item.pricePerDay} compareAt={item.compareAtPrice} locale={locale} />
                   </td>
                   <td className="px-5 py-3.5 text-center whitespace-nowrap">
                     <WhatsAppLink
@@ -138,7 +138,7 @@ export function PriceTable({
                 </div>
                 <div className="shrink-0 text-right">
                   <strong className="lp-serif block text-lg tabular-nums text-[#315a49]">
-                    {formatPrice(item.pricePerDay, locale)}
+                    <PriceAmount price={item.pricePerDay} compareAt={item.compareAtPrice} locale={locale} />
                   </strong>
                   <span className="text-[0.7rem] text-[#806955]">{t('pricing.per_day')}</span>
                 </div>
