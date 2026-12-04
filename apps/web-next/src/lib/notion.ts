@@ -130,7 +130,7 @@ function mapNotionPage(page: any): NotionPost {
 const getCachedNotionPosts = unstable_cache(
   queryNotionPosts,
   ['notion-blog-posts-v3'],
-  { tags: [NOTION_POSTS_TAG] },
+  { tags: [NOTION_POSTS_TAG], revalidate: 3600 },
 );
 
 export async function getNotionPosts(): Promise<NotionPost[]> {

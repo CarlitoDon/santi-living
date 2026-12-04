@@ -5,7 +5,7 @@ import { localizedSiteUrl, primarySiteUrl, PRIMARY_SITE_URL } from '@/lib/site-u
 const ACARA_PATH = '/sewa-perlengkapan-event';
 const DEFAULT_IMAGE = primarySiteUrl('/logo.png');
 
-const SERVICE_AREAS = ['Sleman', 'Kota Yogyakarta', 'Bantul', 'Kulon Progo'];
+const SERVICE_AREAS = ['Kota Yogyakarta', 'Sleman', 'Bantul', 'Kulon Progo'];
 
 function safeLocale(locale: string | undefined): 'id' | 'en' {
   return locale === 'en' ? 'en' : 'id';

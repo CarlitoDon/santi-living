@@ -21,7 +21,9 @@ describe('rewriteSeasonalCopy', () => {
     expect(text).toContain('Air Cooler Rp45.000');
     expect(text).toContain('Kursi plastik Rp3.900/pc (normal Rp4.500)');
     expect(text).toContain('kursi hotel Rp6.000/pc (normal Rp9.000)');
-    expect(text).toContain('Tidak ada tarif per wilayah');
+    expect(text).toContain('Tidak ada tarif ongkir per wilayah');
+    expect(text).toContain('Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo');
+    expect(text).toContain('Jemput tidak gratis');
     expect(text).not.toContain('Rp15.000 - Rp25.000');
     expect(text).not.toContain('Rp25.000 - Rp35.000 per hari');
   });
@@ -34,5 +36,18 @@ describe('rewriteSeasonalCopy', () => {
     expect(text).toContain('Kursi plastik Rp4.500/pc');
     expect(text).not.toContain('normal Rp4.500');
     expect(text).toContain('kursi hotel Rp9.000/pc');
+  });
+
+  it('rewrites leftover service-area lists and free-delivery claims', () => {
+    const text = rewriteSeasonalCopy(
+      'Layanan antar jemput area Sleman, Bantul, Kota Jogja, dan Kulonprogo. ✅ Sleman | ✅ Bantul | ✅ Kota Yogya | ✅ Kulonprogo. Bukan seluruh DIY. Antar gratis. Tidak ada radius gratis ongkir.',
+      new Date('2026-12-04T12:00:00+07:00'),
+    );
+    expect(text).toContain('area Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo');
+    expect(text).toContain('✅ Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo. Gunungkidul tidak dilayani');
+    expect(text).not.toContain('seluruh DIY');
+    expect(text).not.toContain('antar gratis');
+    expect(text).not.toContain('radius gratis');
+    expect(text).toContain('Jemput tidak gratis');
   });
 });

@@ -12,7 +12,7 @@ Tujuan: Menginjeksikan entitas harga sewa kursi transparan (promo kursi plastik 
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "Layanan Sewa Kursi Acara Jogja — Santi Living",
-  "description": "Persewaan kursi acara di Yogyakarta: kursi plastik hajatan warga promo Rp 3.900 (normal Rp 4.500), kursi lipat seminar promo Rp 5.000 (normal Rp 8.000), dan kursi hotel rapat dinas promo Rp 6.000 (normal Rp 9.000) per unit/hari. Siap antar jemput langsung dari workshop Jl. Godean KM 10 ke Sleman, Kota Jogja, dan Bantul.",
+  "description": "Persewaan kursi acara di Yogyakarta: kursi plastik hajatan warga promo Rp 3.900 (normal Rp 4.500), kursi lipat seminar promo Rp 5.000 (normal Rp 8.000), dan kursi hotel rapat dinas promo Rp 6.000 (normal Rp 9.000) per unit/hari. Siap antar dari workshop Jl. Godean KM 10 ke Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo. Gunungkidul tidak dilayani. Jemput tidak gratis.",
   "image": [
     "https://files.catbox.moe/ogww4f.jpg"
   ],

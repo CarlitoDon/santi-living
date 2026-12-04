@@ -70,7 +70,7 @@ export async function generateMetadata({ params }: LayoutProps): Promise<Metadat
     },
     description:
       dict.seo?.home_desc ??
-      'Sewa kasur, kursi acara, dan karpet di Jogja. Praktis, bersih, steril, dan siap antar jemput cepat ke Sleman, Kota Jogja, Bantul via WhatsApp Santi Living.',
+      'Sewa kasur, kursi acara, dan karpet di Jogja. Praktis, bersih, steril, dan siap antar ke Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo via WhatsApp Santi Living.',
     keywords: [
       'sewa kasur jogja',
       'rental kasur yogyakarta',

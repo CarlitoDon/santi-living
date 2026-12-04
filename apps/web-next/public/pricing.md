@@ -8,7 +8,7 @@ Harga promo berlaku s/d 17 Des 2026. Mulai 18 Des 2026 sampai 5 Jan 2027, harga 
 Penyedia: Santi Living (Santi Mebel Jogja Group)  
 Alamat Workshop: Jl. Godean KM 10, Sidoagung, Godean, Sleman, DI Yogyakarta 55264  
 WhatsApp: 0895-1911-9092  
-Area Layanan: Sleman, Kota Yogyakarta, Bantul, Kulon Progo  
+Area Layanan: Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo. Gunungkidul tidak dilayani.  
 
 ### Varian & Tarif Sewa Kursi (per unit / hari):
 | Varian | Harga Harian | Spesifikasi & Kegunaan |

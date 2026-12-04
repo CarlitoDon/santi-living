@@ -224,8 +224,8 @@ export function LandingPage({ config: cfg, children }: LandingPageProps) {
             url: 'https://santiliving.com',
           },
           areaServed: [
-            { '@type': 'Place', name: 'Sleman' },
             { '@type': 'Place', name: 'Kota Yogyakarta' },
+            { '@type': 'Place', name: 'Sleman' },
             { '@type': 'Place', name: 'Bantul' },
             { '@type': 'Place', name: 'Kulon Progo' },
           ],

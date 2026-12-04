@@ -19,7 +19,7 @@ export const sewaTv: LandingPageConfig = {
   benefits: [
     { icon: '📺', title: 'Resolusi HD Jernih', description: 'Nonton film, main game, atau presentasi dengan gambar yang tajam.' },
     { icon: '🎮', title: 'Support HDMI & USB', description: 'Mudah disambungkan ke laptop, console game, atau flashdisk.' },
-    { icon: '🚚', title: 'Antar Jemput Cepat', description: 'Layanan antar jemput cepat ke Sleman, Bantul, dan Kota Jogja. Biaya dikonfirmasi saat booking.' },
+    { icon: '🚚', title: 'Antar Cepat', description: 'Antar ke Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo. Ongkir dikonfirmasi saat booking via WhatsApp. Jemput tidak gratis.' },
     { icon: '💸', title: 'Sewa Harian Praktis', description: 'Fleksibel! Sewa harian sesuai durasi acara atau kebutuhan Anda.' },
   ],
   priceCards: [
@@ -35,7 +35,7 @@ export const sewaTv: LandingPageConfig = {
     { question: 'Apakah harga sudah termasuk kabel HDMI?', answer: 'Ya, kami bisa meminjamkan kabel HDMI secara gratis jika Anda membutuhkannya.' },
     { question: 'Apakah TV ini Smart TV?', answer: 'Unit standar kami adalah LED TV biasa. Namun Anda bisa menyambungkannya ke laptop atau Android Box.' },
     { question: 'Bagaimana jika TV rusak saat disewa?', answer: 'Penyewa bertanggung jawab atas kerusakan fisik (layar pecah/jatuh). Kerusakan mesin akibat pemakaian normal adalah tanggung jawab kami.' },
-    { question: 'Bisa diantar ke kost?', answer: 'Tentu! Kami melayani pengantaran ke kos, rumah, atau penginapan di area Jogja.' },
+    { question: 'Bisa diantar ke kost?', answer: 'Tentu! Kami mengantar ke kos, rumah, atau penginapan di Kota Yogyakarta, Sleman, Bantul, dan Kulon Progo. Gunungkidul tidak dilayani.' },
   ],
   cta: {
     title: 'Butuh TV untuk acara hari ini?',
@@ -56,7 +56,7 @@ en: {
     benefits: [
     { icon: '📺', title: 'Clear HD Resolution', description: 'Watch movies, play games, or present with a sharp picture.' },
     { icon: '🎮', title: 'HDMI & USB Support', description: 'Easily connect to a laptop, game console, or flash drive.' },
-    { icon: '🚚', title: 'Fast Delivery & Pickup', description: 'Fast delivery and pickup service to Sleman, Bantul, and Jogja City. Fee confirmed at booking.' },
+    { icon: '🚚', title: 'Fast Delivery', description: 'Delivery to Yogyakarta City, Sleman, Bantul, and Kulon Progo. Fees are confirmed at booking via WhatsApp. Pickup is not free.' },
     { icon: '💸', title: 'Flexible Daily Rental', description: 'Practical daily rental tailored to your event or stay duration.' },
   ],
   priceCards: [
