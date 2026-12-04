@@ -156,7 +156,7 @@
     "title": "Our Location",
     "desc": "Visit our workshop in Godean to see our mattress units in person. We're ready to deliver to active service areas in Yogyakarta.",
     "workshop_name": "Santi Living Workshop",
-    "maps_link": "📍 View on Google Maps",
+    "maps_link": "View on Google Maps",
     "service_areas_label": "Delivery Service Areas",
     "service_areas": ["Yogyakarta City", "Sleman", "Bantul", "Kulon Progo"]
   },
@@ -216,7 +216,7 @@
     "ongkir_desc": "Delivery fees are confirmed at booking via WhatsApp. Free delivery up to Rp10,000 for a Google Maps review, and 100% free delivery for mattress rentals above 10 pieces. Pickup is not free.",
     "table_distance": "Distance from Store",
     "table_fee": "Delivery Fee",
-    "location_label": "📍 Store location:",
+    "location_label": "Store location:",
     "faq_title": "❓ Frequently Asked Questions About Pricing",
     "faq_items": [
       {"q": "How much does mattress rental cost in Jogja?", "a": "Mattress only, Single Standard 90x200, is Rp30,000/day. Complete package (mattress + sheet + pillow) promo: Single 90 Rp35,000, Single 100 Rp40,000, Double 120 Rp45,000, Queen 160 Rp55,000, King 180 Rp65,000 per day (regular Rp40,000/Rp45,000/Rp50,000/Rp60,000/Rp70,000). Promo prices valid through 17 Dec 2026. Nataru high season 18 Dec–5 Jan uses the regular price."},
