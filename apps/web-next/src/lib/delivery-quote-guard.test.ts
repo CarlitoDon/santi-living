@@ -27,6 +27,13 @@ describe('guardDeliveryQuoteRequest', () => {
     });
   });
 
+  it('blocks Gunungkidul even when it is inside the 60 km radius', () => {
+    expect(guardDeliveryQuoteRequest(requestFor('203.0.113.13'), -7.9776, 110.5908, 1_000)).toEqual({
+      allowed: false,
+      code: 'OUTSIDE_SERVICE_AREA',
+    });
+  });
+
   it('limits one client to six quote requests per minute', () => {
     const request = requestFor('203.0.113.12');
     for (let attempt = 0; attempt < 6; attempt += 1) {

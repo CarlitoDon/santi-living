@@ -66,7 +66,9 @@ export function useAddressDropdown(
     async function loadKota() {
       setState((prev) => ({ ...prev, isLoadingKota: true, error: null }));
       try {
-        const data = await getKabupatenKota();
+        const data = (await getKabupatenKota()).filter(
+          (item) => !/gunung\s*kidul/i.test(item.nama),
+        );
         setState((prev) => ({
           ...prev,
           kotaOptions: data,

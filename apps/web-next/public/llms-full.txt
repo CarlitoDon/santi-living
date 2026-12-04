@@ -60,9 +60,8 @@ Kasur lipat tersedia ukuran Single (90x200), Single Super (100x200), dan Double 
 
 - **Melayani:** Kota Yogyakarta, Kabupaten Sleman, Kabupaten Bantul, Kabupaten Kulonprogo.
 - **Tidak melayani:** Gunungkidul.
-- Gratis ongkir untuk radius ±3 km dari workshop Godean dan area terdekat Godean.
+- Biaya ongkir dikonfirmasi saat booking. Promo: gratis ongkir s/d Rp10rb untuk yang tinggalkan review Google Maps, dan gratis ongkir 100% untuk sewa kasur 10+ pcs.
 - Same-day delivery: pesanan sebelum pukul 15.00 WIB diantar di hari yang sama (2–4 jam) untuk area Jogja, Sleman, Bantul.
-- Diskon ongkir hingga 70% untuk pelanggan yang memberikan review bintang 5 di Google Maps Santi Living.
 
 ## Jaminan Kualitas & Higienitas (USP)
 
@@ -73,7 +72,7 @@ Kasur lipat tersedia ukuran Single (90x200), Single Super (100x200), dan Double 
 - **Fast response WhatsApp:** CS merespons cepat 07.00–21.00 WIB setiap hari.
 - **Harga transparan:** tanpa biaya tersembunyi; harga paket sudah termasuk sprei bersih & bantal.
 - **Stok selalu ready:** ratusan unit kasur siap kirim.
-- **Gratis jemput:** penjemputan unit saat masa sewa berakhir tanpa biaya tambahan.
+- **Penjemputan:** biaya jemput di akhir sewa dikonfirmasi saat booking, sama seperti ongkir antar.
 
 ## Cara Sewa / Alur Pemesanan
 
@@ -88,7 +87,7 @@ Kasur lipat tersedia ukuran Single (90x200), Single Super (100x200), dan Double 
 - **Berapa harga sewa kasur di Jogja?** Mulai Rp 30.000/hari kasur saja; paket lengkap (kasur + sprei + bantal) mulai Rp 40.000/hari. Promo mulai Rp 25.000/hari.
 - **Bisa antar hari ini?** Ya — pesan sebelum jam 15.00 WIB untuk area Jogja, Sleman, Bantul.
 - **Kasur sewaan bersih?** Ya — setiap kasur dicuci dan disanitasi higienis sebelum dikirim; sprei bersih dan bantal baru disediakan.
-- **Area jangkauan?** Sleman, Bantul, Kota Jogja, Kulonprogo; area dekat Godean gratis ongkir.
+- **Area jangkauan?** Sleman, Bantul, Kota Jogja, Kulonprogo; biaya ongkir dikonfirmasi saat booking.
 - **Minimal sewa?** 1 hari (tarif harian sesuai durasi kebutuhan).
 - **Pembayaran apa saja?** QRIS, transfer bank, GoPay.
 - **Apakah ada diskon jumlah banyak?** Ya, 10–15% untuk pemesanan banyak unit / kemitraan.
@@ -512,7 +511,7 @@ Indeks berikut mencakup seluruh artikel `/id/artikel/`. Setiap artikel juga ters
 - [Sewa Kipas Angin Di Seturan Untuk Acara](https://santiliving.com/id/artikel/sewa-kipas-angin-di-seturan-untuk-acara)
 - [Sewa Kipas Angin Di Sleman Untuk Acara](https://santiliving.com/id/artikel/sewa-kipas-angin-di-sleman-untuk-acara)
 - [Sewa Kipas Angin Harian Bazar Umkm Jogja](https://santiliving.com/id/artikel/sewa-kipas-angin-harian-bazar-umkm-jogja)
-- [Sewa Kipas Angin Jogja Murah Gratis Antar](https://santiliving.com/id/artikel/sewa-kipas-angin-jogja-murah-gratis-antar)
+- [Sewa Kipas Angin Jogja Murah](https://santiliving.com/id/artikel/sewa-kipas-angin-jogja-murah-gratis-antar)
 - [Sewa Kipas Angin Stand Fan Terdekat Bantul](https://santiliving.com/id/artikel/sewa-kipas-angin-stand-fan-terdekat-bantul)
 - [Solusi Kamar Kos Panas Sewa Kipas Sleman](https://santiliving.com/id/artikel/solusi-kamar-kos-panas-sewa-kipas-sleman)
 - [Tempat Penyewaan Kipas Angin Murah Kota Jogja](https://santiliving.com/id/artikel/tempat-penyewaan-kipas-angin-murah-kota-jogja)
@@ -674,7 +673,7 @@ Indeks berikut mencakup seluruh artikel `/id/artikel/`. Setiap artikel juga ters
 - [Sewa Kasur Demak Rejo Jogja](https://santiliving.com/id/artikel/sewa-kasur-demak-rejo-jogja)
 - [Sewa Kasur Gejayan Sleman Gejayan](https://santiliving.com/id/artikel/sewa-kasur-gejayan-sleman-gejayan)
 - [Sewa Kasur Godean Sleman Godean](https://santiliving.com/id/artikel/sewa-kasur-godean-sleman-godean)
-- [Sewa Kasur Gratis Ongkir Godean](https://santiliving.com/id/artikel/sewa-kasur-gratis-ongkir-godean)
+- [Sewa Kasur di Godean](https://santiliving.com/id/artikel/sewa-kasur-gratis-ongkir-godean)
 - [Sewa Kasur Kaliurang Sleman Kaliurang](https://santiliving.com/id/artikel/sewa-kasur-kaliurang-sleman-kaliurang)
 - [Sewa Kasur Karyawan Ekspatriat Jogja](https://santiliving.com/id/artikel/sewa-kasur-karyawan-ekspatriat-jogja)
 - [Sewa Kasur Kasihan Bantul Kasihan](https://santiliving.com/id/artikel/sewa-kasur-kasihan-bantul-kasihan)

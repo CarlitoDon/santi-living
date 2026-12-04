@@ -16,7 +16,7 @@ Masalahnya, membawa kasur sendiri dari kos ke lokasi KKN di pelosok desa tentu t
 
 Berbeda dengan tinggal di kos atau kontrakan yang sudah dilengkapi fasilitas, lokasi KKN sering kali berupa balai desa, rumah warga, atau aula yang belum tentu punya tempat tidur memadai. Beberapa alasan mengapa sewa kasur menjadi kebutuhan utama:
 
-- **Lokasi KKN minim fasilitas tidur.** Banyak lokasi di pedesaan Sleman, Bantul, Kulonprogo, atau Gunungkidul yang menyediakan ruang kosong tanpa kasur.
+- **Lokasi KKN minim fasilitas tidur.** Banyak lokasi di pedesaan Sleman, Bantul, dan Kulonprogo yang menyediakan ruang kosong tanpa kasur. Gunungkidul tidak dilayani.
 - **Durasi KKN cukup panjang.** Program KKN biasanya berlangsung 1-2 bulan, terlalu lama untuk tidur di tikar atau karpet tipis.
 - **Membeli kasur baru tidak ekonomis.** Mahasiswa hanya butuh kasur sementara, bukan investasi jangka panjang.
 - **Kesehatan terjaga.** Tidur di kasur yang bersih dan berkualitas membantu menjaga daya tahan tubuh selama kegiatan KKN yang padat.
@@ -78,7 +78,7 @@ Santi Living melayani pengiriman ke seluruh wilayah DIY, termasuk lokasi-lokasi 
 - **Sleman:** Ngaglik, Ngemplak, Pakem, Cangkringan, Turi, Tempel
 - **Bantul:** Pleret, Imogiri, Dlingo, Piyungan, Kasihan
 - **Kulonprogo:** Wates, Sentolo, Pengasih, Galur
-- **Gunungkidul:** Wonosari, Playen, Patuk, Semanu
+- **Gunungkidul:** di luar area layanan (Wonosari, Playen, Patuk, Semanu tidak dilayani)
 
 Area-area ini merupakan lokasi KKN yang sering dituju mahasiswa dari UGM, UNY, UIN, UAD, UPN, dan kampus lain di Yogyakarta.
 

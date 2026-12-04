@@ -70,7 +70,7 @@ Prosedur pemesanan sangatlah mudah dan ringkas:
 2. **Kirim Detail Pesanan:** Sebutkan jenis kasur/paket, durasi sewa, tanggal pengiriman, dan alamat lengkap di wilayah Kasihan (dekat UMY, Alma Ata, atau UPY).
 3. **Konfirmasi Tagihan:** Terima rincian harga sewa beserta konfirmasi jam antar dari staf kami.
 4. **Armada Tiba:** Tim logistik mengantarkan pesanan dan memposisikannya di tempat yang Anda tentukan secara rapi.
-5. **Serah Terima Kembali:** Setelah masa sewa Anda berakhir, tim kami menjemput kasur kembali ke workshop tanpa ongkir penjemputan tambahan.
+5. **Serah Terima Kembali:** Setelah masa sewa Anda berakhir, tim kami menjemput kasur kembali ke workshop. Biaya penjemputan dikonfirmasi saat booking.
 
 Jangan biarkan tamu Anda kekurangan alas tidur yang nyaman. Hubungi admin kami sekarang di WhatsApp **[0895-1911-9092](https://wa.me/6289519119092)** untuk booking kasur steril terdekat di Kasihan Bantul secara aman dan cepat.
 

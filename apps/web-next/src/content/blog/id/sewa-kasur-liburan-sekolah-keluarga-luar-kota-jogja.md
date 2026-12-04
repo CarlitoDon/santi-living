@@ -20,7 +20,7 @@ Sewa kasur dari Santi Living menawarkan solusi yang tidak hanya hemat tetapi jug
 - **Kasur langsung diantar** ke rumah saudara, homestay, atau tempat Anda menginap
 - **Bersih dan tersterilisasi** melalui proses 7 tahap sebelum dikirim
 - **Harga terjangkau** mulai Rp25.000 per hari
-- **Gratis antar jemput** di area Sleman, Bantul, dan Kota Yogyakarta
+- **Antar jemput tersedia** di Sleman, Bantul, dan Kota Yogyakarta (ongkir dikonfirmasi saat booking)
 
 Dibanding harus booking kamar hotel ekstra yang bisa menghabiskan ratusan ribu per malam, menyewa kasur tambahan jelas jauh lebih ramah di kantong.
 
@@ -79,7 +79,7 @@ Santi Living melayani antar jemput gratis ke seluruh area Yogyakarta dan sekitar
 - **Sleman**: Depok, Mlati, Gamping, Berbah, Kalasan, Ngaglik, Tempel, dan seluruh kecamatan
 - **Bantul**: Bantul kota, Pleret, Imogiri, Kasihan, Sewon, Banguntapan, dan sekitarnya
 
-Untuk area Kulonprogo dan Gunungkidul, silakan hubungi kami terlebih dahulu untuk konfirmasi ketersediaan layanan antar jemput.
+Kulonprogo masuk area layanan, dengan ongkir dikonfirmasi saat booking. Gunungkidul tidak dilayani.
 
 ## Tips Memesan Sewa Kasur Saat Musim Liburan
 
@@ -112,7 +112,7 @@ Santi Living adalah divisi penyewaan kasur dari Santi Mebel yang berlokasi di Jl
 - **Stok 50+ unit** yang selalu ready untuk memenuhi kebutuhan mendadak
 - **Sterilisasi 7 tahap** menjamin kebersihan setiap kasur yang dikirim
 - **HD Foam berkualitas** dengan density tinggi untuk kenyamanan optimal
-- **Gratis antar jemput** di seluruh area Jogja, Sleman, dan Bantul
+- **Antar jemput tersedia** di Jogja, Sleman, dan Bantul (ongkir dikonfirmasi saat booking)
 - **Pengiriman cepat** — bisa same day untuk pesanan yang dikonfirmasi sebelum siang
 
 Libur sekolah seharusnya menjadi waktu yang menyenangkan untuk keluarga, bukan sumber stres karena urusan akomodasi. Dengan menyewa kasur dari Santi Living, Anda bisa fokus menikmati momen kebersamaan tanpa khawatir soal tempat tidur.

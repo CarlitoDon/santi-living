@@ -1,6 +1,6 @@
 ---
 title: "Sewa Kasur Jogja Minggu Ini: Promo Spesial untuk Pelanggan Baru"
-description: "Jangan lewatkan promo spesial sewa kasur di Yogyakarta khusus minggu ini. Dapatkan diskon harga dan gratis ongkir untuk pelanggan baru!"
+description: "Jangan lewatkan promo spesial sewa kasur di Yogyakarta khusus minggu ini. Dapatkan diskon harga dan promo menarik untuk pelanggan baru!"
 pubDate: 2026-04-18
 author: "Admin Santi Living"
 tags: ["promo", "sewa kasur jogja", "diskon"]
@@ -9,7 +9,7 @@ tags: ["promo", "sewa kasur jogja", "diskon"]
 Kabar gembira untuk warga Jogja! Dalam rangka meningkatkan layanan kami, **Santi Living** memberikan **Promo Spesial** khusus untuk Anda yang melakukan pemesanan di minggu ini.
 
 ## Apa Saja Promonya?
-- **Diskon Ongkir up to 70%**: Berikan ulasan bintang 5 Anda di Google Maps dan tunjukkan kepada admin kami untuk mendapatkan potongan biaya kirim yang besar!
+- **Gratis ongkir s/d Rp10rb**: Tinggalkan review di Google Maps dan tunjukkan kepada admin untuk mendapat gratis ongkir hingga Rp10.000.
 - **Diskon 10%** untuk penyewaan di atas 3 hari.
 - **Gratis Upgrade** ke paket lengkap untuk pelanggan yang baru pertama kali menyewa.
 

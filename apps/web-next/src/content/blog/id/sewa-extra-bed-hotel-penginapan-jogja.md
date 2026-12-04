@@ -66,7 +66,7 @@ Ini bukan hanya menghemat biaya — ini adalah **revenue stream baru** untuk bis
 ## Area Pengiriman
 
 Kami melayani pengiriman ke seluruh area DIY:
-- Kota Yogyakarta, Sleman, Bantul, Kulonprogo, Gunung Kidul
+- Kota Yogyakarta, Sleman, Bantul, dan Kulonprogo. Gunungkidul tidak dilayani.
 
 Untuk penginapan di area Kaliurang, Parangtritis, atau pantai selatan, tetap bisa kami jangkau.
 

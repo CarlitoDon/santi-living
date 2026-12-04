@@ -17,8 +17,8 @@ export async function generateMetadata({
     ? 'Mattress Rental Prices in Jogja — 2026'
     : 'Harga Sewa Kasur Jogja Mulai 30rb/Hari';
   const description = isEn
-    ? 'Transparent and affordable mattress rental prices in Yogyakarta. Complete with bedsheets, pillows, and free delivery options.'
-    : 'Daftar harga sewa kasur Jogja mulai Rp30.000/hari. Busa 20cm steril, sprei laundry, gratis ongkir 3km. Cek tarif lengkap!';
+    ? 'Transparent and affordable mattress rental prices in Yogyakarta. Complete with bedsheets, pillows, and fast delivery.'
+    : 'Daftar harga sewa kasur Jogja mulai Rp30.000/hari. Busa 20cm steril, sprei laundry, antar cepat 2-4 jam. Cek tarif lengkap!';
 
   return createLandingMetadata({
     path: PAGE_PATH,

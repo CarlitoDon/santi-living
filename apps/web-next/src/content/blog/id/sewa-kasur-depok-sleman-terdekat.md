@@ -1,6 +1,6 @@
 ---
 title: "Sewa Kasur Depok Sleman Terdekat: Antar 2 Jam, Mulai Rp25.000"
-description: "⭐ Sewa kasur terdekat di Depok Sleman — dekat UGM & UNY! Antar 2-4 jam, gratis jemput. Kasur HD Foam bersih wangi, mulai Rp25.000/hari. Chat WA 0895-1911-9092!"
+description: "⭐ Sewa kasur terdekat di Depok Sleman — dekat UGM & UNY! Antar 2-4 jam. Ongkir dan biaya jemput dikonfirmasi saat booking. Kasur HD Foam bersih wangi, mulai Rp25.000/hari. Chat WA 0895-1911-9092!"
 pubDate: 2026-05-22
 author: "Tim Santi Living"
 tags: ["sewa kasur depok sleman", "sewa kasur terdekat", "sewa kasur sleman", "kos depok sleman", "sewa kasur jogja", "dekat ugm"]
@@ -47,7 +47,7 @@ Harga sama dengan area lain di Jogja — tidak ada biaya tambahan untuk area Dep
 ## Keunggulan Santi Living untuk Area Depok Sleman
 
 1. **Antar same day 2-4 jam** — Order sekarang, kasur tiba sebelum malam.
-2. **Gratis antar jemput** — Tidak ada biaya ongkir untuk area Sleman.
+2. **Layanan antar jemput praktis** — Biaya ongkir dikonfirmasi saat booking. Promo tersedia.
 3. **7 tahap higienitas** — Setiap kasur melalui proses sterilisasi ketat.
 4. **HD Foam berkualitas** — Kasur busa high density yang tidak gampang Kempes.
 5. **Stok 50+ unit ready** — Ukuran single sampai king tersedia.

@@ -1,6 +1,6 @@
 ---
-title: "Rental Kasur Jogja: Sewa Kasur Harian Mulai Rp25.000 — Gratis Antar Jemput"
-description: "Rental kasur Jogja — Santi Living menyewakan kasur HD Foam bersih & wangi mulai Rp25.000/hari. Gratis antar jemput Sleman, Bantul, Kota Yogya. 50+ unit ready, same day delivery!"
+title: "Rental Kasur Jogja: Sewa Kasur Harian Mulai Rp25.000"
+description: "Rental kasur Jogja — Santi Living menyewakan kasur HD Foam bersih & wangi mulai Rp25.000/hari. Antar jemput Sleman, Bantul, Kota Yogya (ongkir dikonfirmasi saat booking). 50+ unit ready, same day delivery!"
 pubDate: 2026-05-18
 author: "Tim Santi Mebel"
 tags: ["rental kasur", "sewa kasur jogja", "kasur harian", "antar jemput", "yogyakarta", "santi living"]
@@ -53,16 +53,16 @@ Setiap kasur melewati proses sterilisasi ketat: inspeksi, vacuum, anti-bakteri, 
 Kami menggunakan kasur busa High Density (HD Foam) yang tidak mudah kempes dan nyaman untuk punggung. Bukan kasur tipis atau bekas.
 
 **3. Same Day Delivery**
-Pesan sekarang, kasur tiba dalam 2-4 jam. Melayani area Sleman, Bantul, Kota Yogyakarta, Kulonprogo, dan Gunung Kidul.
+Pesan sekarang, kasur tiba dalam 2-4 jam. Melayani area Sleman, Bantul, Kota Yogyakarta, dan Kulonprogo. Gunungkidul tidak dilayani.
 
 **4. Harga Transparan**
-Tidak ada biaya tersembunyi. Harga yang tertera adalah harga final. Gratis ongkir area tertentu.
+Tidak ada biaya tersembunyi. Harga yang tertera adalah harga final. Promo ongkir tersedia (gratis s/d Rp10rb untuk review, gratis 100% untuk sewa 10+ pcs).
 
 **5. Stok Ready 50+ Unit**
 Butuh 10, 20, bahkan 50 unit sekaligus? Kami siap supply untuk acara besar, pesantren, atau rombongan tour.
 
-**6. Gratis Antar Jemput**
-Tidak perlu repot ambil dan kembalikan sendiri. Tim kami yang antar dan jemput ke lokasi Anda.
+**6. Antar Jemput ke Lokasi**
+Tim kami antar dan jemput ke lokasi Anda. Biaya ongkir dikonfirmasi saat booking.
 
 ## Cara Rental Kasur di Santi Living
 
@@ -95,7 +95,7 @@ Tidak perlu KTP atau deposit besar. Cukup bayar sewa, kasur langsung dikirim.
 Bisa! Kami punya stok 50+ unit dan harga grosir khusus untuk order dalam jumlah besar.
 
 **Area mana saja yang dilayani?**
-Seluruh DIY: Sleman, Bantul, Kota Yogyakarta, Kulonprogo, dan Gunung Kidul.
+Area layanan: Sleman, Bantul, Kota Yogyakarta, dan Kulonprogo. Gunungkidul tidak dilayani.
 
 **Apakah bisa perpanjang masa sewa?**
 Tentu! Cukup chat WhatsApp sebelum masa sewa habis, kami perpanjang otomatis.

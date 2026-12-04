@@ -12,7 +12,7 @@ Dilema saat pindah ke Jogja: sewa atau beli kasur?
 
 ## Perbandingan Biaya
 
-Sewa: Rp 150-300rb per bulan. Biaya 3 tahun: Rp 5,4-10,8jt. Gratis antar-jemput. Tidak perlu pusing perawatan.
+Sewa: Rp 150-300rb per bulan. Biaya 3 tahun: Rp 5,4-10,8jt. Antar-jemput tersedia (ongkir dikonfirmasi saat booking). Tidak perlu pusing perawatan.
 
 Beli: Rp 1-3jt di awal. Biaya 3 tahun: harga beli + perawatan + ongkos pindah Rp 200-500rb. Nilai jual kembali hanya 20-40%.
 

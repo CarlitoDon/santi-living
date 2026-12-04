@@ -1,6 +1,6 @@
 ---
 title: "Sewa Kasur Godean Gamping — Dekat Workshop, Antar Paling Cepat"
-description: "Sewa kasur Godean & Gamping terdekat — workshop Santi Living di Jl. Godean KM 10! Antar same-day, gratis jemput, paket lengkap mulai Rp40rb/hari. WA 0895-1911-9092!"
+description: "Sewa kasur Godean & Gamping terdekat — workshop Santi Living di Jl. Godean KM 10! Antar same-day, paket lengkap mulai Rp40rb/hari. Ongkir dan biaya jemput dikonfirmasi saat booking. WA 0895-1911-9092!"
 pubDate: 2026-08-19
 author: "Tim Santi Living"
 tags: ["sewa kasur godean", "sewa kasur gamping", "sewa kasur dekat workshop", "santi living"]
@@ -13,7 +13,8 @@ tags: ["sewa kasur godean", "sewa kasur gamping", "sewa kasur dekat workshop", "
 Lokasi workshop menentukan kecepatan pengantaran. Workshop Santi Living ada di Jl. Godean KM 10, persis di tengah koridor yang menghubungkan Kecamatan Godean (Sleman) dan Kecamatan Gamping (Sleman, perbatasan Kota Yogyakarta). Karena gudang berada di area ini, rute pengantaran tidak melewati macetnya pusat kota:
 
 - **Pengantaran same-day** — pesan pagi, kasur sampai di rumah Anda sore hari yang sama. Untuk kebutuhan dadakan, ini penyelamat.
-- **Gratis antar jemput** — area Godean dan Gamping termasuk zona gratis ongkir, tanpa biaya tersembunyi.
+- **Antar jemput cepat** — area Godean dan Gamping paling cepat dilayani karena dekat workshop. Biaya ongkir dikonfirmasi saat booking.
+- **Promo spesial** — gratis ongkir s/d Rp10rb untuk review Google Maps, dan gratis 100% untuk sewa kasur 10+ pcs.
 - **Mampir langsung ke workshop** — mau lihat unit kasur dulu sebelum sewa? Workshop di Jl. Godean KM 10 bisa dikunjungi langsung.
 - **Stok melimpah** — sebagai pusat operasional, ratusan kasur HD Foam siap antar kapan saja, termasuk akhir pekan saat musim hajatan.
 
@@ -63,7 +64,7 @@ Bandingkan dengan [harga sewa kasur Jogja 2026](/artikel/harga-sewa-kasur-jogja-
 ## Perbandingan: Sewa di Santi Living vs Lainnya
 
 - **Kecepatan antar** — Santi Living: same-day untuk Godean & Gamping karena workshop di Jl. Godean KM 10. Lainnya: menunggu jadwal armada dari gudang jauh, bisa 1–2 hari.
-- **Harga** — Santi Living: kasur saja mulai Rp30.000/hari, paket lengkap mulai Rp40.000/hari, gratis antar jemput. Lainnya: sering ada biaya ongkir dan deposit tambahan.
+- **Harga** — Santi Living: kasur saja mulai Rp30.000/hari, paket lengkap mulai Rp40.000/hari, antar jemput cepat (promo tersedia). Lainnya: sering ada biaya ongkir dan deposit tambahan.
 - **Kebersihan** — Santi Living: setiap kasur dicuci dan disterilkan sebelum diantar. Lainnya: belum tentu ada proses sterilisasi terdokumentasi.
 - **Fleksibilitas** — Santi Living: minimal sewa 1 hari, tanpa DP besar, tanpa jaminan KTP. Lainnya: minimal sewa lebih lama dan syarat berbelit.
 - **Skala** — Santi Living: dari 1 unit untuk tamu hingga ratusan unit untuk event. Lainnya: sering menolak pesanan kecil atau tidak sanggup jumlah besar.
@@ -73,7 +74,7 @@ Bandingkan dengan [harga sewa kasur Jogja 2026](/artikel/harga-sewa-kasur-jogja-
 > Santi Living adalah divisi khusus persewaan kasur dari Santi Mebel — penyedia perlengkapan tidur yang sudah dipercaya warga Jogja. Fokus kami satu: kasur bersih, diantar tepat waktu, harga jujur.
 
 1. **Antar paling cepat di Godean & Gamping** — workshop di Jl. Godean KM 10 membuat rute pengantaran terpendek, di hari yang sama.
-2. **Gratis antar jemput** — termasuk penjemputan setelah masa sewa selesai. Anda tidak keluar biaya apa pun selain harga sewa.
+2. **Antar jemput ke lokasi** — termasuk penjemputan setelah masa sewa selesai. Biaya ongkir dikonfirmasi saat booking.
 3. **Kasur berkualitas** — HD Foam density 20–24 kg/m³ dan spring bed yang nyaman untuk tidur harian, bukan sekadar alas darurat.
 4. **Paket lengkap siap tidur** — sprei, bantal, guling, dan selimut sekalian, jadi tamu atau penghuni kos langsung nyaman malam pertama.
 5. **Dipercaya 51+ pelanggan** — rating 5/5 dari pelanggan sewa kasur di Jogja dan sekitarnya.
@@ -100,7 +101,7 @@ Selama alamat Anda terjangkau armada kami, kasur akan kami antar ke depan rumah,
 
 **Q: Berapa lama waktu pengantaran ke Godean atau Gamping?** A: Karena workshop berada di Jl. Godean KM 10, sebagian besar pesanan di Godean dan Gamping bisa diantar di hari yang sama. Estimasi pasti dikonfirmasi saat Anda chat.
 
-**Q: Apakah ada biaya ongkir ke area Godean dan Gamping?** A: Tidak. Godean dan Gamping termasuk zona gratis antar jemput — Anda hanya membayar harga sewa.
+**Q: Apakah ada biaya ongkir ke area Godean dan Gamping?** A: Tidak. Godean dan Gamping termasuk zona antar jemput cepat (promo tersedia) — Anda hanya membayar harga sewa.
 
 **Q: Bisa sewa untuk 1 malam saja untuk tamu undangan?** A: Bisa. Minimal sewa 1 hari, sangat cocok untuk tamu resepsi atau keluarga yang menginap singkat. Perpanjangan juga mudah via WhatsApp.
 

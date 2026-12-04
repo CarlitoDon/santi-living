@@ -51,7 +51,7 @@ Santi Living berkomitmen menjaga kualitas tidur pelanggan. Jangan ragu menghubun
 
 ---
 
-**Kasur sewaan Anda bermasalah?** Request penggantian via WhatsApp: [0895-1911-9092](https://wa.me/6289519119092) — Respon cepat, gratis ongkir penggantian!
+**Kasur sewaan Anda bermasalah?** Request penggantian via WhatsApp: [0895-1911-9092](https://wa.me/6289519119092) — Respon cepat, layanan prima!
 
 
 ---

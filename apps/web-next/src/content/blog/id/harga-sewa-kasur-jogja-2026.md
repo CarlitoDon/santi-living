@@ -20,7 +20,7 @@ Bagi mahasiswa baru atau pekerja yang menetap sementara di Yogyakarta, **sewa ka
 
 ## Tips Hemat Sewa Kasur
 1. **Pesan Paket Lengkap:** Menyewa sprei dan bantal secara terpisah biasanya lebih mahal.
-2. **Pilih Vendor dengan Gratis Ongkir:** Santi Living memberikan layanan pengantaran gratis untuk radius tertentu di area Godean dan Sleman.
+2. **Pilih Vendor dengan Promo Spesial:** Santi Living memberikan promo gratis ongkir s/d Rp10rb untuk review Google Maps, dan gratis 100% untuk sewa kasur 10+ pcs.
 3. **Cek Kualitas Busa:** Pastikan kasur menggunakan busa High Density seperti **Royal Grand Exclusive** agar tidak kempes dan merusak postur tubuh.
 
 Butuh penawaran harga khusus untuk jumlah banyak? [**Hubungi WhatsApp Admin Santi Living**](https://wa.me/6289519119092) sekarang!

@@ -101,8 +101,8 @@ const BENEFITS = [
     description: 'Armada pickup siap kirim langsung ke kos, rumah, homestay, atau hotel di seluruh Jogja.',
   },
   {
-    title: 'Diskon Ongkir s/d 70%',
-    description: 'Khusus pelanggan yang memberikan review bintang 5 di Google Maps Santi Living.',
+    title: 'Gratis ongkir s/d Rp10rb',
+    description: 'Untuk pelanggan yang meninggalkan review di Google Maps Santi Living.',
   },
 ];
 
@@ -246,7 +246,7 @@ export default async function LpSewaKasurJogjaPage({
                 <span className="text-stone-300">•</span>
                 <span className="font-semibold text-stone-600">100+ Ulasan Maps</span>
                 <span className="text-stone-300">•</span>
-                <span className="rounded bg-[#D95D24]/10 px-1.5 py-0.5 font-bold text-[#D95D24]">Diskon Ongkir s/d 70%</span>
+                <span className="rounded bg-[#D95D24]/10 px-1.5 py-0.5 font-bold text-[#D95D24]">Gratis ongkir s/d Rp10rb</span>
               </div>
 
               {/* Foto Kamar Tidur Siap Pakai */}

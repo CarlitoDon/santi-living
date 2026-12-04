@@ -1,6 +1,6 @@
 ---
 title: "Harga Sewa Kasur Per Malam di Jogja 2026"
-description: "Informasi harga sewa kasur per malam di Jogja 2026. Mulai Rp25.000 kasur single, gratis antar."
+description: "Informasi harga sewa kasur per malam di Jogja 2026. Mulai Rp25.000 kasur single. Ongkir dikonfirmasi saat booking."
 pubDate: 2026-06-26
 author: "Tim Santi Living"
 tags: ["sewa-kasur", "jogja", "panduan", "harga"]
@@ -26,7 +26,7 @@ Memilih akomodasi tepat bisa menghemat biaya hingga 30%. Dengan memahami opsi ya
 
 **Santi Living adalah divisi persewaan kasur dari Santi Mebel** yang telah berpengalaman di Yogyakarta. Kami melayani Sleman, Bantul, Kota Yogya, dan sekitarnya.
 
-1. **Gratis antar jemput** — area Sleman dan Bantul
+1. **Antar jemput tersedia** — Sleman, Bantul, Kota Jogja, dan Kulonprogo; ongkir dikonfirmasi saat booking
 2. **Kasur berkualitas** — spring bed, lipat, dastina
 3. **Harga terjangkau** — mulai Rp25.000/hari
 4. **Pengiriman tepat waktu** — 2-4 jam setelah pemesanan
@@ -38,7 +38,7 @@ Memilih akomodasi tepat bisa menghemat biaya hingga 30%. Dengan memahami opsi ya
 
 **Q: Termasuk bantal sprei?** A: Ya, paket lengkap sudah termasuk.
 
-**Q: Area layanan?** A: Sleman, Bantul, Kota Yogya, Kulonprogo, Gunung Kidul.
+**Q: Area layanan?** A: Sleman, Bantul, Kota Yogya, dan Kulonprogo. Gunungkidul tidak dilayani.
 
 **Q: Cara pesan?** A: Hubungi WhatsApp 0895-1911-9092.
 

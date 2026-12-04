@@ -1,6 +1,6 @@
 ---
 title: "Tarif Sewa Kasur Jogja 2026: Daftar Harga Transparan Tanpa Biaya Tersembunyi"
-description: "Cek daftar tarif sewa kasur Jogja 2026 terbaru. Kasur single Rp40rb, paket lengkap Rp50rb, queen Rp70rb/hari. Gratis antar jemput KM10 Godean."
+description: "Cek daftar tarif sewa kasur Jogja 2026 terbaru. Kasur single Rp40rb, paket lengkap Rp50rb, queen Rp70rb/hari. Antar dari workshop KM10 Godean."
 pubDate: 2026-08-18
 author: "Tim Santi Living"
 tags: ["tarif-sewa-kasur", "harga-sewa-kasur-jogja", "sewa-kasur-2026", "santi-living"]
@@ -19,7 +19,7 @@ tags: ["tarif-sewa-kasur", "harga-sewa-kasur-jogja", "sewa-kasur-2026", "santi-l
 ## Apa yang Termasuk dalam Biaya Sewa?
 1. **Unit Kasur Siap Pakai:** Bersih, harum laundry, dan bebas tungau.
 2. **Set Perlengkapan Tidur (Untuk Paket Lengkap):** Sprei katun halus, bantal dacron empuk, dan selimut tebal.
-3. **Pengantaran & Penjemputan:** Gratis ongkir untuk wilayah jangkauan Kota Jogja dan Sleman.
+3. **Pengantaran & Penjemputan:** Layanan ke Kota Jogja, Sleman, Bantul, dan Kulonprogo. Biaya dikonfirmasi saat booking. Promo: gratis ongkir s/d Rp10rb untuk review, gratis 100% untuk sewa 10+ pcs.
 
 ## Perbandingan Biaya: Sewa Kasur vs Beli Kasur Baru
 Menyewa kasur adalah keputusan ekonomis terbaik jika durasi kebutuhan Anda kurang dari 2 bulan:

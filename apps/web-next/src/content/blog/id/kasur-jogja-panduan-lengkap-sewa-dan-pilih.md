@@ -105,7 +105,7 @@ Area Sleman & Kota Jogja: 30-60 menit. Area lain: 1-2 jam. Kami mengerti bahwa k
 
 ## Promo Spesial
 
-- 🏷️ **Diskon Ongkir 70%** untuk yang kasih review bintang 5
+- 🏷️ **Gratis ongkir s/d Rp10rb** untuk yang tinggalkan review di Google Maps
 - 👥 **Diskon Referral 10%** ajak teman, Anda berdua hemat
 - 📦 **Harga Grosir** untuk pesanan 10+ unit
 

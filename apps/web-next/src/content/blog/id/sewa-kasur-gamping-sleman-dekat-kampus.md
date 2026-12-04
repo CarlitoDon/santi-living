@@ -1,6 +1,6 @@
 ---
 title: "Sewa Kasur Gamping Sleman: Dekat Kampus UMY & Sanata Dharma, Same Day"
-description: "Sewa kasur terdekat di Gamping Sleman — dekat UMY & Sanata Dharma! Same day delivery, gratis jemput. Kasur bersih HD Foam mulai Rp25.000/hari. Chat WA 0895-1911-9092!"
+description: "Sewa kasur terdekat di Gamping Sleman — dekat UMY & Sanata Dharma! Same day delivery. Ongkir dan biaya jemput dikonfirmasi saat booking. Kasur bersih HD Foam mulai Rp25.000/hari. Chat WA 0895-1911-9092!"
 pubDate: 2026-05-22
 author: "Tim Santi Living"
 tags: ["sewa kasur gamping", "sewa kasur sleman", "dekat umy", "sanata dharma", "sewa kasur terdekat", "kos gamping"]
@@ -44,7 +44,7 @@ Kasur saja mulai **Rp25.000/hari**.
 
 1. **Dekat workshop** — Godean hanya 10 menit dari Gamping. Pengiriman super cepat.
 2. **Same day delivery** — Order pagi, kasur tiba siang.
-3. **Gratis antar jemput** — Tidak ada biaya ongkir.
+3. **Layanan antar jemput praktis** — Biaya ongkir dikonfirmasi saat booking. Promo tersedia untuk review dan pesanan banyak.
 4. **Kasur selalu fresh** — 7 tahap sterilisasi setelah setiap penyewaan.
 5. **Bisa sewa bulanan** — Harga lebih hemat untuk sewa jangka panjang.
 

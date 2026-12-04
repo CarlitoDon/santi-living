@@ -62,7 +62,7 @@ Santi Living melayani pengiriman ke seluruh area DIY:
 - **Bantul** — Kasihan, Sewon, Banguntapan
 - **Kota Yogyakarta** — Seluruh kecamatan
 - **Kulonprogo** — Wates dan sekitarnya
-- **Gunung Kidul** — Wonosari dan sekitarnya
+- **Gunungkidul** — di luar area layanan
 
 ## Pesan Sekarang
 

@@ -4,32 +4,32 @@ export const sewaKasurTerdekat: LandingPageConfig = {
   meta: {
     title: 'Sewa Kasur Terdekat Jogja Mulai 30rb | Antar 2 Jam',
     description:
-      'Sewa kasur terdekat Jogja, Sleman & Bantul. Busa steril 20cm, sprei laundry & bantal, gratis antar 3km. Pesan instan via WhatsApp!',
+      'Sewa kasur terdekat Jogja, Sleman & Bantul. Busa steril 20cm, sprei laundry & bantal. Antar cepat 2-4 jam. Pesan instan via WhatsApp!',
   },
-    hero: {
+  hero: {
     title: 'Sewa & Rental Kasur Terdekat di Jogja',
     subtitle: 'Layanan sewa dan rental kasur terdekat — pengiriman cepat ke area Sleman, Bantul, dan Kota Yogyakarta',
-    badge: 'Gratis ongkir radius 3 km',
-    },
+    badge: 'Same-day delivery 2-4 jam',
+  },
   color: 'green',
 
   benefits: [
     { icon: '📍', title: 'Lokasi Strategis', description: 'Berlokasi di Godean, dekat ke UGM, UNY, UMY, dan area kampus lainnya.' },
     { icon: '⚡', title: 'Pengiriman Cepat', description: 'Pemesanan sebelum jam 15:00 bisa diantar 2-4 jam. Same day delivery!' },
-    { icon: '🆓', title: 'Gratis Ongkir', description: 'Pengiriman GRATIS untuk area dalam radius 3 km dari toko kami.' },
+    { icon: '💰', title: 'Promo Spesial', description: 'Gratis ongkir s/d Rp10rb untuk yang tinggalkan review Google Maps. Gratis ongkir 100% untuk sewa kasur 10+ pcs.' },
     { icon: '🗺️', title: 'Jangkauan Luas', description: 'Melayani area aktif Yogyakarta — Sleman, Bantul, Kota Jogja, Kulonprogo, dan sekitarnya.' },
   ],
   audience: [
     { icon: '🎓', title: 'Mahasiswa Area Kampus', description: 'UGM, UNY, UMY, UTY — kos kamu dekat dengan lokasi kami!' },
     { icon: '🏠', title: 'Warga Sleman & Bantul', description: 'Condongcatur, Maguwoharjo, Sewon, Kasihan — semua terjangkau.' },
-    { icon: '🏨', title: 'Penginapan di Godean', description: 'Gratis ongkir! Butuh kasur tambahan untuk tamu, hubungi kami.' },
+    { icon: '🏨', title: 'Penginapan di Godean', description: 'Butuh kasur tambahan untuk tamu? Kami siap antar cepat. Hubungi kami sekarang!' },
     { icon: '🏢', title: 'Event di Jogja', description: 'Acara di area layanan aktif Yogyakarta, kami bisa kirim dalam hitungan jam.' },
   ],
   faqs: [
-    { question: 'Berapa jarak maksimal pengiriman?', answer: 'Kami melayani area aktif Sleman, Bantul, Kota Jogja, dan Kulonprogo. Untuk area dalam radius 3 km ongkir GRATIS, 3-8 km Rp15.000, 8-15 km Rp25.000, dan di atas 15 km wajib konfirmasi admin.' },
+    { question: 'Berapa jarak maksimal pengiriman?', answer: 'Kami melayani area aktif Sleman, Bantul, Kota Jogja, dan Kulonprogo. Biaya ongkir dikonfirmasi saat booking tergantung lokasi dan jumlah pesanan.' },
     { question: 'Berapa lama pengiriman dari pemesanan?', answer: 'Untuk pemesanan sebelum jam 15:00 WIB, kasur bisa diantar dalam 2-4 jam di hari yang sama (tergantung jarak dan ketersediaan).' },
     { question: 'Apakah bisa ambil sendiri ke toko?', answer: 'Bisa! Self-pickup di toko kami di Jl. Godean KM 10 tanpa ongkir. Cocok kalau kamu punya kendaraan sendiri.' },
-    { question: 'Apakah area luar Jogja bisa dilayani?', answer: 'Untuk area di luar layanan aktif, termasuk Klaten, Magelang, Solo, dan Gunung Kidul, konfirmasi dulu via WhatsApp sebelum booking.' },
+    { question: 'Apakah area luar Jogja bisa dilayani?', answer: 'Gunungkidul tidak dilayani. Untuk area di luar layanan aktif lain, termasuk Klaten, Magelang, dan Solo, konfirmasi dulu via WhatsApp sebelum booking.' },
   ],
   cta: {
     title: 'Cari kasur terdekat?',
@@ -75,25 +75,25 @@ export const sewaKasurTerdekat: LandingPageConfig = {
     hero: {
       title: 'Nearest Mattress Rental in Jogja',
       subtitle: 'Nearest mattress rental service — fast delivery to Sleman, Bantul, and Yogyakarta City areas',
-      badge: 'Free delivery within 3 km radius',
+      badge: 'Same-day delivery 2-4 hours',
     },
     benefits: [
       { icon: '📍', title: 'Strategic Location', description: 'Located in Godean, close to UGM, UNY, UMY, and other campus areas.' },
       { icon: '⚡', title: 'Fast Delivery', description: 'Orders placed before 3:00 PM can be delivered within 2–4 hours. Same day delivery!' },
-      { icon: '🆓', title: 'Free Shipping', description: 'FREE delivery for areas within a 3 km radius from our store.' },
+      { icon: '💰', title: 'Special Promo', description: 'Free delivery up to Rp10k for Google Maps review. 100% free delivery for 10+ mattress rentals.' },
       { icon: '🗺️', title: 'Wide Coverage', description: 'Serving active Yogyakarta areas — Sleman, Bantul, Jogja City, Kulonprogo, and surroundings.' },
     ],
     audience: [
       { icon: '🎓', title: 'Students Near Campus', description: 'UGM, UNY, UMY, UTY — your boarding house is close to our location!' },
       { icon: '🏠', title: 'Sleman & Bantul Residents', description: 'Condongcatur, Maguwoharjo, Sewon, Kasihan — all within reach.' },
-      { icon: '🏨', title: 'Accommodations in Godean', description: 'Free delivery! Need an extra mattress for guests, contact us.' },
+      { icon: '🏨', title: 'Accommodations in Godean', description: 'Need an extra mattress for guests? Fast delivery available. Contact us now!' },
       { icon: '🏢', title: 'Events in Jogja', description: 'Events in the active Yogyakarta service area, we can deliver within hours.' },
     ],
     faqs: [
-      { question: 'What is the maximum delivery distance?', answer: 'We serve the active areas of Sleman, Bantul, Jogja City, and Kulonprogo. For areas within a 3 km radius delivery is FREE, 3–8 km Rp15,000, 8–15 km Rp25,000, and over 15 km requires admin confirmation.' },
+      { question: 'What is the maximum delivery distance?', answer: 'We serve the active areas of Sleman, Bantul, Jogja City, and Kulonprogo. Delivery fee is confirmed at booking depending on location and order quantity.' },
       { question: 'How long does delivery take after ordering?', answer: 'For orders placed before 3:00 PM WIB, the mattress can be delivered within 2–4 hours on the same day (depending on distance and availability).' },
       { question: 'Can I pick it up directly from the store?', answer: 'Yes! Self-pickup is available at our store on Jl. Godean KM 10 with no delivery fee. Great if you have your own vehicle.' },
-      { question: 'Can areas outside Jogja be served?', answer: 'For areas outside the active service zone, including Klaten, Magelang, Solo, and Gunung Kidul, please confirm via WhatsApp before booking.' },
+      { question: 'Can areas outside Jogja be served?', answer: 'Gunungkidul is outside the service area and is not served. For other areas outside the active zone, including Klaten, Magelang, and Solo, please confirm via WhatsApp before booking.' },
     ],
     cta: {
       title: 'Looking for the nearest mattress?',

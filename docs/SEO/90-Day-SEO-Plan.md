@@ -15,7 +15,7 @@ Berdasarkan report Local Falcon kamu, posisi #3 dengan SoLV 42.86% punya potensi
 - Target: 250+ words
 - Include keywords: "sewa kasur Jogja", "rental kasur Sleman", "kasur kost Godean", "extrabed murah Yogyakarta"
 - Mention service area spesifik: Godean, Gamping, Sleman, sampe area timur (Condongcatur, Depok)
-- Highlight unique selling points: kualitas kasur, harga kompetitif, free delivery area tertentu, proses order cepat
+- Highlight unique selling points: kualitas kasur, harga kompetitif, pengiriman cepat, proses order mudah
 
 **Template:**
 ```
@@ -28,10 +28,10 @@ Melayani area: Godean, Gamping, Sleman, Condongcatur, Depok, dan sekitarnya.
 Keunggulan:
 - Kasur bersih dan terawat
 - Harga terjangkau mulai dari Rp50.000/hari
-- Gratis delivery & pickup area Godean-Gamping
 - Proses order mudah via WhatsApp
 - Customer service responsif 24/7
 - Rating 5.0 dari pelanggan puas
+- Pengiriman cepat 2-4 jam
 
 Cocok untuk mahasiswa, karyawan baru, tamu yang menginap, atau kebutuhan hunian sementara lainnya.
 ```
@@ -102,9 +102,9 @@ model Transaction {
 
 #### 2. Incentive Program
 - Diskon 10% untuk next sewa bagi yang review
-- Free delivery untuk review verified dengan foto kasur
+- Gratis ongkir s/d Rp10rb untuk yang tinggalkan review Google Maps
 - Mention di invoice / digital receipt:
-  "📍 Bantu kami berkembang! Review di Google Maps dan dapatkan diskon 10% untuk sewa berikutnya"
+  "📍 Bantu kami berkembang! Review di Google Maps dan dapatkan benefit spesial untuk sewa berikutnya"
 
 #### 3. QR Code Placement
 - Print QR code review (ke Google Maps review link)
@@ -141,7 +141,7 @@ model Transaction {
 **Minggu 7-10 Post Calendar:**
 
 **Minggu 7:**
-- Post 1: "Sewa Kasur Godean & Gamping - Free Ongkir Hari Ini" + foto kasur
+- Post 1: "Sewa Kasur Godean & Gamping - Antar Cepat Hari Ini" + foto kasur
 - Post 2: "Melayani Extrabed untuk Kost sekitar UGM & UNY - Harga Terjangkau" + testimoni
 - Post 3: "Kasur Baru Stok - Melayani Sewa Harian Condongcatur & Depok" + foto
 

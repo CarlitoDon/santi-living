@@ -91,7 +91,7 @@ interface ServiceArea {
   id: string; // "sleman"
   name: string; // "Sleman"
   districts: string[]; // ["Depok", "Mlati", "Ngaglik", ...]
-  deliveryNote?: string; // "Gratis ongkir" | "Ongkir Rp 10.000"
+  deliveryNote?: string; // "Ongkir dikonfirmasi saat booking" | "Ongkir Rp 10.000"
 }
 ```
 
@@ -118,7 +118,7 @@ interface ServiceArea {
       "Pakualaman",
       "Gondomanan"
     ],
-    "deliveryNote": "Gratis ongkir"
+    "deliveryNote": "Ongkir dikonfirmasi saat booking"
   },
   {
     "id": "sleman",
@@ -133,7 +133,7 @@ interface ServiceArea {
       "Kalasan",
       "Prambanan"
     ],
-    "deliveryNote": "Gratis ongkir"
+    "deliveryNote": "Ongkir dikonfirmasi saat booking"
   },
   {
     "id": "bantul",

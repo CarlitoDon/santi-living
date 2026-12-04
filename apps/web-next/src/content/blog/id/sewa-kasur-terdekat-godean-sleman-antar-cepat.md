@@ -1,6 +1,6 @@
 ---
 title: "Sewa Kasur Terdekat di Godean Sleman (Workshop KM 10 Antar Cepat)"
-description: "Pusat sewa kasur terdekat di Godean & Sleman. Workshop resmi di Jl Godean KM10. Kasur busa tebal 15cm, sprei wangi, gratis antar jemput mulai Rp40rb."
+description: "Pusat sewa kasur terdekat di Godean & Sleman. Workshop resmi di Jl Godean KM10. Kasur busa tebal 15cm, sprei wangi, antar dari workshop, mulai Rp40rb."
 pubDate: 2026-08-18
 author: "Tim Santi Living"
 tags: ["sewa-kasur-godean", "sewa-kasur-sleman", "sewa-kasur-terdekat", "santi-living"]

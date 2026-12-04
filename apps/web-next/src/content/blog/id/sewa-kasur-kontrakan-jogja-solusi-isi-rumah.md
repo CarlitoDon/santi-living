@@ -93,7 +93,7 @@ Sebelum menyewa, pertimbangkan hal berikut:
 Santi Living (divisi Santi Mebel) sudah melayani ratusan pelanggan di seluruh wilayah Yogyakarta. Berikut alasan kenapa penghuni kontrakan mempercayakan kebutuhan kasur mereka kepada kami:
 
 - **Stok 50+ unit** — Siap kirim kapan saja, bahkan untuk kebutuhan mendadak.
-- **Gratis antar jemput** — Tidak ada biaya pengiriman untuk area Sleman, Bantul, dan Kota Yogyakarta.
+- **Antar jemput tersedia** — Sleman, Bantul, dan Kota Yogyakarta. Ongkir dikonfirmasi saat booking.
 - **Kasur HD Foam berkualitas** — Busa density tinggi yang nyaman dan tidak mudah Kempes.
 - **Sterilisasi terjamin** — Setiap kasur melalui proses pembersihan sebelum dikirim.
 - **Fleksibel** — Sewa harian, mingguan, atau bulanan sesuai kebutuhan Anda.
