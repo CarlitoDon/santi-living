@@ -20,16 +20,17 @@ function renderPriceList(season: PricingSeason): string {
     .filter((item): item is NonNullable<typeof item> => Boolean(item))
     .map((item) => `${item.shortName} ${formatIdrAmount(item.pricePerDay)}`)
     .join(', ');
+  const plastik = resolveChairPrice('plastik', season);
   const lipat = resolveChairPrice('lipat', season);
   const hotel = resolveChairPrice('hotel', season);
-  const lipatNormal = lipat.compareAt ? ` (normal ${formatIdrAmount(lipat.compareAt)})` : '';
-  const hotelNormal = hotel.compareAt ? ` (normal ${formatIdrAmount(hotel.compareAt)})` : '';
+  const chairNormal = (quote: { compareAt?: number }) =>
+    quote.compareAt ? ` (normal ${formatIdrAmount(quote.compareAt)})` : '';
 
   return [
     ...packages,
     note ? `${note}.` : 'Harga di atas adalah tarif harian.',
     `Satuan/hari (sama di promo dan high season): ${satuan}.`,
-    `Kursi lipat merah ${formatIdrAmount(lipat.price)}/pc${lipatNormal}, kursi hotel ${formatIdrAmount(hotel.price)}/pc${hotelNormal}.`,
+    `Kursi plastik ${formatIdrAmount(plastik.price)}/pc${chairNormal(plastik)}, kursi lipat merah ${formatIdrAmount(lipat.price)}/pc${chairNormal(lipat)}, kursi hotel ${formatIdrAmount(hotel.price)}/pc${chairNormal(hotel)}.`,
     'Ongkir dikonfirmasi saat booking. Tidak ada tarif ongkir per wilayah. Promo: gratis ongkir s/d Rp10.000 untuk review Google Maps, dan gratis ongkir 100% untuk sewa kasur di atas 10 pcs.',
   ].join('\n');
 }
@@ -53,7 +54,11 @@ export function rewriteSeasonalCopy(markdown: string, now: Date = new Date()): s
   const list = `${renderPriceList(season)}\n`;
   const mulai = mulaiLabel(season);
 
+  const plastik = resolveChairPrice('plastik', season);
+  const plastikLabel = `kursi plastik ${formatIdrAmount(plastik.price)}${plastik.compareAt ? ` (normal ${formatIdrAmount(plastik.compareAt)})` : ''}`;
+
   return markdown
+    .replace(/kursi plastik Rp ?3\.000/gi, plastikLabel)
     .replaceAll('{{santi-price-list}}', list.trimEnd())
     .replaceAll('{{santi-mulai}}', mulai)
     .replace(LEGACY_BULLETS, `${list}\n`)

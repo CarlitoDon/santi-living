@@ -121,6 +121,10 @@
         "a": "Foam mattress only starts at Rp30,000/day for a single. Complete package (mattress + sheet + pillow) promo from Rp35,000/day (regular Rp40,000). Promo prices valid through 17 Dec 2026. Nataru high season 18 Dec–5 Jan uses the regular price."
       },
       {
+        "q": "How much is plastic chair rental?",
+        "a": "Plastic chairs are Rp3,900/unit/day through 17 Dec 2026 (regular Rp4,500). Nataru high season 18 Dec–5 Jan uses Rp4,500. Folding chairs are Rp5,000 (regular Rp8,000) and hotel chairs are Rp6,000 (regular Rp9,000) during the promo."
+      },
+      {
         "q": "Can I get same-day delivery?",
         "a": "Yes! Order before 3:00 PM WIB and the mattress arrives the same day for Jogja, Sleman, and Bantul areas."
       },
@@ -216,6 +220,7 @@
     "faq_title": "❓ Frequently Asked Questions About Pricing",
     "faq_items": [
       {"q": "How much does mattress rental cost in Jogja?", "a": "Mattress only, Single Standard 90x200, is Rp30,000/day. Complete package (mattress + sheet + pillow) promo: Single 90 Rp35,000, Single 100 Rp40,000, Double 120 Rp45,000, Queen 160 Rp55,000, King 180 Rp65,000 per day (regular Rp40,000/Rp45,000/Rp50,000/Rp60,000/Rp70,000). Promo prices valid through 17 Dec 2026. Nataru high season 18 Dec–5 Jan uses the regular price."},
+      {"q": "How much is plastic chair rental?", "a": "Plastic chairs are Rp3,900/unit/day through 17 Dec 2026 (regular Rp4,500). From 18 Dec 2026 through 5 Jan 2027 the price is Rp4,500."},
       {"q": "Is there a discount for renting multiple units?", "a": "Yes! Rent 3-5 units and get a 10% discount. Rent 6+ units and get a 15% discount. Great for events, boarding houses, or accommodations."},
       {"q": "Are there any delivery promos?", "a": "Yes! Free delivery up to Rp10k for Google Maps reviews, and 100% free delivery for 10+ mattress rentals. Other delivery fees are confirmed at booking."},
       {"q": "What is the minimum rental period?", "a": "Minimum rental is 1 day. Daily rental is perfect for sudden guests or short events."},

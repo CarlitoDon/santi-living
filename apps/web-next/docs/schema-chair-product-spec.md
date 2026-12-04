@@ -1,7 +1,7 @@
 # Spesifikasi JSON-LD Schema: Product & AggregateOffer Katalog Kursi Acara Jogja
 
 Dokumen perancangan terstruktur resmi untuk money page `https://santiliving.com/id/sewa-kursi-acara`.
-Tujuan: Menginjeksikan entitas harga sewa kursi transparan (Rp 3.000 – Rp 7.000) ke Knowledge Graph Google dan mesin penjawab AI (ChatGPT/Perplexity/Google SGE).
+Tujuan: Menginjeksikan entitas harga sewa kursi transparan (promo kursi plastik Rp 3.900, normal Rp 4.500) ke Knowledge Graph Google dan mesin penjawab AI (ChatGPT/Perplexity/Google SGE).
 
 ---
 
@@ -12,7 +12,7 @@ Tujuan: Menginjeksikan entitas harga sewa kursi transparan (Rp 3.000 – Rp 7.00
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "Layanan Sewa Kursi Acara Jogja — Santi Living",
-  "description": "Persewaan kursi acara di Yogyakarta: kursi plastik hajatan warga mulai Rp 3.000, kursi lipat seminar mulai Rp 5.000, dan kursi hotel rapat dinas mulai Rp 7.000 per unit/hari. Siap antar jemput langsung dari workshop Jl. Godean KM 10 ke Sleman, Kota Jogja, dan Bantul.",
+  "description": "Persewaan kursi acara di Yogyakarta: kursi plastik hajatan warga promo Rp 3.900 (normal Rp 4.500), kursi lipat seminar promo Rp 5.000 (normal Rp 8.000), dan kursi hotel rapat dinas promo Rp 6.000 (normal Rp 9.000) per unit/hari. Siap antar jemput langsung dari workshop Jl. Godean KM 10 ke Sleman, Kota Jogja, dan Bantul.",
   "image": [
     "https://files.catbox.moe/ogww4f.jpg"
   ],
@@ -23,16 +23,16 @@ Tujuan: Menginjeksikan entitas harga sewa kursi transparan (Rp 3.000 – Rp 7.00
   "offers": {
     "@type": "AggregateOffer",
     "priceCurrency": "IDR",
-    "lowPrice": "3000",
-    "highPrice": "7000",
+    "lowPrice": "3900",
+    "highPrice": "9000",
     "offerCount": "3",
     "offers": [
       {
         "@type": "Offer",
         "name": "Sewa Kursi Plastik Acara Jogja",
-        "price": "3000",
+        "price": "3900",
         "priceCurrency": "IDR",
-        "priceValidUntil": "2027-12-31",
+        "priceValidUntil": "2026-12-17",
         "availability": "https://schema.org/InStock",
         "itemCondition": "https://schema.org/UsedCondition",
         "url": "https://santiliving.com/id/sewa-kursi-acara"
@@ -42,7 +42,7 @@ Tujuan: Menginjeksikan entitas harga sewa kursi transparan (Rp 3.000 – Rp 7.00
         "name": "Sewa Kursi Lipat Seminar Jogja",
         "price": "5000",
         "priceCurrency": "IDR",
-        "priceValidUntil": "2027-12-31",
+        "priceValidUntil": "2026-12-17",
         "availability": "https://schema.org/InStock",
         "itemCondition": "https://schema.org/UsedCondition",
         "url": "https://santiliving.com/id/sewa-kursi-acara"
@@ -50,9 +50,9 @@ Tujuan: Menginjeksikan entitas harga sewa kursi transparan (Rp 3.000 – Rp 7.00
       {
         "@type": "Offer",
         "name": "Sewa Kursi Hotel VIP Rapat Jogja",
-        "price": "7000",
+        "price": "6000",
         "priceCurrency": "IDR",
-        "priceValidUntil": "2027-12-31",
+        "priceValidUntil": "2026-12-17",
         "availability": "https://schema.org/InStock",
         "itemCondition": "https://schema.org/UsedCondition",
         "url": "https://santiliving.com/id/sewa-kursi-acara"
@@ -66,5 +66,5 @@ Tujuan: Menginjeksikan entitas harga sewa kursi transparan (Rp 3.000 – Rp 7.00
 
 ## 2. Checklist Kepatuhan & Eksekusi
 - [x] Schema menggunakan JSON-LD sesuai standar Google Search Central.
-- [x] Harga tertera sesuai tarif resmi: Rp 3.000, Rp 5.000, dan Rp 7.000 (tidak ada hidden fee).
+- [x] Harga promo s/d 17 Des 2026: kursi plastik Rp 3.900 (normal Rp 4.500), kursi lipat Rp 5.000 (normal Rp 8.000), kursi hotel Rp 6.000 (normal Rp 9.000).
 - [x] Sesuai guardrail Don Santo: implementasi kode Next.js didelegasikan ke OMP (`omp -p "..."`) saat sprint kode aplikasi berlangsung.

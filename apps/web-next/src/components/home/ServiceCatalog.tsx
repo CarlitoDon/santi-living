@@ -9,6 +9,8 @@ import { CatalogItemCard } from '@/components/home/CatalogItemCard';
 import { ServiceInquiryModal, type ServiceInquiryItem } from '@/components/home/ServiceInquiryModal';
 import { WhatsAppLink } from '@/components/ui/WhatsAppLink';
 import type { Locale } from '@/locales/dictionary';
+import { usePricingSeason } from '@/contexts/pricing-season';
+import { formatIdrSpaced, resolveChairPrice } from '@/lib/pricing-schedule';
 
 export type ServiceKey = 'kasur' | 'kursi' | 'karpet';
 
@@ -49,7 +51,7 @@ const serviceOptions: Record<ServiceKey, {
     title: 'Pilihan sewa kursi acara',
     description: 'Pilih jenis kursi untuk acara, lalu tim kami cek jumlah, tanggal, dan pengantaran.',
     helperText: 'Butuh informasi spesifikasi unit, paket hajatan, dan daftar harga lengkap?',
-    anchorText: 'Lihat katalog sewa kursi Jogja (mulai Rp 3.000) →',
+    anchorText: 'Lihat katalog sewa kursi Jogja',
     items: [
       { name: 'Kursi lipat', image: '/images/kursi-lipat-merah.webp', imageAlt: 'Kursi lipat merah dengan rangka besi krom', description: 'Kursi lipat berlapis spons warna merah yang praktis untuk penataan acara yang fleksibel.', facts: ['Jumlah kursi yang dibutuhkan', 'Tanggal dan durasi acara', 'Lokasi pengantaran'] },
       { name: 'Kursi hotel', image: '/images/kursi-susun-merah.webp', imageAlt: 'Kursi hotel untuk area tamu dan seremoni', description: 'Kursi untuk area tamu dan seremoni dengan tampilan rapi dan mudah ditata.', facts: ['Jumlah kursi yang dibutuhkan', 'Tanggal dan durasi acara', 'Lokasi pengantaran'] },
@@ -73,6 +75,8 @@ const serviceOptions: Record<ServiceKey, {
 };
 
 export function ServiceCatalog({ initialService, locale }: { initialService?: ServiceKey; locale: Locale }) {
+  const season = usePricingSeason();
+  const plasticFrom = formatIdrSpaced(resolveChairPrice('plastik', season).price, locale);
   const searchParams = useSearchParams();
   const layananParam = searchParams.get('layanan');
   const serviceFromQuery = layananParam === 'kursi' || layananParam === 'karpet' ? layananParam : (layananParam === 'kasur' ? 'kasur' : null);
@@ -121,7 +125,9 @@ export function ServiceCatalog({ initialService, locale }: { initialService?: Se
                     : ''}
               </span>
               <Link href={'/' + locale + active.href} className="font-semibold text-blue-600 hover:underline">
-                {locale === 'en' ? 'Event Chair Rental Jogja (from Rp 3,000) →' : active.anchorText}
+                {locale === 'en'
+                  ? `Event Chair Rental Jogja (from ${plasticFrom}) →`
+                  : `${active.anchorText} (mulai ${plasticFrom}) →`}
               </Link>
             </>
           )}

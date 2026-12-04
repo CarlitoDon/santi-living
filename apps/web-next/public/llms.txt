@@ -26,7 +26,7 @@ Fakta penting:
 - [ Sewa Karpet Jogja ](https://santiliving.com/id/sewa-karpet-jogja) : Karpet merah, runner, booth & paket acara (domain utama)
 - [ Sewa Permadani Jogja ](https://santiliving.com/id/sewa-karpet-permadani-jogja) : Permadani merah/emas untuk pengajian, tahlilan, lesehan (domain utama)
 - [ Sewa Perlengkapan Event ](https://santiliving.com/id/sewa-perlengkapan-event) : Paket perlengkapan acara satu atap — kasur, karpet, kipas, TV (domain utama)
-- [ Sewa Kursi Acara Jogja ](https://santiliving.com/id/sewa-kursi-acara) : Sewa kursi acara Jogja — kursi plastik Rp 3.000, kursi lipat merah promo Rp 5.000 (normal Rp 8.000), dan kursi hotel promo Rp 6.000 (normal Rp 9.000) per unit/hari s/d 17 Des 2026. High Season 18 Des–5 Jan memakai harga normal. Siap antar jemput Sleman, Kota Jogja, dan Bantul
+- [ Sewa Kursi Acara Jogja ](https://santiliving.com/id/sewa-kursi-acara) : Sewa kursi acara Jogja — kursi plastik promo Rp 3.900 (normal Rp 4.500), kursi lipat merah promo Rp 5.000 (normal Rp 8.000), dan kursi hotel promo Rp 6.000 (normal Rp 9.000) per unit/hari s/d 17 Des 2026. High Season 18 Des–5 Jan memakai harga normal. Siap antar jemput Sleman, Kota Jogja, dan Bantul
 - [ Rincian Harga Sewa (Markdown) ](https://santiliving.com/pricing.md) : File data terstruktur harga sewa kasur dan kursi acara untuk sistem AI & agent
 - [ Sewa Extra Bed Jogja ](https://santiliving.com/id/sewa-extra-bed-jogja) : Extra bed busa lantai tebal 20 cm steril untuk hotel, homestay, dan penginapan
 - [ Landing Page Isolated Sewa Kursi Plastik Jogja ](https://santiliving.com/id/lp-sewa-kursi-jogja) : Landing page terisolasi khusus sewa kursi plastik Jogja dengan form lead capture instan & WhatsApp redirect
