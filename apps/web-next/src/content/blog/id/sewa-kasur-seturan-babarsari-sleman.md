@@ -1,6 +1,6 @@
 ---
 title: "Sewa Kasur Seturan Babarsari Sleman Terdekat & Murah"
-description: "Sewa kasur terdekat di Seturan & Babarsari Sleman. Mulai Rp25.000/hari, kasur busa berkualitas, bersih wangi, gratis jemput. Chat WA 0895-1911-9092!"
+description: "Sewa kasur terdekat di Seturan & Babarsari Sleman. Mulai Rp25.000/hari, kasur busa berkualitas, bersih wangi, jemput gratis (promo tersedia). Chat WA 0895-1911-9092!"
 pubDate: 2026-05-21
 author: "Tim Santi Living"
 tags: ["sewa kasur", "seturan", "babarsari", "sleman"]
@@ -80,7 +80,7 @@ Seturan dan Babarsari adalah wilayah yang sibuk, namun layanan sewa kasur kami m
 
 Santi Living menjangkau area pengiriman daerah Sleman Timur, termasuk rute kampus UPN, STIE YKPN, Universitas Atma Jaya, Amikom, sepanjang Jl. Seturan Raya, Jl. Babarsari, Jl. Perumnas, hingga Nologaten dekat Selokan Mataram.
 
-Ongkos kirim ke Sleman Timur dikenakan tarif murah mulai dari Rp20.000 sampai Rp30.000 saja per pesanan (sudah mencakup antar dan jemput sekaligus). Kami juga sering mengadakan promo bebas ongkir bersyarat yang bisa langsung ditanyakan ke admin kami.
+Ongkos kirim ke Sleman Timur dikenakan tarif murah mulai dari Rp20.000 sampai Rp30.000 saja per pesanan (sudah mencakup antar dan jemput sekaligus). Kami juga sering mengadakan promo spesial ongkir (gratis s/d Rp10rb untuk review Google Maps, atau gratis 100% untuk sewa 10+ pcs) yang bisa langsung ditanyakan ke admin kami.
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Promo Sewa Kasur Jogja Juni-Juli 2026: Diskon 15%"
-description: "Promo spesial sewa kasur Jogja Juni-Juli 2026. Diskon 15% pemesanan awal, gratis ongkir."
+description: "Promo spesial sewa kasur Jogja Juni-Juli 2026. Diskon 15% pemesanan awal, promo spesial."
 pubDate: 2026-06-26
 author: "Tim Santi Living"
 tags: ["sewa-kasur", "jogja", "panduan", "harga"]

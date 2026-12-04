@@ -86,7 +86,7 @@ Tips untuk mahasiswa: sewa 2-3 kasur sekaligus biasanya dapat diskon khusus. Sam
 
 **Q: Apakah kasurnya benar-benar steril?** A: Ya. Setiap kasur dicuci, dijemur, dan disemprot anti tungau sebelum diantar. Kami menjaga standar kebersihan untuk kenyamanan tamu dan keluarga Anda.
 
-**Q: Gratis ongkir area Bantul mana saja?** A: Sewon, Kasihan, Banguntapan, Bantul Kota, dan sekitarnya — termasuk area Ringroad Selatan & Ringroad Barat. Konfirmasi alamat via WhatsApp untuk kepastian.
+**Q: Apakah ada promo ongkir untuk Bantul?** A: Ya! Gratis ongkir s/d Rp10rb untuk yang tinggalkan review Google Maps, dan gratis 100% untuk sewa kasur 10+ pcs. Biaya ongkir lainnya dikonfirmasi saat booking tergantung lokasi.
 
 **Q: Paket lengkap isinya apa?** A: Kasur + bantal + guling + sprei + selimut. Cocok untuk tamu menginap tanpa harus menyiapkan perlengkapan tidur apa pun.
 

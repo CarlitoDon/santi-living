@@ -217,9 +217,9 @@
     "faq_items": [
       {"q": "How much does mattress rental cost in Jogja?", "a": "Our mattress rental prices start from Rp25,000/day for a single foam mattress only (Single Standard 90x200). For a complete package (mattress + bedsheet + pillow) it starts from Rp35,000/day."},
       {"q": "Is there a discount for renting multiple units?", "a": "Yes! Rent 3-5 units and get a 10% discount. Rent 6+ units and get a 15% discount. Great for events, boarding houses, or accommodations."},
-      {"q": "Is delivery free?", "a": "Yes! FREE delivery within a 3 km radius from our store in Godean. For other areas, delivery fees start from Rp15,000."},
+      {"q": "Are there any delivery promos?", "a": "Yes! Free delivery up to Rp10k for Google Maps reviews, and 100% free delivery for 10+ mattress rentals. Other delivery fees are confirmed at booking."},
       {"q": "What is the minimum rental period?", "a": "Minimum rental is 1 day. Daily rental is perfect for sudden guests or short events."},
-      {"q": "Does the price include delivery and pickup?", "a": "The mattress price does not include delivery fees. However, for the Godean area (3 km radius), delivery is FREE!"}
+      {"q": "Does the price include delivery and pickup?", "a": "The mattress price does not include delivery fees. Delivery fees are confirmed at booking depending on location and order quantity."}
     ],
     "cta_title": "Ready to rent a mattress?",
     "cta_desc": "Contact us via WhatsApp to order or ask questions",

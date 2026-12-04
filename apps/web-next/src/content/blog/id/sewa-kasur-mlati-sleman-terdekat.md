@@ -44,7 +44,7 @@ Kasur saja mulai **Rp25.000/hari**.
 
 ## Keunggulan Santi Living
 
-1. **Gratis antar jemput** — Tidak ada biaya ongkir ke Mlati.
+1. **Layanan antar jemput praktis** — Biaya ongkir dikonfirmasi saat booking. Promo: gratis ongkir s/d Rp10rb untuk review Google Maps, gratis 100% untuk sewa 10+ pcs.
 2. **Same day delivery** — Order pagi, kasur tiba siang.
 3. **Kasur bersih 100%** — 7 tahap sterilisasi.
 4. **Stok 50+ unit** — Bisa supply acara besar.

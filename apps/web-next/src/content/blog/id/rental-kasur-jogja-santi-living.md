@@ -56,7 +56,7 @@ Kami menggunakan kasur busa High Density (HD Foam) yang tidak mudah kempes dan n
 Pesan sekarang, kasur tiba dalam 2-4 jam. Melayani area Sleman, Bantul, Kota Yogyakarta, Kulonprogo, dan Gunung Kidul.
 
 **4. Harga Transparan**
-Tidak ada biaya tersembunyi. Harga yang tertera adalah harga final. Gratis ongkir area tertentu.
+Tidak ada biaya tersembunyi. Harga yang tertera adalah harga final. Promo ongkir tersedia (gratis s/d Rp10rb untuk review, gratis 100% untuk sewa 10+ pcs).
 
 **5. Stok Ready 50+ Unit**
 Butuh 10, 20, bahkan 50 unit sekaligus? Kami siap supply untuk acara besar, pesantren, atau rombongan tour.

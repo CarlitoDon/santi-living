@@ -58,7 +58,7 @@ Santi Living mengirim ke seluruh kecamatan di Bantul:
 
 ## Keunggulan Santi Living untuk Bantul
 
-1. **Gratis antar jemput** — Tidak ada biaya ongkir ke Bantul.
+1. **Layanan antar jemput praktis** — Biaya ongkir dikonfirmasi saat booking. Promo: gratis ongkir s/d Rp10rb untuk review Google Maps, gratis 100% untuk sewa 10+ pcs.
 2. **Same day delivery** — Order pagi, kasur tiba siang/sore.
 3. **Stok 50+ unit** — Bisa supply hajatan besar (20-50 unit sekaligus).
 4. **Kasur selalu bersih** — 7 tahap sterilisasi sebelum dikirim.

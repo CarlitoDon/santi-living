@@ -46,7 +46,7 @@ Pembayaran bisa via:
 
 - **Same day delivery** — Pesan sebelum jam 14.00, dikirim hari yang sama
 - **Pengiriman terjadwal** — Bisa atur tanggal dan jam pengiriman
-- **Gratis ongkir** — Area Sleman, Bantul, Kota Yogyakarta
+- **Promo spesial** — Gratis ongkir s/d Rp10rb untuk review Google Maps, gratis 100% untuk sewa 10+ pcs
 
 ## Langkah 5: Penggunaan
 

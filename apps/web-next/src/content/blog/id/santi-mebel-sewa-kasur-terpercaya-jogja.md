@@ -56,12 +56,11 @@ Kami percaya kenyamanan tidur tidak harus mahal. Dengan Rp35.000/hari, Anda suda
 
 ## Area Jangkauan Santi Mebel
 
-- **Godean** (pusat) — GRATIS ongkir
-- **Gamping, Mlati, Seyegan** — Rp15.000-20.000
-- **Kota Yogyakarta** — Rp15.000-25.000
-- **Depok, Sleman Timur** — Rp20.000-30.000
-- **Bantul** — Rp25.000-35.000
-- **Kulonprogo** — Rp35.000-50.000
+Kami melayani area Sleman, Bantul, Kota Yogyakarta, dan Kulonprogo. Biaya ongkir dikonfirmasi saat booking tergantung jarak dan jumlah pesanan.
+
+**Promo spesial:**
+- Gratis ongkir s/d Rp10rb untuk yang tinggalkan review Google Maps
+- Gratis ongkir 100% untuk sewa kasur 10+ pcs
 - **Gunung Kidul** — Rp50.000-70.000
 
 ## Cara Menghubungi Santi Mebel

@@ -23,7 +23,7 @@ Berbeda dengan kasur milik sendiri, kasur sewaan sangat fleksibel. Butuh tambaha
 Membawa kasur pindahan ke luar kota sangat mahal karena dimensi barang yang besar (*bulky*). Jika kasurnya milik jasa sewa, kamu tinggal menginformasikan waktu penjemputan. Tak perlu sibuk mencari pembeli rongsokan kasur bekas dengan harga murah.
 
 ## 5. Bebas Ongkos Kirim dan Jemput
-Banyak pihak penyewaan kasur di Jogja yang menyediakan fasilitas antar jemput. Santi Mebel, contohnya, memberikan **gratis ongkir** untuk area sekitar Godean dan tarif hemat untuk seluruh Yogyakarta.
+Banyak pihak penyewaan kasur di Jogja yang menyediakan fasilitas antar jemput. Santi Mebel, contohnya, melayani area Sleman, Bantul, Kota Jogja, dan Kulonprogo dengan biaya ongkir yang dikonfirmasi saat booking.
 
 Kesimpulannya, jika durasi menetapmu kurang dari 5 tahun, atau jika hanya untuk tamu musiman, **menyewa kasur** adalah *life-hack* terbaik di Jogja. 
 

@@ -15,7 +15,7 @@ export const sewaTv: LandingPageConfig = {
   benefits: [
     { icon: '📺', title: 'Resolusi HD Jernih', description: 'Nonton film, main game, atau presentasi dengan gambar yang tajam.' },
     { icon: '🎮', title: 'Support HDMI & USB', description: 'Mudah disambungkan ke laptop, console game, atau flashdisk.' },
-    { icon: '🚚', title: 'Antar Jemput Gratis*', description: 'Layanan antar jemput gratis untuk area tertentu di Sleman & Jogja.' },
+    { icon: '🚚', title: 'Antar Jemput Cepat', description: 'Layanan antar jemput cepat ke Sleman, Bantul, dan Kota Jogja. Biaya dikonfirmasi saat booking.' },
     { icon: '💸', title: 'Sewa Harian Praktis', description: 'Fleksibel! Sewa harian sesuai durasi acara atau kebutuhan Anda.' },
   ],
   priceCards: [
@@ -52,7 +52,7 @@ en: {
     benefits: [
     { icon: '📺', title: 'Clear HD Resolution', description: 'Watch movies, play games, or present with a sharp picture.' },
     { icon: '🎮', title: 'HDMI & USB Support', description: 'Easily connect to a laptop, game console, or flash drive.' },
-    { icon: '🚚', title: 'Free Delivery & Pickup*', description: 'Free delivery and pickup service for certain areas in Sleman & Jogja.' },
+    { icon: '🚚', title: 'Fast Delivery & Pickup', description: 'Fast delivery and pickup service to Sleman, Bantul, and Jogja City. Fee confirmed at booking.' },
     { icon: '💸', title: 'Flexible Daily Rental', description: 'Practical daily rental tailored to your event or stay duration.' },
   ],
   priceCards: [

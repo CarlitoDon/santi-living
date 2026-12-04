@@ -798,7 +798,7 @@ en: {
       title: 'Carpet Rental Service Areas in Yogyakarta',
       content: `
         <div id="area-sewa-karpet"></div>
-        <p>Priority areas include Sleman, Yogyakarta City, Bantul, and Kulonprogo. Delivery fees apply for areas outside the 3 km free radius from our Godean workshop.</p>
+        <p>Priority areas include Sleman, Yogyakarta City, Bantul, and Kulonprogo. Delivery fees are confirmed at booking depending on location and order quantity.</p>
       `,
     },
   ],

@@ -6,7 +6,7 @@ Fakta penting:
 - Workshop & showroom: Jl. Godean KM 10 Geneng, RT.05/RW.04, Sidoagung, Kec. Godean, Kab. Sleman, DI Yogyakarta 55264. Jam operasional Senin–Minggu 07.00–21.00 WIB.
 - Harga kasur saja: Rp 30.000 – Rp 60.000/hari. Paket lengkap (kasur + sprei + bantal): Rp 40.000 – Rp 70.000/hari. Tambahan bantal/sprei/selimut/guling Rp 10.000/hari, TV 32" Rp 50.000/hari, kipas Rp 29.000/hari, air cooler Rp 35.000/hari.
 - Ukuran tersedia: Single Std 90x200, Single Super 100x200, Double 120x200, Queen 160x200, King 180x200 cm. Minimal sewa 1 hari (tarif harian).
-- Area antar-jemput: Kota Yogyakarta, Sleman, Bantul, Kulonprogo (tidak melayani Gunungkidul). Gratis ongkir radius ±3 km dari Godean; diskon ongkir hingga 70% untuk review bintang 5 di Google Maps.
+- Area antar-jemput: Kota Yogyakarta, Sleman, Bantul, Kulonprogo (tidak melayani Gunungkidul). Biaya ongkir dikonfirmasi saat booking. Promo: gratis ongkir s/d Rp10rb untuk yang tinggalkan review Google Maps, dan gratis ongkir 100% untuk sewa kasur 10+ pcs.
 - USP: kasur bersih dibungkus plastik kedap udara (di-vacuum, sanitasi higienis), sprei dicuci laundry higienis & wangi, same-day delivery 2–4 jam (pesan sebelum 15.00 WIB), armada sendiri, fast response WhatsApp.
 - Pembayaran: QRIS, transfer bank, GoPay.
 - Bahasa: konten tersedia dalam Bahasa Indonesia (ID) dan English (EN) dengan prefix `/id/` dan `/en/`.
@@ -16,7 +16,7 @@ Fakta penting:
 - [ Beranda – Sewa Kasur Jogja ](https://santiliving.com/id) : Halaman utama; daftar harga kasur, paket kasur, ekstra, FAQ, dan area layanan
 - [ Harga Sewa Kasur ](https://santiliving.com/id/harga-sewa-kasur) : Daftar harga sewa kasur lengkap per ukuran dan paket
 - [ Sewa Kasur Lipat ](https://santiliving.com/id/sewa-kasur-lipat) : Kasur lipat 3 bagian, mulai Rp 30.000/hari
-- [ Sewa Kasur Terdekat ](https://santiliving.com/id/sewa-kasur-terdekat) : Sewa kasur terdekat area Sleman, Bantul, Kota Jogja; gratis ongkir 3 km
+- [ Sewa Kasur Terdekat ](https://santiliving.com/id/sewa-kasur-terdekat) : Sewa kasur terdekat area Sleman, Bantul, Kota Jogja; antar cepat 2-4 jam
 - [ Sewa Selimut Jogja ](https://santiliving.com/id/sewa-selimut-jogja) : Selimut tebal kualitas hotel, mulai Rp 10.000/hari
 - [ Sewa Bantal Jogja ](https://santiliving.com/id/sewa-bantal-jogja) : Bantal & guling bersih higienis, mulai Rp 10.000/hari
 - [ Sewa Kipas Angin ](https://santiliving.com/id/sewa-kipas-angin) : Kipas stand fan 16 inch, mulai Rp 29.000/hari
