@@ -153,6 +153,7 @@ export function LandingPage({ config: cfg, children }: LandingPageProps) {
   }));
 
   const heroBgImage = en?.hero?.bgImage || cfg.hero.bgImage || resolveDefaultHeroImage(cfg);
+  const heroBgImageMobile = en?.hero?.bgImageMobile || cfg.hero.bgImageMobile;
   const heroBgImageAlt = le(
     cfg.hero.bgImageAlt || `${cfg.hero.title} — layanan sewa Santi Living Yogyakarta`,
     en?.hero?.bgImageAlt || `${heroTitle} — Santi Living Yogyakarta rental service`,
@@ -271,6 +272,7 @@ export function LandingPage({ config: cfg, children }: LandingPageProps) {
         phone={le(cfg.hero.phone, en?.hero?.phone, locale)}
         bgImage={heroBgImage}
         bgImageAlt={heroBgImageAlt}
+        bgImageMobile={heroBgImageMobile}
         priceFrom={priceFrom}
         priceUnit={priceUnit}
         highlightNote={highlightNote}

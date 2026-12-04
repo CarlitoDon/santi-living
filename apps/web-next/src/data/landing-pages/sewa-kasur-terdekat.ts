@@ -13,6 +13,7 @@ export const sewaKasurTerdekat: LandingPageConfig = {
     priceFrom: 'Mulai Rp30.000',
     priceUnit: '/ hari',
     bgImage: '/images/hero-pengiriman-santi-living.webp',
+    bgImageMobile: '/images/hero-pengiriman-santi-living-mobile.webp',
     bgImageAlt: 'Armada pengiriman sewa kasur terdekat Santi Living dari workshop Godean Yogyakarta',
   },
   color: 'green',
@@ -20,7 +21,7 @@ export const sewaKasurTerdekat: LandingPageConfig = {
   benefits: [
     { icon: '📍', title: 'Lokasi Strategis', description: 'Berlokasi di Godean, dekat ke UGM, UNY, UMY, dan area kampus lainnya.' },
     { icon: '⚡', title: 'Pengiriman Cepat', description: 'Pemesanan sebelum jam 15:00 bisa diantar 2-4 jam. Same day delivery!' },
-    { icon: '💰', title: 'Promo Spesial', description: 'Gratis ongkir s/d Rp10rb untuk yang tinggalkan review Google Maps. Gratis ongkir 100% untuk sewa kasur 10+ pcs.' },
+    { icon: '💰', title: 'Promo Spesial', description: 'Gratis ongkir s/d Rp10rb untuk yang meninggalkan ulasan di Google Maps. Gratis ongkir 100% untuk sewa kasur 10+ pcs.' },
     { icon: '🗺️', title: 'Jangkauan Luas', description: 'Melayani area aktif Yogyakarta — Sleman, Bantul, Kota Jogja, Kulonprogo, dan sekitarnya.' },
   ],
   priceCards: [
@@ -83,13 +84,13 @@ export const sewaKasurTerdekat: LandingPageConfig = {
           </p>
           <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
             <div class="p-4 border rounded shadow-sm bg-white">
-              <h4 class="font-bold text-lg text-emerald-700">📍 Sleman & Koridor Kampus</h4>
+              <h4 class="font-bold text-lg text-emerald-700"><svg class="inline-block h-4 w-4 -mt-0.5 mr-1.5 text-emerald-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Sleman & Koridor Kampus</h4>
               <p class="text-sm mt-1">
                 Melayani area kos mahasiswa padat di <strong>Seturan, Babarsari, Condongcatur, Kaliurang (koridor UII), Gejayan (UNY/Sanata Dharma), Depok Sleman, Ngaglik, Mlati,</strong> dan sekitarnya. Pengiriman cepat langsung dari workshop Godean.
               </p>
             </div>
             <div class="p-4 border rounded shadow-sm bg-white">
-              <h4 class="font-bold text-lg text-emerald-700">📍 Bantul & Kota Yogyakarta</h4>
+              <h4 class="font-bold text-lg text-emerald-700"><svg class="inline-block h-4 w-4 -mt-0.5 mr-1.5 text-emerald-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Bantul & Kota Yogyakarta</h4>
               <p class="text-sm mt-1">
                 Layanan antar jemput kasur lipat dan extra bed ke area <strong>Kasihan (dekat UMY), Sewon (dekat ISI), Jetis, Gondokusuman, Umbulharjo, Kotagede,</strong> dan wilayah lainnya tanpa jaminan deposit yang memberatkan.
               </p>
@@ -176,13 +177,13 @@ export const sewaKasurTerdekat: LandingPageConfig = {
             </p>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
               <div class="p-4 border rounded shadow-sm bg-white">
-                <h4 class="font-bold text-lg text-emerald-700">📍 Sleman & Campus Corridor</h4>
+                <h4 class="font-bold text-lg text-emerald-700"><svg class="inline-block h-4 w-4 -mt-0.5 mr-1.5 text-emerald-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Sleman & Campus Corridor</h4>
                 <p class="text-sm mt-1">
                   Serving student housing areas in <strong>Seturan, Babarsari, Condongcatur, Kaliurang (UII corridor), Gejayan (UNY/Sanata Dharma), Depok Sleman, Ngaglik, Mlati,</strong> and surroundings. Same-day delivery from Godean workshop.
                 </p>
               </div>
               <div class="p-4 border rounded shadow-sm bg-white">
-                <h4 class="font-bold text-lg text-emerald-700">📍 Bantul & Yogyakarta City</h4>
+                <h4 class="font-bold text-lg text-emerald-700"><svg class="inline-block h-4 w-4 -mt-0.5 mr-1.5 text-emerald-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Bantul & Yogyakarta City</h4>
                 <p class="text-sm mt-1">
                   Deliveries of foldable mattresses and extra beds to <strong>Kasihan (near UMY), Sewon (near ISI), Jetis, Gondokusuman, Umbulharjo, Kotagede,</strong> and other locations with no security deposit requirements.
                 </p>

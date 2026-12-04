@@ -1,6 +1,5 @@
 'use client';
 
-import Image from 'next/image';
 import Link from 'next/link';
 import { WhatsAppLink } from '@/components/ui/WhatsAppLink';
 import { config as siteConfig } from '@/data/config';
@@ -19,6 +18,7 @@ interface LandingHeroProps {
   phone?: string;
   bgImage: string;
   bgImageAlt: string;
+  bgImageMobile?: string;
   priceFrom?: string;
   priceUnit?: string;
   highlightNote?: string;
@@ -40,6 +40,7 @@ export function LandingHero({
   phone,
   bgImage,
   bgImageAlt,
+  bgImageMobile,
   priceFrom,
   priceUnit,
   highlightNote,
@@ -83,13 +84,10 @@ export function LandingHero({
   return (
     <section className="lp-hero" aria-labelledby="lp-hero-title">
       <div className="lp-hero-bg">
-        <Image
-          src={bgImage}
-          alt={bgImageAlt}
-          fill
-          priority
-          sizes="100vw"
-        />
+        <picture>
+          {bgImageMobile && <source media="(max-width: 767px)" srcSet={bgImageMobile} />}
+          <img src={bgImage} alt={bgImageAlt} fetchPriority="high" decoding="async" />
+        </picture>
       </div>
       <div className="lp-hero-scrim" aria-hidden="true" />
 

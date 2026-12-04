@@ -168,9 +168,9 @@ export function Navigation() {
         aria-controls="site-navigation-drawer"
       >
         <div className="w-6 h-[18px] flex flex-col justify-between">
-          <span className={`block h-[3px] w-full bg-blue-600 rounded-[3px] transition-transform duration-300 ease-in-out origin-center ${isOpen ? 'translate-y-[7.5px] rotate-45' : ''}`}></span>
-          <span className={`block h-[3px] w-full bg-blue-600 rounded-[3px] transition-opacity duration-300 ${isOpen ? 'opacity-0' : ''}`}></span>
-          <span className={`block h-[3px] w-full bg-blue-600 rounded-[3px] transition-transform duration-300 ease-in-out origin-center ${isOpen ? '-translate-y-[7.5px] -rotate-45' : ''}`}></span>
+          <span className={`block h-[3px] w-full bg-emerald-700 rounded-[3px] transition-transform duration-300 ease-in-out origin-center ${isOpen ? 'translate-y-[7.5px] rotate-45' : ''}`}></span>
+          <span className={`block h-[3px] w-full bg-emerald-700 rounded-[3px] transition-opacity duration-300 ${isOpen ? 'opacity-0' : ''}`}></span>
+          <span className={`block h-[3px] w-full bg-emerald-700 rounded-[3px] transition-transform duration-300 ease-in-out origin-center ${isOpen ? '-translate-y-[7.5px] -rotate-45' : ''}`}></span>
         </div>
       </button>
 
